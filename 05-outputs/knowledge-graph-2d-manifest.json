@@ -1,0 +1,11 @@
+{
+  "generated": "2026-12-14",
+  "hash_mode": "sha256-lf-normalized-v1",
+  "sha256": {
+    "knowledge-graph-2d-data.json": "13FDFDD32AC1C057A6488EB696AF604F3746C45398EB601DF49EC1610697E120",
+    "knowledge-graph-2d-data.js": "4FB5ABDB58229B6E981433FDAD897C19AAF036395F8C2301BB4FAA043EF439F2"
+  },
+  "node_count": 1635,
+  "link_count": 0,
+  "boundary": "关系图当前 0 links；节点来自 04-knowledge/units。"
+}

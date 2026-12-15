@@ -1,0 +1,22 @@
+{
+  "shard": "ch2a",
+  "source_file": "md/《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+  "line_range": [
+    1,
+    282
+  ],
+  "blocks": 91,
+  "lines_covered": 282,
+  "semantic_units": 26,
+  "unit_candidates": 49,
+  "claim_candidates": 20,
+  "candidates_total": 69,
+  "approve": 64,
+  "defer": 5,
+  "self_check": {
+    "first_line": 1,
+    "last_line": 282,
+    "gaps": [],
+    "status": "pass"
+  }
+}

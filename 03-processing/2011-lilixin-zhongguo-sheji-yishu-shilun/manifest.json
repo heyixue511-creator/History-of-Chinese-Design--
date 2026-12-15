@@ -1,0 +1,73 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2011-lilixin-zhongguo-sheji-yishu-shilun",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国设计艺术史论》_第三章 延续更新与近代困境.md",
+      "sha256": "sha256:5529a99e3d25de0f9329b0df8b52c199a41eefc5599469ffa273621264b1dafc",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:1c9f64b41fd835f3d02aed59b2639af6c0b27696d040947c60e2523b4cb1252a",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国设计艺术史论》_第三章 延续更新与近代困境.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 83,
+    "source_blocks_reviewed": 83,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 180,
+    "scope_lines_reviewed": 180
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:6ae8039e54e1144a5fd1d8319bb4835cf1e07efbc652dec45396e5d604c5c86a",
+    "semantic-units.jsonl": "sha256:5fe19abc42483eb5bea0afdbda40bae563aee392e815a20ba01fa315d0c89db1",
+    "candidate-ledger.jsonl": "sha256:00fde49006c574cc6a2f73e54c85b845e573cc67c7adb84c68770c2b0167a795",
+    "summary.md": "sha256:51f56ad2c785bdc156622568c73d5d11899dc610e317635dd3fbaba7d2bd2e63"
+  },
+  "candidate_counts": {
+    "total": 168,
+    "by_type": {
+      "unit": 128,
+      "claim": 40
+    },
+    "by_unit_type": {
+      "term": 17,
+      "publication": 23,
+      "person": 53,
+      "institution": 21,
+      "work": 4,
+      "place": 1,
+      "event": 9
+    },
+    "by_knowledge_match": {
+      "novel": 149,
+      "existing_target": 17,
+      "potential_duplicate": 2
+    }
+  },
+  "boundary_notes": [
+    "图版只按图注/正文判断，均未视觉核验；图3-9(a)(b)、图3-10、图3-11的图注与正文混排已注明。",
+    "区分作者论断与史实：author 评价/分期判断记 claim_scope=interpretation；来源直述的年份、数字、名称记 historical。",
+    "知识匹配仅检索本工作区 04-knowledge/units（137 KU），不继承父仓库知识，不裁决合并。"
+  ],
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2011-lilixin-zhongguo-sheji-yishu-shilun-2026-12-14",
+    "reviewed_at": "2026-12-14T06:00:00+08:00",
+    "source_version": "sha256:1c9f64b41fd835f3d02aed59b2639af6c0b27696d040947c60e2523b4cb1252a",
+    "omission_count": 4,
+    "acceptance_boundary": "独立复读 needs_fix：已修 11 条 claim 英文 YAML 转义、8 组重复 KU 合并（含《奇器图说》3 条重叠）、109 个 KU 的 source_count/version 重算、summary 重生成。残余：4 条重要遗漏（月份牌画专段、徐寿/华衡芳蒸汽机‘世界水平’、设计教育局限批评、专利数据性质转变）；部分 existing_target 仅追加来源未合并正文；claim-004/016 等 interpretation/historical 误分；tags 系统性写‘晚清民国’；部分 span 过宽；60 条 defer 边界不一致；6 组同名 KU 已合并但需复核内容归属。图版未视觉核验。"
+  }
+}

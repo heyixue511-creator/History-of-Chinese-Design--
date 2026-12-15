@@ -1,0 +1,61 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2009-zhaonong-zhongguo-yishu-shejishi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国艺术设计史》_第九章 专制的文化——明清时期的设计.md",
+      "sha256": "sha256:b7b013878144e96a306bd0a57ec156f7609c1216bb97b99a2238c197b85e4b91",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国艺术设计史》_第十章 艰难的变革——现代时期的设计.md",
+      "sha256": "sha256:423763ed0c7dfc8ce9a60d887956765db667470b0184c38eff01f49c2671e57b",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:7a6748ab1ffaa2a4fa63b924b50ea26579a71cfbee5a79d977ff6066b5a2459c",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国艺术设计史》_第九章 专制的文化——明清时期的设计.md",
+      "md/《中国艺术设计史》_第十章 艰难的变革——现代时期的设计.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 108,
+    "source_blocks_reviewed": 108,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 1883,
+    "scope_lines_reviewed": 1883
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f8a5f3a75ad4e8268bfd17d55a3e4712348a074ff4b7a72691186cc543fb927a",
+    "semantic-units.jsonl": "sha256:480bcbc7d5f591cabbf87f1cc9f93a3a11e4654351d22cf79b08d839e29f916d",
+    "candidate-ledger.jsonl": "sha256:e3c582097f5f742faccff43a7eb3f84d234214a6c1cfc7a720269851c5bfb1b7",
+    "summary.md": "sha256:6d96abd7976ef94cddcc1e7a18e9cfc4142745755bc13bd7715a6fca32ea70a8"
+  },
+  "candidate_counts": {
+    "total": 268,
+    "by_type": {
+      "unit": 245,
+      "claim": 23
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2009-zhaonong-2026-12-14",
+    "reviewed_at": "2026-12-14T09:00:00+08:00",
+    "source_version": "sha256:7a6748ab1ffaa2a4fa63b924b50ea26579a71cfbee5a79d977ff6066b5a2459c",
+    "omission_count": 33,
+    "acceptance_boundary": "独立复读：108/108 块、1883/1883 行、268 候选（262 approve/6 defer），覆盖与指涉完整性成立。已修 3 处同音/范围错挂（朱棣→朱荻、王圻→王琦、景德镇瓷业→瓷业公司），新建正确 KU；合并紫禁城 works/places 与拱花 procedure/term 两组重复；为冯如 1909/1919 冲突加注；全局重算 source_count。残余：33 项候选/KU 级遗漏（图案、胡正言、张之洞、金陵派、五彩 5 个已有 KU 未挂接；皇太极、王思义、文征明、王概、翟金生、金简、朱权、洮砚、澄泥砚、釉里红、石印本、毛装、天井式院落、干栏式、一颗印式、碉楼、蒙古包、静宜园 18 项；乾隆花园、狮子林、网师园、沧浪亭、环秀山庄、退思园、个园、寄啸山庄、寄畅园、豫园 10 项园林）；16 处 span 指向相邻块；6 项薄证据立目；冯如冲突、清东陵 su-18 误判、55 个 existing 参考文献未同步；defer 中的江南制造总局应作 existing；publication sub_type 泛化。图版未视觉核验。"
+  }
+}

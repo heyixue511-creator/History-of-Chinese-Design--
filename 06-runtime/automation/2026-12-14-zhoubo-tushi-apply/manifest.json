@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-zhoubo-tushi-apply",
+  "goal": "中国现代文字设计图史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2018-zhoubo-zhongguo-xiandai-wenzi-sheji-tushi/candidate-ledger.jsonl",
+      "rows": 174,
+      "sha256": "sha256:36d5fe2c3030e8e23d5738080d6af488d5fb69002b182896061b2d568cd91e72"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-zhoubo-tushi-apply/apply-plan.jsonl",
+      "rows": 144,
+      "create_units": 110,
+      "updated_existing": 0,
+      "claims": 34,
+      "deferred": 30,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-zhoubo-tushi-apply/candidate-decision-ledger.jsonl",
+      "rows": 318
+    }
+  },
+  "verification": {
+    "kunits_created": 110,
+    "existing_targets_updated": 0,
+    "claims_created": 34,
+    "deferred": 30,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:5a1e43668d25c8832d6b2a387ac04584d81a8d8c3822b7e51f764673eabc430e",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

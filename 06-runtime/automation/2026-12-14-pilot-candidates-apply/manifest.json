@@ -1,0 +1,36 @@
+{
+  "work_package": "2026-12-14-pilot-candidates-apply",
+  "goal": "试点《中国现代设计教育发展历程研究》第一章第 5 步：裁决 96 个候选并写回 KU/claim。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2014-yuanxuyang-zhongguo-xiandai-sheji-jiaoyu/candidate-ledger.jsonl",
+      "rows": 129,
+      "sha256": "sha256:1be9efd2f2b12e982a5b2a7a1eefa331373eb69872d2fc50e5ff6289b12c4cb7"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-pilot-candidates-apply/apply-plan.jsonl",
+      "rows": 92,
+      "create_units": 78,
+      "claims": 13,
+      "deferred": 34,
+      "rejected": 4
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-pilot-candidates-apply/candidate-decision-ledger.jsonl",
+      "rows": 220
+    }
+  },
+  "verification": {
+    "kunits_created": 78,
+    "claims_created": 13,
+    "deferred": 34,
+    "rejected": 4,
+    "claim_registry_sha256": "sha256:1e5e22ce2a37c6aaf053c4790189d529d1320ec0e26b357dd553a36de0c561ef",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

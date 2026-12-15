@@ -1,0 +1,75 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2014-wuyongmei-lipeide-tuxiang-yu-shangye-wenhua",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《圖像與商業文化：分析中國近代廣告》_第二章 二十世紀初期英美煙公司在中國的廣告活動.md",
+      "sha256": "sha256:c424568589c59faf2ebaaa29528ea3bffb3c3d66b86020e9571298b9a6ef550c",
+      "role": "primary_text_chapter",
+      "language": "zh-Hant"
+    },
+    {
+      "path": "md/《圖像與商業文化：分析中國近代廣告》_第六章 戰前上海日商廣告的調適與本地化.md",
+      "sha256": "sha256:57f6fec3f8cff1fbf39369c65f5e912ffb0806f1d8a42699f35b6338f26c04ed",
+      "role": "primary_text_chapter",
+      "language": "zh-Hant"
+    },
+    {
+      "path": "md/《圖像與商業文化：分析中國近代廣告》_第七章 戰前上海印刷界的日中交流.md",
+      "sha256": "sha256:6c54aeb8c38b19a2d6a3fa3d5e39d85e7c68047b22e49667817ffe0fecb5177d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hant"
+    },
+    {
+      "path": "md/《圖像與商業文化：分析中國近代廣告》_第八章 銷售衛生及美的現代性.md",
+      "sha256": "sha256:c6527a2c0c27c1d253151ba6b5a838884d74c118b850eafab2f5c68363a745b6",
+      "role": "primary_text_chapter",
+      "language": "zh-Hant"
+    }
+  ],
+  "input_fingerprint": "sha256:9894d426c56690c7fe2b81790d60659c4d3aa5186b1a29fe9b9fe2debdf8f825",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《圖像與商業文化：分析中國近代廣告》_第二章 二十世紀初期英美煙公司在中國的廣告活動.md",
+      "md/《圖像與商業文化：分析中國近代廣告》_第六章 戰前上海日商廣告的調適與本地化.md",
+      "md/《圖像與商業文化：分析中國近代廣告》_第七章 戰前上海印刷界的日中交流.md",
+      "md/《圖像與商業文化：分析中國近代廣告》_第八章 銷售衛生及美的現代性.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 139,
+    "source_blocks_reviewed": 139,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 4,
+    "scope_assets_reviewed": 4,
+    "scope_lines_total": 613,
+    "scope_lines_reviewed": 613
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:80b39d791a1fbd320463932aee44e955f13a2aac90052a1bb25a2f06359a55b2",
+    "semantic-units.jsonl": "sha256:0435394d1cd17ea6dda3715d9702b936125f587eef6463ed3b173389606cd778",
+    "candidate-ledger.jsonl": "sha256:d32391738705643dc41b9ade9a82a291a4fb37e6a006f5673bb74bff06267768",
+    "summary.md": "sha256:a6e0bd536da0b609e6fa39196691d9f78e2b9832f96c849ce852266045114998"
+  },
+  "candidate_counts": {
+    "total": 191,
+    "by_type": {
+      "unit": 151,
+      "claim": 40
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2014-wuyongmei-2026-12-14",
+    "reviewed_at": "2026-12-14T07:30:00+08:00",
+    "source_version": "sha256:9894d426c56690c7fe2b81790d60659c4d3aa5186b1a29fe9b9fe2debdf8f825",
+    "omission_count": 23,
+    "acceptance_boundary": "独立复读 conditional_pass：139/139 块、613/613 行、191 候选（179 approve/12 defer），第七/八章缺第一节属来源本身，未补写。复读报告的写回核验是在父仓库路径上做的（2570 KU/0 引用），不适用于独立工作区；ws1851 实测 147 个 KU、435 处引用含本来源，写回成立。残余：23 个高置信遗漏簇（15 unit 簇/17 个命名实体 + 8 claim 簇，如平文、美國/帝國煙草、英國秘密情報局、上野寫真館、篠田宗平、太田胃散、安住化學、滿洲肥皂廠、淨土真宗本願寺上海分寺、大阪府立商品陳列所、農商務省、津村順天堂、中東/晚春堂藥房、長與專齋/後藤新平，以及買辦依賴、廣告網、日商本地化、仁丹銷售網等 claim）；12 defer 中 6 条理由不实；30–40 条单句 approve 偏宽；OCR/版面残留（L81 倒序、L211 替换符、L145‘城’、L23‘零薑’）未逐条注；品牌/制造商粒度不一致；黃協塤 vs 黃協塡、閩平 vs 閔平等写法差异保留。圖版未視覺核驗。"
+  }
+}

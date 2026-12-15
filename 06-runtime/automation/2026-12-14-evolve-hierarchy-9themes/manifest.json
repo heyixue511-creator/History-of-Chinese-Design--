@@ -1,0 +1,13 @@
+{
+  "work_package": "2026-12-14-evolve-hierarchy-9themes",
+  "profile": "hierarchy-pilot-v1",
+  "goal": "v0.2→v0.3：新增 9 Theme / 27 Topic，扩展挂载未挂载 KU。",
+  "date": "2026-12-14",
+  "new_themes": 9,
+  "new_topics": 28,
+  "newly_mounted": 461,
+  "total_themes": 14,
+  "total_topics": 45,
+  "total_mounted": 1101,
+  "boundary": "只对未挂载 KU 做关键词/描述首段明确匹配；未匹配者保持未挂载。"
+}

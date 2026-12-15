@@ -1,0 +1,54 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2014-yuanxuyang-zhongguo-xiandai-sheji-jiaoyu",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国现代设计教育发展历程研究》_第一章 中国艺术设计教育的滥觞期——晚清的工艺教育.md",
+      "sha256": "sha256:827cab5fa59636bdb5be67005c1307c2c39b00457241fe96ddbcd8b5e0c82af4",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:c351e4e8c1012de5378d8e059d55d1d9ab5d7a156cf3291935fb5757a975a6b5",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国现代设计教育发展历程研究》_第一章 中国艺术设计教育的滥觞期——晚清的工艺教育.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 88,
+    "source_blocks_reviewed": 88,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 183,
+    "scope_lines_reviewed": 183
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:adc993c603b5399f81d997fe7fccf95d751a04cece296a8165a8873452111092",
+    "semantic-units.jsonl": "sha256:a3421733ed2498d5af30d771aaae03830883805ca66c40ceeb0ef51177b5617a",
+    "candidate-ledger.jsonl": "sha256:1be9efd2f2b12e982a5b2a7a1eefa331373eb69872d2fc50e5ff6289b12c4cb7",
+    "summary.md": "sha256:b61f2bb88cc55638c30ba604f0ee2a1cd50418897b5b628a76b8f9212dcf3c51"
+  },
+  "candidate_counts": {
+    "total": 129,
+    "by_type": {
+      "unit": 116,
+      "claim": 13
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-nine-findings-review-plus-delta-review-2026-12-14",
+    "reviewed_at": "2026-12-14T02:00:00+08:00",
+    "source_version": "sha256:c351e4e8c1012de5378d8e059d55d1d9ab5d7a156cf3291935fb5757a975a6b5",
+    "omission_count": 0,
+    "acceptance_boundary": "独立复读首轮发现 9 处遗漏与 4 条无来源出版物候选，delta 复读又发现洋务运动参与者字段越出 span、周湘等三人与徐蔚南/中国美术工艺、京师同文馆的 block 指向错位。已撤回 4 个外部知识出版物 KU，把外部元数据（生卒年、出版年、部分日期）从字段移除或改为来源可证的表述，修正 080/087-089/031/058/066 的 span，补入姚锡光、吴汝纶、张謇、9 名日籍教习与 2 部章程的 deferred 候选，并为 b0032 补 claim、为 b0060 写具体无候选理由。残余 minor：020-022 的 span 保持 b0064（三人在 L135 出现，报告所指 b0063 为三江师范背景）；少数 institution 的 location/active_period 仍属外部常识未逐项标注；李提摩大/李提摩太异写未在 KU 字段记录。本验收只覆盖来源内语义召回与复读状态，不证明外部核实，不声称图版已视觉核验。"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-tuxiang-shangye-apply",
+  "goal": "圖像與商業文化：分析中國近代廣告 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2014-wuyongmei-lipeide-tuxiang-yu-shangye-wenhua/candidate-ledger.jsonl",
+      "rows": 191,
+      "sha256": "sha256:5bd628cbdf277355c8a9cb06a9707a9354bf449a328dec30e161a876bfa35be5"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-tuxiang-shangye-apply/apply-plan.jsonl",
+      "rows": 179,
+      "create_units": 141,
+      "updated_existing": 0,
+      "claims": 38,
+      "deferred": 12,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-tuxiang-shangye-apply/candidate-decision-ledger.jsonl",
+      "rows": 370
+    }
+  },
+  "verification": {
+    "kunits_created": 141,
+    "existing_targets_updated": 0,
+    "claims_created": 38,
+    "deferred": 12,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:6b5409db96a3ae023188af3298f4d3654bf126ec910cd7ef25b9af9078b403b9",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

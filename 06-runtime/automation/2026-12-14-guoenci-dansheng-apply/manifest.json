@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-guoenci-dansheng-apply",
+  "goal": "中国现代设计的诞生 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2008-guoenci-sujue-zhongguo-xiandai-sheji-de-dansheng/candidate-ledger.jsonl",
+      "rows": 329,
+      "sha256": "sha256:7b306c2512c25b7dc31a27633622f64dc4deed9713b2f576c55714c1ad47926d"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-guoenci-dansheng-apply/apply-plan.jsonl",
+      "rows": 146,
+      "create_units": 73,
+      "updated_existing": 20,
+      "claims": 53,
+      "deferred": 4,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-guoenci-dansheng-apply/candidate-decision-ledger.jsonl",
+      "rows": 654
+    }
+  },
+  "verification": {
+    "kunits_created": 73,
+    "existing_targets_updated": 20,
+    "claims_created": 53,
+    "deferred": 4,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:bfcf5e6801113fb5d8dd2f5c0793a544afc355b24e8d02b5b0871a4cd3214aba",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

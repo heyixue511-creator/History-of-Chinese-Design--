@@ -1,0 +1,70 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2021-shenyu-guannian-de-yanjin",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《观念的演进：中国现代设计史》_第二章 早期中国现代设计观念的源流.md",
+      "sha256": "sha256:bdeb48893b232486ccb558671cfb0ed6413b6d6fa4d8f7c41a09d894a06c0cf7",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《观念的演进：中国现代设计史》_第三章 国际现代主义设计观念在中国的释放.md",
+      "sha256": "sha256:b11cf85cbc8cd00d73e489e8119a25b0979a7f3d0178e0f4b8a5a21dd409d6e9",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:58f312a7bcb66a33df8a08ff70333e148a94d7d7b98f565db6fa29c145acf85b",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《观念的演进：中国现代设计史》_第二章 早期中国现代设计观念的源流.md",
+      "md/《观念的演进：中国现代设计史》_第三章 国际现代主义设计观念在中国的释放.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 113,
+    "source_blocks_reviewed": 113,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 291,
+    "scope_lines_reviewed": 291
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:276d7128a664eab50f5576dcdc357ea7d813cb48c1dca86db4915843971bccd9",
+    "semantic-units.jsonl": "sha256:9339ba2f3fc98b883a28829e516c3ada87299e549c5a97117ec11c8bc7189f4e",
+    "candidate-ledger.jsonl": "sha256:104df4ce471b161ff6d0116810f033ce8e678c2e169068df172b82b4ac414b73",
+    "summary.md": "sha256:a6a3b7ce62951f75b8562bf9d549e5e4e8790a309e7b387131145353a9f9f873"
+  },
+  "candidate_counts": {
+    "total": 207,
+    "by_type": {
+      "unit": 193,
+      "claim": 14
+    },
+    "by_unit_type": {
+      "event": 18,
+      "institution": 45,
+      "person": 57,
+      "procedure": 5,
+      "publication": 22,
+      "term": 26,
+      "work": 20
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2021-shenyu-guannian-de-yanjin-2026-12-14",
+    "reviewed_at": "2026-12-14T05:00:00+08:00",
+    "source_version": "sha256:58f312a7bcb66a33df8a08ff70333e148a94d7d7b98f565db6fa29c145acf85b",
+    "omission_count": 8,
+    "acceptance_boundary": "独立复读发现 8 项遗漏（6 语义 + 2 existing_target 漏判）及写回覆盖问题。已运行全局来源修复，为 20 个 KU 补回本源（含康有为、月份牌、庞薰琍、实业救国 4 个被覆盖项），并修正魏源乱码标题。残余 findings：《图案的目的与意义》及“图案是工艺之母”等 6 项语义未立候选；康有为/月份牌在 candidate ledger 仍记 novel（KU 已补源）；claim-004 将作者广义/狭义判语归给陈之佛；claim-013 span 仅 L100–101；134 条 defer 理由模板化；部分术语 span 不精确。omission_count 8 已如实记录，不伪装为已闭合。图版未视觉核验。"
+  }
+}

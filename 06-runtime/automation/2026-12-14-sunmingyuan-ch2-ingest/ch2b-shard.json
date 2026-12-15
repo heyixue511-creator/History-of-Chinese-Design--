@@ -1,0 +1,41 @@
+{
+  "doc_id": "2026-12-14-sunmingyuan-ch2-ingest",
+  "source_file": "md/《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+  "shard_prefix": "ch2b",
+  "line_range": {
+    "first": 284,
+    "last": 509,
+    "total_lines": 509,
+    "excluded_line": 283
+  },
+  "coverage": {
+    "blocks": 88,
+    "lines_covered": 226,
+    "gaps": [],
+    "first_line": 284,
+    "last_line": 509,
+    "continuous": true
+  },
+  "semantic_units": 12,
+  "candidates": {
+    "total": 98,
+    "unit": 85,
+    "claim": 13
+  },
+  "decisions": {
+    "approve": 64,
+    "defer": 34,
+    "unit_approve": 51,
+    "unit_defer": 34,
+    "claim_approve": 13,
+    "claim_defer": 0
+  },
+  "coverage_self_check": {
+    "first_is_284": true,
+    "last_is_509": true,
+    "no_gaps": true,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0
+  },
+  "generated_at": "2026-12-14T13:00:00+08:00"
+}

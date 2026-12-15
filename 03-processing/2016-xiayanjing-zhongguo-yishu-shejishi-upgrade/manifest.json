@@ -1,0 +1,61 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2016-xiayanjing-zhongguo-yishu-shejishi-upgrade",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国艺术设计史（升级版）》_第九章 明清时期的设计渐变.md",
+      "sha256": "sha256:95d201c0c02471ae7211aec91f78321e8581b1d8494249b9c67fcabd9bccc696",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国艺术设计史（升级版）》_第十章 近现代史上的设计更新.md",
+      "sha256": "sha256:ba26ad3cd1f3028d7338f214f23a24c7c29b7b286f766c33d893d8ee05f02c58",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:fce8d1cf2b6a532c553699b8668f1782ad7bf504ac7721ed8c3b02d05a34a201",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国艺术设计史（升级版）》_第九章 明清时期的设计渐变.md",
+      "md/《中国艺术设计史（升级版）》_第十章 近现代史上的设计更新.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 319,
+    "source_blocks_reviewed": 319,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 1015,
+    "scope_lines_reviewed": 1015
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:4542f188a99c65c77ce1a9daf3b70a3bcfcc247afc416a36efcf03ea4f2d0a85",
+    "semantic-units.jsonl": "sha256:348645df1483285e8c13b19742d602034055bd9ca38627cd8dfe5165dc17d17c",
+    "candidate-ledger.jsonl": "sha256:127e813be4feb8602eef5e3fa0bfadbad4092860372dac45645d1aa8fe31d6c5",
+    "summary.md": "sha256:464d785c52a3be810875600a60356749e21fb7c906df72cc815cac50307ab913"
+  },
+  "candidate_counts": {
+    "total": 234,
+    "by_type": {
+      "unit": 216,
+      "claim": 18
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2016-xiayanjing-2026-12-14",
+    "reviewed_at": "2026-12-14T10:00:00+08:00",
+    "source_version": "sha256:fce8d1cf2b6a532c553699b8668f1782ad7bf504ac7721ed8c3b02d05a34a201",
+    "omission_count": 19,
+    "acceptance_boundary": "独立复读 pass_with_findings：319/319 块、1015/1015 行、234 候选（209 approve/25 defer），84 个 existing_target 追加来源，source_count 191/191 一致。残余：约 19 组候选召回遗漏（缂丝、书籍装帧、近代室内设计、明代丝织四大产区、素三彩、沙船/鸟船/福船/广船、十竹斋画谱/笺谱、孙中山等，其中多项已有 KU 未挂接）；claim-137 span 错位（应为 L449–450/b0136，现 L441–442/b0134）；7 处严重过宽 span（天工开物、绣谱、园冶、鲁班经、张光宇等）；13 个 novel 写回时命中同名 KU 但 ledger 未回写 existing_target；5 个 deferred 对象已有 KU（毛晋、张仃、吴劳、闻一多、叶灵凤）；103/191 个 KU 参考文献只列 1 部书；状态文件与 summary 生命周期不一致已刷新；中山装四维四袋/五权五钮寓意未单列 claim。图版未视觉核验。"
+  }
+}

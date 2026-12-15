@@ -1,0 +1,61 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2010-tianzibing-zhongguo-gongyi-meishushi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国工艺美术史（修订本）》_第十一章 清代的工艺美术.md",
+      "sha256": "sha256:4a2295d5a56ba7c0b1311a02484437f46560d9e633749ef83c7399bb7ffa836d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国工艺美术史（修订本）》_第十二章 近代的工艺美术.md",
+      "sha256": "sha256:f677a5eb724817c8fa1c6f0c40a5867b840c99cf009026b91369557f71589905",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:5ffbfb0cc488896612af18d55aa1dc2cc952071b904f94fa87f1c3b56befa7d2",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国工艺美术史（修订本）》_第十一章 清代的工艺美术.md",
+      "md/《中国工艺美术史（修订本）》_第十二章 近代的工艺美术.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 156,
+    "source_blocks_reviewed": 156,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 320,
+    "scope_lines_reviewed": 320
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:056367ccfa6f5f78c1d56ebb0266cc5edfdf246aba7c38e0b20929eeed6676a0",
+    "semantic-units.jsonl": "sha256:dde1f9f5f0b2a5f7d2354031d813b2db7f511325aef62f491f992bfeb0657aaf",
+    "candidate-ledger.jsonl": "sha256:17dcbaa5fc8c02bb28c13ca09c607cf1379be285ffd399febbf81d1dd5246f26",
+    "summary.md": "sha256:5bce30604a39906cba7576132ac8158c2f9f32c2cbe0e07c63e9733434e73d6d"
+  },
+  "candidate_counts": {
+    "total": 184,
+    "by_type": {
+      "unit": 155,
+      "claim": 29
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2010-tianzibing-2026-12-14",
+    "reviewed_at": "2026-12-14T07:00:00+08:00",
+    "source_version": "sha256:5ffbfb0cc488896612af18d55aa1dc2cc952071b904f94fa87f1c3b56befa7d2",
+    "omission_count": 20,
+    "acceptance_boundary": "独立复读 conditional_pass：156/156 块、320/320 行、184 候选（94 approve/90 defer），缺第一节/第五节属来源本身，未补写。已全局重算 source_count、修正分期标签（694 个 KU 的‘晚清民国’改为‘中国设计史’）、补泥人张世系异文注。残余：20 项候选召回遗漏（16 完全未召回 + 4 仅局部召回，如招贤馆、蜀锦、宁夏地毯、皮球花、洞天清禄集、玉铨斋、绿石斋、大禹开山图、广东新语、洋天利/德兴成/达古斋，及 4 条评价类 claim）；5 个跨包合并 KU 正文只反映另一来源、参考文献只列一部书；泥人张世系 2005/2010 两说并存已注记待 reconcile；claim-017/011/013/014/024 等类型宜改 evaluation/interpretation；90 条 defer 理由模板化，约 20 项门槛可议；部分 KU 正文把分期/评价直接陈述。图版未视觉核验。"
+  }
+}

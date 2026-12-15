@@ -1,0 +1,245 @@
+{
+  "work_package": "2026-12-14-pilot-mechanical-merge",
+  "goal": "合并 2014 试点与 1992 机械简史的 9 个同名 KU，恢复双来源与 source_count 2。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "merged_units": 15,
+  "book2_candidates_marked_existing": 15,
+  "plans": [
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/events/jiawu-zhanzheng.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-050",
+      "entity": "甲午战争",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:1ead7957d1c0c318ddc85a58934828a0da12efdbd0cb3cb2a5319ed2e0a49471",
+      "bytes": 2582,
+      "lines": 75,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/events/yangwu-yundong.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-049",
+      "entity": "洋务运动",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:23fd4b0c38c3a4dd1d6e3854531784601a0fed91ad627b4c8faddf023c692e02",
+      "bytes": 2941,
+      "lines": 78,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/events/yapian-zhanzheng.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-047",
+      "entity": "鸦片战争",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:4fc9d0a772f8f641912b73b41ee274944e20b567215dcd49f602c1180e6114b2",
+      "bytes": 2622,
+      "lines": 76,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/lin-zexu.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-002",
+      "entity": "林则徐",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:92f23af32b108b0a9f36acff3486f4e8ef649927f7e43116ed888240b405341a",
+      "bytes": 2697,
+      "lines": 78,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/ri-yige.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-078",
+      "entity": "日意格",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:66f07f238b2e00fe29f3c0fefd592acb16ba3c9f9f5396613daede479d59f341",
+      "bytes": 2560,
+      "lines": 77,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/shen-baozhen.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-076",
+      "entity": "沈葆桢",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:1c9ccde5ac80c385da0afdc2b668a3760dcbef6260de71258d78769114122aee",
+      "bytes": 2655,
+      "lines": 77,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/wei-yuan.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-003",
+      "entity": "魏源",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:303582b22b363899e2ae6339c32f3a9ac3537c8b2782791187893e08a06c6106",
+      "bytes": 2734,
+      "lines": 78,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/zhang-zhidong.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-077",
+      "entity": "张之洞",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:827dae77cc89700e517af488812e7431820bac7bee7472f9020127269c89209f",
+      "bytes": 2762,
+      "lines": 79,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/zheng-guanying.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-075",
+      "entity": "郑观应",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:688246ad14b572ed36dcc103e258358b045e039406e19477e9b0402d0ae06fe3",
+      "bytes": 2750,
+      "lines": 77,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/persons/zuo-zongtang.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-010",
+      "entity": "左宗棠",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:5af8d510ea417457831173ca5794eb3300c2951cf9b5ec231c098be5f4ff4ac0",
+      "bytes": 2661,
+      "lines": 78,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/terms/guimao-xuezhi.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-065",
+      "entity": "癸卯学制",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:dde45f7cabfabc698b035b5fd3669bd0f9ae30d17a2b8205e7c958a67d05b8a2",
+      "bytes": 3020,
+      "lines": 79,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/terms/zhongti-xiyong.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-062",
+      "entity": "中学为体，西学为用",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:142946962e1b0ae3af3fff16e68abe38cb8b19f78606d7690a4fc7394fffe8bb",
+      "bytes": 2905,
+      "lines": 78,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/institutions/fujian-chuanzheng-xuetang.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-025",
+      "entity": "福建船政学堂",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:6f61e8e1bc91a58d8e79fab3aaeefa65556d1a6fec1602aa7d6504c0a6ed161c",
+      "bytes": 3203,
+      "lines": 83,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/institutions/jiangnan-zhizao-zongju.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-020",
+      "entity": "江南制造局",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:2f442d3f82f4fa5b1a03b9193a3e77276b122f08481cb7f2747cf3aeb5f243e8",
+      "bytes": 2781,
+      "lines": 79,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "update",
+      "target_ref": "04-knowledge/units/institutions/jiangnan-zhizao-gongyi-xuetang.md",
+      "candidate_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi:cand-unit-026",
+      "entity": "江南制造局工艺学堂",
+      "before": {
+        "source_count": 1
+      },
+      "after_sha256": "sha256:6f08db98755dc003694eb5856b538a81088e4911f580a3a52c9c7a301001b354",
+      "bytes": 2873,
+      "lines": 79,
+      "note": "合并 2014 试点来源与 1992 机械简史来源，source_count 1→2"
+    },
+    {
+      "action": "withdraw",
+      "target_ref": "04-knowledge/units/institutions/fuzhou-chuanzheng-xuetang.md",
+      "candidate_id": null,
+      "entity": null,
+      "before": {
+        "exists": true
+      },
+      "after_sha256": null,
+      "bytes": null,
+      "lines": null,
+      "note": "别名文件合并到 fujian-chuanzheng-xuetang"
+    },
+    {
+      "action": "withdraw",
+      "target_ref": "04-knowledge/units/institutions/jiangnan-zhizaoju.md",
+      "candidate_id": null,
+      "entity": null,
+      "before": {
+        "exists": true
+      },
+      "after_sha256": null,
+      "bytes": null,
+      "lines": null,
+      "note": "别名文件合并到 jiangnan-zhizao-zongju"
+    },
+    {
+      "action": "withdraw",
+      "target_ref": "04-knowledge/units/institutions/jiangnan-gongyi-xuetang.md",
+      "candidate_id": null,
+      "entity": null,
+      "before": {
+        "exists": true
+      },
+      "after_sha256": null,
+      "bytes": null,
+      "lines": null,
+      "note": "别名文件合并到 jiangnan-zhizao-gongyi-xuetang"
+    }
+  ],
+  "boundary": "只合并确有同名的对象；未合并断言；未改来源。"
+}

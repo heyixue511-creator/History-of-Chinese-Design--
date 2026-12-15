@@ -1,0 +1,16 @@
+{
+  "targets": [
+    {
+      "unit": "04-knowledge/units/terms/guimao-xuezhi.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/zhongti-xiyong.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/yuefenpai.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/tu-an.md"
+    }
+  ]
+}

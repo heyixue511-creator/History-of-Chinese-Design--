@@ -1,0 +1,86 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2005-ruanchunchun-huguanghua-zhongguo-jinxiandai-meishushi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国近现代美术史（1911—1949）》_第一编 第四章 风行一时的通俗美术.md",
+      "sha256": "sha256:01424e80de791d505eeac4c9c5fa01e2a0a7eaabf832593cfc4bfb8b99a9531d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代美术史（1911—1949）》_第一编 第六章 工艺美术的变迁.md",
+      "sha256": "sha256:947ff9630e5eb5fc5fca1d2eec50ed345d6b75d9ef5a067cb0bc5063b9ae7b83",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代美术史（1911—1949）》_第一编 第七章 建筑形式的更变与摄影的崛起.md",
+      "sha256": "sha256:92a64fa94ff80fad98134b71c1210d38241c18c3860d23fd76a5d018518584e9",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代美术史（1911—1949）》_第二编 第八章 民国工艺美术的中兴.md",
+      "sha256": "sha256:5d6fdaadc6d8f9845ee851641a2510410faa23eb875e920c83e78cfea24987a1",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:9fbd6433d98edc5c57aa7671176d9e4c65edf0bc10428d1bd2271adf4f741805",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国近现代美术史（1911—1949）》_第一编 第四章 风行一时的通俗美术.md",
+      "md/《中国近现代美术史（1911—1949）》_第一编 第六章 工艺美术的变迁.md",
+      "md/《中国近现代美术史（1911—1949）》_第一编 第七章 建筑形式的更变与摄影的崛起.md",
+      "md/《中国近现代美术史（1911—1949）》_第二编 第八章 民国工艺美术的中兴.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 82,
+    "source_blocks_reviewed": 82,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 4,
+    "scope_assets_reviewed": 4,
+    "scope_lines_total": 576,
+    "scope_lines_reviewed": 576
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:24798cc4c79216e842216c8ccd9aafe2dcf808411b2040da282c1fc60832142d",
+    "semantic-units.jsonl": "sha256:545d74e19724242a5f5973ddd0e58bf6318f3aaf96a4acb8fb584bad7a582be8",
+    "candidate-ledger.jsonl": "sha256:addfdcc14bb4e205fc9804bb765dbf64be0b5d4ee84496ee3f3a0f26647b4fe9",
+    "summary.md": "sha256:d895393ad92ecf064aec77e17fca10c764e73ec8a0b68ae0ea4d668caedf8a3c"
+  },
+  "candidate_counts": {
+    "total": 139,
+    "by_type": {
+      "unit": 113,
+      "claim": 26
+    },
+    "by_knowledge_match": {
+      "novel": 123,
+      "existing_target": 13,
+      "potential_duplicate": 3
+    }
+  },
+  "boundary_notes": [
+    "美术史为相邻领域，design_bridge 逐条说明与设计史/设计教育的可证连接，不作等同。",
+    "图版未视觉核验，图版判断仅依据图注与正文；相关块已在 notes 中注明。",
+    "第四章章末含 OCR 残片，未据残片补写来源没有的内容。",
+    "第七章文件末含第二编导论、第八章文件末含第三编导论与注释，均按文件完整覆盖，但不据以补写。"
+  ],
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2005-jinxiandai-meishu-2026-12-14",
+    "reviewed_at": "2026-12-14T06:30:00+08:00",
+    "source_version": "sha256:9fbd6433d98edc5c57aa7671176d9e4c65edf0bc10428d1bd2271adf4f741805",
+    "omission_count": 14,
+    "acceptance_boundary": "独立复读 PASS_WITH_FINDINGS：82/82 块、576/576 行、139 候选（136 approve/3 defer），邻章与 OCR 边界处理正确。已合并月份牌两个 KU、清理点石斋旧 target_ref、重算 source_count。残余：14 项次要具名实体未立目（钱病鹤、刘伯良、朱芝轩、李澍丞、高剑父、但杜宇、田子琳、金蟾香、张秋镇/东昌府年画与三家画店、林清卿、朱子常、蒋金辉、陈毕国夫妇、金福忠）；cand-unit-105 景泰蓝把来源‘景德年间’静默改为‘景泰年间’；cand-unit-032/024/091 有来源外或过度具体表述；claim-006‘沈氏兄弟’可微调；6 处 block_ids 与 span 不完全对应；3 条 defer 理由模板失真；月份牌合并后部分候选 target 已重写；manifest 旧边界说明已清理。美术教育/美术史为相邻领域，design_bridge 逐条保留；图版未视觉核验。"
+  }
+}

@@ -1,0 +1,59 @@
+﻿{
+  "empty_body": [],
+  "empty_frontmatter_values": [],
+  "missing_sections": [],
+  "text_corruption": [],
+  "title_format": [
+    {
+      "file": "04-knowledge/units/terms/postscript.md",
+      "issue": "title 未统一为中英双语: PostScript（Postscript）"
+    },
+    {
+      "file": "04-knowledge/units/terms/typography.md",
+      "issue": "title 未统一为中英双语: Typography（Typography）"
+    }
+  ],
+  "duplicate_titles": [],
+  "cross_type_same_name": [],
+  "body_verify_vs_fm": [],
+  "local_file_broken": [],
+  "body_type_residue": [],
+  "h1_in_body": [],
+  "english_headings": [],
+  "placeholder_content": [],
+  "fm_body_verify_conflict": [],
+  "type_summary": [
+    {
+      "type": "events",
+      "count": 81
+    },
+    {
+      "type": "institutions",
+      "count": 299
+    },
+    {
+      "type": "persons",
+      "count": 418
+    },
+    {
+      "type": "places",
+      "count": 25
+    },
+    {
+      "type": "procedures",
+      "count": 30
+    },
+    {
+      "type": "publications",
+      "count": 209
+    },
+    {
+      "type": "terms",
+      "count": 428
+    },
+    {
+      "type": "works",
+      "count": 145
+    }
+  ]
+}

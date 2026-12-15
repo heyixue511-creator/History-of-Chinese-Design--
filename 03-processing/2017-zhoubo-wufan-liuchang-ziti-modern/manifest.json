@@ -1,0 +1,54 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2017-zhoubo-wufan-liuchang-ziti-modern",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《字体摩登：字体书与中国现代文字设计的再发现（1919—1955）》_第一部分.md",
+      "sha256": "sha256:e12be029e5bad60f14c53a7238b99cbdfdd88ec700ca2754f8d9e1d69369e1a4",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:938f2432bf457512c5ad805e8baac6dbee3fd0d19f89f179d2d12f9d3dc3ca76",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《字体摩登：字体书与中国现代文字设计的再发现（1919—1955）》_第一部分.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 87,
+    "source_blocks_reviewed": 87,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1197,
+    "scope_lines_reviewed": 1197
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:162f6244e7e645eaece4189f30d5264fa5fc420ed5b1cceca7dec8483f66f3e2",
+    "semantic-units.jsonl": "sha256:c11e0fecb0e00e289e4dc54ff9d147b3234c4c65a9b071bd01cdf34f4aa22941",
+    "candidate-ledger.jsonl": "sha256:95357d63cf31714f4ed28b23fd90a21441a1fc08fa20f4242f2e19b7b86f47cd",
+    "summary.md": "sha256:b46d204cd8b007e828af5516673389b775671e325fd781d57915c8f9de2a2ed5"
+  },
+  "candidate_counts": {
+    "total": 147,
+    "by_type": {
+      "unit": 132,
+      "claim": 15
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2017-ziti-modern-2026-12-14",
+    "reviewed_at": "2026-12-14T08:00:00+08:00",
+    "source_version": "sha256:938f2432bf457512c5ad805e8baac6dbee3fd0d19f89f179d2d12f9d3dc3ca76",
+    "omission_count": 8,
+    "acceptance_boundary": "独立复读：87/87 块、1197/1197 行、147 候选（126 approve/21 defer），147 候选全部写回或可追溯 defer。已修 claim-registry 的 `*_claim_claim` 双后缀（全局）与 summary 状态。残余：8 项实质遗漏（和田斐太《装饰文字》、清水音羽《包装图案和意匠文字》、岛田正夫《图案文字与图案资料》、大沼知之《新式图案文字》、松尾哲太郎《制图用文字》、黄锐、〈三日画报〉、火炬日报出版社）；7 个候选未挂到 source-map 块（开明书店、大东书局、东方杂志社、时代图书公司、申时电讯社等）；b0038 图版块类型与陈之佛论述混排；15 个 existing_target 追加来源但在 apply-plan 缺 update 记录；6 个图注级 approve 偏薄；cand-unit-069《图案法讲义》与 112 图案字的 dedup 判断待复核；claim-011 宜为 interpretation；1937/1939 等年份异文未在条目级逐条提示。图版/书影未视觉核验。"
+  }
+}

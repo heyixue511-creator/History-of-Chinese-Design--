@@ -1,0 +1,9 @@
+{
+  "work_package": "2026-12-14-relation-pilot",
+  "profile": "relation-pilot-v1",
+  "goal": "从 KU 明确事实建立首批 KU-KU 关系，重建 relation-index。",
+  "date": "2026-12-14",
+  "relations": 27,
+  "candidates": 27,
+  "boundary": "只收作者/创作者/隶属/地点/出版关系；未收仅共现或层级候选。"
+}

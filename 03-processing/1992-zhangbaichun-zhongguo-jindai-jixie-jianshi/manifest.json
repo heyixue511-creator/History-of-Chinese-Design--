@@ -1,0 +1,75 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国近代机械简史》_第一篇 第一章 创办军事工业.md",
+      "sha256": "sha256:6884ff05466ba40e4fe0f34fd5892206cdf5afa6e776e5b19c46a496decfec91",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近代机械简史》_第一篇 第二章 民用机械的输入与民营机械工业.md",
+      "sha256": "sha256:f56e39dce98872e1920a5927b3d1914f32237700c0129f89d717a128a8a81b2c",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近代机械简史》_第一篇 第三章 近代机械的仿制.md",
+      "sha256": "sha256:87c05e540d652194489ef14285490830d1a3e9ac81fecb061f900ad5efee1006",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近代机械简史》_第一篇 第四章 机械工程教育的肇始.md",
+      "sha256": "sha256:48f2b6735530682dd2ebf43cd3d467f1a04318db4f13d12802a9626fe69fd491",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:9c5acaa34dbc1493563a379ed6dd4a49b24749c81f24bd3a5752276c10e417e0",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国近代机械简史》_第一篇 第一章 创办军事工业.md",
+      "md/《中国近代机械简史》_第一篇 第二章 民用机械的输入与民营机械工业.md",
+      "md/《中国近代机械简史》_第一篇 第三章 近代机械的仿制.md",
+      "md/《中国近代机械简史》_第一篇 第四章 机械工程教育的肇始.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 135,
+    "source_blocks_reviewed": 135,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 4,
+    "scope_assets_reviewed": 4,
+    "scope_lines_total": 281,
+    "scope_lines_reviewed": 281
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:22731af78887742db26b8037fcd8a891902828a42059004fd39e7d499c3b8d19",
+    "semantic-units.jsonl": "sha256:3d958f247f4bf82d63639072c4d028769aaf755ff4460d0d7edd3cadcba5341e",
+    "candidate-ledger.jsonl": "sha256:f77bdefe15a411cc4a8ea84f66df8eb2e317df55d47051096a404396750af09e",
+    "summary.md": "sha256:938a3b00857bc6d39bfe321c5b201c0f0edc3b75167fc8fe66206e1cd64b7678"
+  },
+  "candidate_counts": {
+    "total": 98,
+    "by_type": {
+      "unit": 82,
+      "claim": 16
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-mechanical-history-review-2026-12-14",
+    "reviewed_at": "2026-12-14T03:30:00+08:00",
+    "source_version": "sha256:9c5acaa34dbc1493563a379ed6dd4a49b24749c81f24bd3a5752276c10e417e0",
+    "omission_count": 0,
+    "acceptance_boundary": "独立复读发现 6 处遗漏与多组跨书重复/span 问题。已补沈葆桢、张之洞、日意格、郭嵩焘、汽车、《奖给商勋章程》《暂行工艺品奖励章程；沈葆桢/张之洞/日意格与 2014 来源合并为双来源 KU；福建船政学堂、江南制造局、江南制造局工艺学堂三组机构别名已合并并删除别名文件；claim-001 删除无源的“客观启动近代化”，claim-008 去掉重复的“工作母机”并重挂块；蒸汽机车主 span 改到 ch3 L38；写回改为按 evidence_refs 分文件列 sources，避免只取主 span。残余 minor：claim-009/010/015 的 support_note 块号仍有错位；奕訢/奕䜣异体、OCR“处国人”未逐条记录；表 2 部分洋行与 25 条译著为清单抽样。本验收只覆盖来源内语义召回与复读状态，不证明外部核实，不声称图版已视觉核验。"
+  }
+}

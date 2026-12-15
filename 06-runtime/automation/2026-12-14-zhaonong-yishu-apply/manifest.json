@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-zhaonong-yishu-apply",
+  "goal": "中国艺术设计史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2009-zhaonong-zhongguo-yishu-shejishi/candidate-ledger.jsonl",
+      "rows": 268,
+      "sha256": "sha256:e3c582097f5f742faccff43a7eb3f84d234214a6c1cfc7a720269851c5bfb1b7"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-zhaonong-yishu-apply/apply-plan.jsonl",
+      "rows": 262,
+      "create_units": 181,
+      "updated_existing": 58,
+      "claims": 23,
+      "deferred": 6,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-zhaonong-yishu-apply/candidate-decision-ledger.jsonl",
+      "rows": 530
+    }
+  },
+  "verification": {
+    "kunits_created": 181,
+    "existing_targets_updated": 58,
+    "claims_created": 23,
+    "deferred": 6,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:97cafd9ed895e5ea7aa47ab5323ea7b25d7cfc8c3978d31b01713b6c12ae8ee3",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

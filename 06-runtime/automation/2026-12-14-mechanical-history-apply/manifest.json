@@ -1,0 +1,35 @@
+{
+  "work_package": "2026-12-14-mechanical-history-apply",
+  "goal": "《中国近代机械简史》第一篇第 5 步：规范 technology→term，裁决 91 个候选并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/1992-zhangbaichun-zhongguo-jindai-jixie-jianshi/candidate-ledger.jsonl",
+      "rows": 98,
+      "sha256": "sha256:b5193c6f1715f33e46e2f6106901da8197394a80933aced0def5c432caddeeca"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-mechanical-history-apply/apply-plan.jsonl",
+      "rows": 90,
+      "create_units": 74,
+      "claims": 16,
+      "deferred": 8
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-mechanical-history-apply/candidate-decision-ledger.jsonl",
+      "rows": 188
+    }
+  },
+  "verification": {
+    "kunits_created": 74,
+    "claims_created": 16,
+    "deferred": 8,
+    "normalized_technology_to_term": 0,
+    "claim_registry_sha256": "sha256:06891b306afea3f70f98b11e7e63098595d4fd4d01228c3d3a5181124c03eed4",
+    "errors": 0
+  },
+  "boundary": "机械史为相邻领域；只写技术条件与制度事实的桥接条目，不把机械技术直接等同设计史事实。"
+}

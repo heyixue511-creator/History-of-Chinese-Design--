@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-sunmingyuan-pingmian-apply",
+  "goal": "中国近现代平面设计和文字设计发展历程研究 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2021-sunmingyuan-zhongguo-jinxiandai-pingmian-wenzi/candidate-ledger.jsonl",
+      "rows": 339,
+      "sha256": "sha256:2f75118e5cfbb9fff303b6b0453e4c51ab45614d014ccc00cb27bb9eeb3a11b7"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-sunmingyuan-pingmian-apply/apply-plan.jsonl",
+      "rows": 175,
+      "create_units": 37,
+      "updated_existing": 63,
+      "claims": 75,
+      "deferred": 40,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-sunmingyuan-pingmian-apply/candidate-decision-ledger.jsonl",
+      "rows": 638
+    }
+  },
+  "verification": {
+    "kunits_created": 37,
+    "existing_targets_updated": 63,
+    "claims_created": 75,
+    "deferred": 40,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:cbc64327d9fdc61de9af30648386226628de33349b984b2084f7f3bf9f1a3242",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

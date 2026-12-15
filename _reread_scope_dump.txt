@@ -1,0 +1,635 @@
+
+
+########## STAGE1 ##########
+cand-unit-021 [unit] 麦都思
+  span L74-L74 ['b0014'] | km=existing_target ['04-knowledge/units/persons/mai-dousi.md'] | approved/approve
+  sum: 英国伦敦会传教士，创办墨海书馆。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-022 [unit] 李善兰
+  span L78-L78 ['b0014'] | km=novel [] | approved/approve
+  sum: 数学家，加入墨海书馆翻译西方数学与科学书籍。
+cand-unit-023 [unit] 华蘅芳
+  span L78-L78 ['b0014'] | km=existing_target ['04-knowledge/units/persons/hua-hengfang.md'] | approved/approve
+  sum: 数学家，参与试制‘黄鹄’号与‘恬吉’号。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-024 [unit] 徐寿
+  span L78-L78 ['b0014'] | km=existing_target ['04-knowledge/units/persons/xu-shou.md'] | approved/approve
+  sum: 化学家，参与试制轮船与江南制造局译书。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-025 [unit] 赫德
+  span L168-L172 ['b0020'] | km=novel [] | approved/approve
+  sum: 英国人，把持晚清海关近五十年，参与同文馆与世博事务。
+cand-unit-026 [unit] 沈葆桢
+  span L254-L254 ['b0024'] | km=existing_target ['04-knowledge/units/persons/shen-baozhen.md'] | approved/approve
+  sum: 船政大臣，派员赴法学习船政，主持福州船政。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-027 [unit] 傅兰雅
+  span L270-L270 ['b0025'] | km=existing_target ['04-knowledge/units/persons/fu-lanya.md'] | approved/approve
+  sum: 英国传教士，口述《西艺知新》，办《格致汇编》。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-028 [unit] 徐咏青
+  span L204-L204 ['b0022'] | km=existing_target ['04-knowledge/units/persons/xu-yongqing.md'] | approved/approve
+  sum: 月份牌画家，出土山湾工艺院。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-029 [unit] 周湘
+  span L204-L204 ['b0022'] | km=existing_target ['04-knowledge/units/persons/zhou-xiang.md'] | approved/approve
+  sum: 画家，出土山湾工艺院，后办图画传习所。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-030 [unit] 张聿光
+  span L204-L204 ['b0022'] | km=existing_target ['04-knowledge/units/persons/zhang-yuguang.md'] | approved/approve
+  sum: 书籍设计师，出土山湾工艺院。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-031 [unit] 潘衍桐
+  span L614-L616 ['b0037'] | km=novel [] | approved/approve
+  sum: 国子监司业，1884年奏请科举开设‘艺学科’。
+cand-unit-032 [unit] 李圭
+  span L500-L502 ['b0032'] | km=novel [] | approved/approve
+  sum: 浙江海关文书，1876年费城世博会中国官员，著《环游世界新录》。
+cand-unit-033 [unit] 吴友如
+  span L604-L604 ['b0036'] | km=existing_target ['04-knowledge/units/persons/wu-youru.md'] | approved/approve
+  sum: 画家，为《点石斋画报》绘制插画。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-034 [unit] 周慕桥
+  span L604-L604 ['b0036'] | km=existing_target ['04-knowledge/units/persons/zhou-muqiao.md'] | approved/approve
+  sum: 月份牌画家，为点石斋与英美烟草绘广告画。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-035 [unit] 郑观应
+  span L695-L713 ['b0040', 'b0041'] | km=existing_target ['04-knowledge/units/persons/zheng-guanying.md'] | approved/approve
+  sum: 维新思想家，著《盛世危言》，倡商战与大兴工艺。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-036 [unit] 沈寿
+  span L89-L89 ['b0015'] | km=existing_target ['04-knowledge/units/persons/shen-shou.md'] | approved/approve
+  sum: 刺绣家，与余觉办同立绣校，著《雪宦绣谱》。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-037 [unit] 余觉
+  span L89-L89 ['b0015'] | km=existing_target ['04-knowledge/units/persons/yu-jue.md'] | approved/approve
+  sum: 举人，与沈寿办同立绣校，教绘画与图案。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-038 [unit] 林则徐
+  span L226-L226 ['b0023'] | km=existing_target ['04-knowledge/units/persons/lin-zexu.md'] | approved/approve
+  sum: 清代官员，禁烟并主张自造船炮。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-039 [unit] 陈启源
+  span L361-L361 ['b0028'] | km=existing_target ['04-knowledge/units/persons/chen-qiyuan.md'] | approved/approve
+  sum: 华侨商人，办继昌隆丝厂。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-056 [unit] 墨海书馆
+  span L74-L74 ['b0014'] | km=existing_target ['04-knowledge/units/institutions/mohai-shuguan.md'] | approved/approve
+  sum: 英国伦敦会1844年在上海创办的机器印刷出版机构。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-057 [unit] 美华书馆
+  span L80-L80 ['b0014'] | km=existing_target ['04-knowledge/units/institutions/mei-hua-shuguan.md'] | approved/approve
+  sum: 美国长老会由花华圣经书房改名，1859年迁上海。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-058 [unit] 京师同文馆
+  span L182-L184 ['b0021'] | km=existing_target ['04-knowledge/units/institutions/jingshi-tongwenguan.md'] | approved/approve
+  sum: 1862年清政府在北京设的官办外语专门学校。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-059 [unit] 上海广方言馆
+  span L182-L186 ['b0021'] | km=novel [] | approved/approve
+  sum: 1863年上海设的外语与西学学堂，后并入江南制造局。
+cand-unit-060 [unit] 江南制造局
+  span L224-L228 ['b0023'] | km=existing_target ['04-knowledge/units/institutions/jiangnan-zhizao-zongju.md'] | approved/approve
+  sum: 1865年李鸿章创办的近代军事工业，附设翻译馆与工艺学堂。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-061 [unit] 江南制造局翻译馆
+  span L268-L270 ['b0025'] | km=existing_target ['04-knowledge/units/institutions/jiangnan-fanyi-guan.md'] | approved/approve
+  sum: 1868年江南制造局设的译书机构，出版工艺类书籍。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-062 [unit] 江南制造局工艺学堂
+  span L228-L228 ['b0023'] | km=existing_target ['04-knowledge/units/institutions/jiangnan-zhizao-gongyi-xuetang.md'] | approved/approve
+  sum: 江南制造局附设工艺学堂，分化学工艺、机器工艺两科。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-063 [unit] 福建船政学堂
+  span L248-L256 ['b0024'] | km=existing_target ['04-knowledge/units/institutions/fujian-chuanzheng-xuetang.md'] | approved/approve
+  sum: 1866年左宗棠奏设，分法文、英文两堂，附绘事院与艺圃。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-064 [unit] 福州船政局
+  span L246-L246 ['b0023'] | km=existing_target ['04-knowledge/units/institutions/fuzhou-chuanzhengju.md'] | approved/approve
+  sum: 左宗棠创设的近代造船工业，设铁厂、船厂与学堂。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-065 [unit] 绘事院
+  span L250-L254 ['b0024'] | km=existing_target ['04-knowledge/units/institutions/huishiyuan.md'] | approved/approve
+  sum: 福州船政局1867年设的机械制图设计教育机构，学制六年。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-066 [unit] 艺圃
+  span L254-L254 ['b0024'] | km=existing_target ['04-knowledge/units/institutions/yipu.md'] | approved/approve
+  sum: 福州船政局1868年设的艺徒培养机构，学制三年。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-067 [unit] 土山湾工艺院
+  span L198-L204 ['b0022'] | km=existing_target ['04-knowledge/units/institutions/tushanwan-gongyiyuan.md'] | approved/approve
+  sum: 上海徐家汇土山湾孤儿院工艺院，设五工场，半工半读。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-068 [unit] 土山湾孤儿院
+  span L198-L198 ['b0022'] | km=existing_target ['04-knowledge/units/institutions/tushanwan-gueruyuan.md'] | approved/approve
+  sum: 1864年迁徐家汇的天主教孤儿院，附设工艺院。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-069 [unit] 格致书院
+  span L413-L419 ['b0029'] | km=novel [] | approved/approve
+  sum: 1874年上海创立、1876年开幕的科学技术学校。
+cand-unit-070 [unit] 点石斋印书局
+  span L600-L600 ['b0036'] | km=existing_target ['04-knowledge/units/institutions/dian-shizhai-yinshuju.md'] | approved/approve
+  sum: 申报馆附设的石印出版机构，出版《点石斋画报》。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-079 [unit] 农工商部工艺局
+  span L61-L61 ['b0013'] | km=existing_target ['04-knowledge/units/institutions/nonggongshangbu-gongyiju.md'] | approved/approve
+  sum: 1903年陈璧开办，设十二科，半工半读。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-087 [unit] 上海机器织布局
+  span L671-L677 ['b0039'] | km=existing_target ['04-knowledge/units/institutions/shanghai-zhibuju.md'] | approved/approve
+  sum: 李鸿章筹办的近代棉纺织企业，1890年投产。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-095 [unit] 轮船招商局
+  span L409-L409 ['b0028'] | km=existing_target ['04-knowledge/units/institutions/lunchuan-zhaoshangju.md'] | approved/approve
+  sum: 1872年李鸿章在上海成立的官督商办近代企业。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-096 [unit] 总理各国事务衙门
+  span L184-L184 ['b0021'] | km=existing_target ['04-knowledge/units/institutions/zongli-geguo-shiwu-yamen.md'] | approved/approve
+  sum: 清末管理外交与通商事务的中央机构。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-099 [unit] 海国图志
+  span L42-L52 ['b0012'] | km=existing_target ['04-knowledge/units/publications/haiguo-tuzhi.md'] | approved/approve
+  sum: 魏源编撰的世界地理与海防著作，倡师夷长技。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-100 [unit] 盛世危言
+  span L695-L713 ['b0040', 'b0041'] | km=existing_target ['04-knowledge/units/publications/shengshi-weiyan.md'] | approved/approve
+  sum: 郑观应著，讨论中外形势、商战与大兴工艺。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-102 [unit] 雪宦绣谱
+  span L89-L89 ['b0015'] | km=existing_target ['04-knowledge/units/publications/xuehuan-xiupu.md'] | approved/approve
+  sum: 沈寿所述、张謇支持出版的刺绣教科书。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-104 [unit] 申报
+  span L330-L409 ['b0028'] | km=existing_target ['04-knowledge/units/publications/shenbao.md'] | approved/approve
+  sum: 1872年英人美查创办于上海，晚清影响力最大的报刊。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-105 [unit] 上海新报
+  span L63-L63 ['b0013'] | km=existing_target ['04-knowledge/units/publications/shanghai-xinbao.md'] | approved/approve
+  sum: 1866年报道仿火轮水器图的上海报纸。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-106 [unit] 格致汇编
+  span L466-L494 ['b0031'] | km=novel [] | approved/approve
+  sum: 傅兰雅1876年编的中国最早科技期刊，引入透视画法与工业绘图。
+cand-unit-115 [unit] 飞影阁画报
+  span L691-L691 ['b0039'] | km=existing_target ['04-knowledge/units/publications/fei-ying-ge-huabao.md'] | approved/approve
+  sum: 1890年在上海创刊的画报。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-116 [unit] 飞影阁画册
+  span L723-L723 ['b0041'] | km=novel [] | approved/approve
+  sum: 1893年创刊的画册。
+cand-unit-124 [unit] 沪游杂记
+  span L448-L456 ['b0030'] | km=novel [] | approved/approve
+  sum: 葛元煦1876年著，记录上海现代物质生活。
+cand-unit-143 [unit] 工艺美术运动
+  span L174-L174 ['b0020'] | km=existing_target ['04-knowledge/units/terms/gongyi-meishu-yundong.md'] | approved/approve
+  sum: 19世纪末英国Arts and Crafts Movement。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-144 [unit] 新艺术运动
+  span L685-L685 ['b0039'] | km=existing_target ['04-knowledge/units/terms/xin-yishu-yundong.md'] | approved/approve
+  sum: 19世纪末至20世纪初的装饰性设计风格。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-149 [unit] 工学并举
+  span L198-L198 ['b0022'] | km=existing_target ['04-knowledge/units/terms/gongxue-bingju.md'] | approved/approve
+  sum: 工艺院半工半读、工与学结合的训练方式。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-150 [unit] 石印
+  span L600-L600 ['b0036'] | km=existing_target ['04-knowledge/units/procedures/shiyin-shu.md'] | approved/approve
+  sum: 点石斋画报等采用的石版印刷技术。
+  kmnote: 与既有 KU‘石印术’同指。
+cand-unit-152 [unit] 商标
+  span L164-L164 ['b0019'] | km=novel [] | approved/approve
+  sum: 清末随通商与商标法规传入的商品标识概念。
+cand-unit-155 [unit] 甲午战争
+  span L731-L735 ['b0042'] | km=existing_target ['04-knowledge/units/events/jiawu-zhanzheng.md'] | approved/approve
+  sum: 1894—1895年中日战争，中国战败。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-156 [unit] 马关条约
+  span L731-L735 ['b0042'] | km=existing_target ['04-knowledge/units/events/maguan-tiaoyue.md'] | approved/approve
+  sum: 1895年中日条约，允许日人在华设厂。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-162 [unit] 明治维新
+  span L52-L52 ['b0012'] | km=existing_target ['04-knowledge/units/events/mingzhi-weixin.md'] | approved/approve
+  sum: 日本明治年间的近代化改革。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-174 [unit] 北京
+  span L184-L184 ['b0021'] | km=existing_target ['04-knowledge/units/places/beijing.md'] | approved/approve
+  sum: 京师同文馆、北京美术学校所在地。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-175 [unit] 景德镇
+  span L687-L687 ['b0039'] | km=existing_target ['04-knowledge/units/places/jingdezhen.md'] | approved/approve
+  sum: 中国陶瓷重镇，郑观应主张整顿瓷器厂。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-176 [unit] 福州
+  span L248-L248 ['b0024'] | km=novel [] | approved/approve
+  sum: 福州船政局与福建船政学堂所在地。
+cand-unit-181 [unit] 半工半读
+  span L198-L198 ['b0022'] | km=novel [] | approved/approve
+  sum: 土山湾工艺院等实施的工读结合训练。
+cand-claim-008 [claim] 魏源《海国图志》提出‘师夷之长技以制夷’，并以是否有利富国强兵区分‘奇技’与‘淫巧’。
+  span L42-L52 ['b0012'] | km=novel [] | approved/approve
+  en: Wei Yuan's Haiguo Tuzhi proposed 'learning the superior techniques of the barbarians to control them', distinguishing 'useful skills' from 'cunning crafts' by their value to national strength.
+  scope: interpretation conf: tentative
+  support: 阶段一1842条记《海国图志》成书、‘有用之物，即奇技而非淫巧’之说及其对洋务运动的启发。
+cand-claim-009 [claim] 江南制造局与福州船政局的课程、绘事院与艺圃构成中国设计教育的雏形。
+  span L246-L256 ['b0023', 'b0024'] | km=novel [] | approved/approve
+  en: The curricula of the Jiangnan Arsenal and Fuzhou Shipyard, together with the Huishiyuan and Yipu, formed the embryonic stage of Chinese design education.
+  scope: interpretation conf: tentative
+  support: 阶段一1867条述福州船政局设绘事院培养制图人才、翌年设艺圃，并引袁熙旸‘与设计艺术渊源深厚’。
+cand-claim-010 [claim] 土山湾工艺院‘先打样、绘精密图样、再交木工依样制作’，显示设计与制作分离。
+  span L198-L204 ['b0022'] | km=novel [] | approved/approve
+  en: At the Tushanwan craft workshop, each object was first sampled and drawn in precise plans before being made by carpenters, showing an early separation of design from production.
+  scope: interpretation conf: tentative
+  support: 阶段一1864条引《参观上海土山湾工艺局纪要》‘每制一器，先令打样……依样制作’。
+cand-claim-011 [claim] 点石斋画报是晚清出版历时最长、最有代表性的石印画报，但其外国新闻多有不实。
+  span L600-L610 ['b0036'] | km=novel [] | approved/approve
+  en: Dianshizhai Huabao was the longest-running and most representative lithographic pictorial of the late Qing, though its foreign news was often inaccurate.
+  scope: historical conf: tentative
+  support: 阶段一1884条述其创刊、停刊与出版规模，并引鲁迅‘旨出画人臆造，与实际相去远甚’。
+cand-claim-012 [claim] 郑观应《盛世危言》主张大兴工艺，提出设工艺学堂、派人游学、设博览会劝工场等，并强调设计工序独立于师徒制。
+  span L695-L713 ['b0040', 'b0041'] | km=novel [] | approved/approve
+  en: Zheng Guanying's Shengshi Weiyan advocated vigorously promoting crafts, proposing craft schools, overseas study and expositions, and stressed that the design process should be separated from apprenticeship.
+  scope: interpretation conf: tentative
+  support: 阶段一1892条述郑观应四策与工艺学堂主张，并指出他把‘设计工序’从生产过程中独立抽出。
+cand-claim-013 [claim] 江南制造局将工人分三等、按图样施工，显示兵工业生产已采用现代分工与标准化模式。
+  span L655-L657 ['b0038'] | km=novel [] | approved/approve
+  en: The Jiangnan Arsenal divided workers into three grades and required work to follow drawings exactly, showing modern division of labour and standardization in military production.
+  scope: interpretation conf: tentative
+  support: 阶段一1888条引《江南制造局记》‘照图样所示，毫厘不得草率’并称已遵照现代化生产模式。
+cand-claim-014 [claim] 《格致汇编》系统引入西方透视画法、工业绘图与日用器物设计制作知识。
+  span L470-L494 ['b0031'] | km=novel [] | approved/approve
+  en: Gezhi Huibian systematically introduced Western perspective drawing, industrial drafting and the design and making of everyday objects.
+  scope: interpretation conf: tentative
+  support: 阶段一1876条述《格致汇编》介绍透视画法、工业绘图技巧及各种日用器物设计制作。
+cand-claim-015 [claim] 中国参加世博会由被动‘赛奇’转向主动展示实业，李圭1876年费城世博会为官员参与之始。
+  span L500-L508 ['b0032'] | km=novel [] | approved/approve
+  en: China's participation in world expositions shifted from passive 'showing curiosities' to actively displaying industry, with Li Gui at the 1876 Philadelphia exposition marking the first official participation.
+  scope: historical conf: tentative
+  support: 阶段一1876条述李圭以浙江海关文书身份参加费城世博会并著《环游世界新录》。
+
+
+########## STAGE2 ##########
+cand-unit-020 [unit] 张之洞
+  span L72-L78 ['b0047'] | km=existing_target ['04-knowledge/units/persons/zhang-zhidong.md'] | approved/approve
+  sum: 洋务派官员，倡中体西用，办湖北工艺学堂，定癸卯学制。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-040 [unit] 戢翼翚
+  span L31-L39 ['b0044'] | km=novel [] | approved/approve
+  sum: 首批留日学生，办译书汇编社与作新社，出版洋装书。
+cand-unit-041 [unit] 梁启超
+  span L37-L37 ['b0044'] | km=existing_target ['04-knowledge/units/persons/liang-qichao.md'] | approved/approve
+  sum: 维新派，办《新民丛报》《新小说》，倡君主立宪。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-042 [unit] 张元济
+  span L112-L116 ['b0051'] | km=novel [] | approved/approve
+  sum: 出版家，入商务印书馆，主持新式教科书。
+cand-unit-043 [unit] 夏瑞芳
+  span L58-L58 ['b0046'] | km=novel [] | approved/approve
+  sum: 商务印书馆创办人之一。
+cand-unit-044 [unit] 郑曼陀
+  span L512-L533 ['b0065'] | km=existing_target ['04-knowledge/units/persons/zheng-mantuo.md'] | approved/approve
+  sum: 月份牌画家，创‘擦笔水彩画’美女画风。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-045 [unit] 黄楚九
+  span L428-L432 ['b0061'] | km=existing_target ['04-knowledge/units/persons/huang-chujiu.md'] | approved/approve
+  sum: 商人，创龙虎公司，推出‘龙虎人丹’。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-046 [unit] 李瑞清
+  span L301-L301 ['b0058'] | km=existing_target ['04-knowledge/units/persons/li-rui-qing.md'] | approved/approve
+  sum: 两江师范学堂监督，创图画手工科。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-047 [unit] 李叔同
+  span L358-L358 ['b0058'] | km=existing_target ['04-knowledge/units/persons/li-shutong.md'] | approved/approve
+  sum: 艺术家，任天津高等工业学堂图案科教员。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-048 [unit] 刘海粟
+  span L462-L462 ['b0062'] | km=novel [] | approved/approve
+  sum: 画家，创上海图画美术院。
+cand-unit-049 [unit] 郑锦
+  span L726-L726 ['b0071'] | km=existing_target ['04-knowledge/units/persons/zheng-jin.md'] | approved/approve
+  sum: 北京美术学校第一任校长，留日学生。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-050 [unit] 陈独秀
+  span L584-L586 ['b0067'] | km=existing_target ['04-knowledge/units/persons/chen-duxiu.md'] | approved/approve
+  sum: 《新青年》创办人，倡民主与科学。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-051 [unit] 胡适
+  span L586-L588 ['b0067'] | km=novel [] | approved/approve
+  sum: 学者，发表《文学改良刍议》，倡白话文。
+cand-unit-052 [unit] 严复
+  span L82-L82 ['b0047'] | km=existing_target ['04-knowledge/units/persons/yan-fu.md'] | approved/approve
+  sum: 思想家，译《天演论》，倡物竞天择。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-053 [unit] 詹天佑
+  span L322-L322 ['b0058'] | km=existing_target ['04-knowledge/units/persons/zhan-tianyou.md'] | approved/approve
+  sum: 铁路工程师，官派留美学生。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-054 [unit] 周学熙
+  span L169-L169 ['b0053'] | km=existing_target ['04-knowledge/units/persons/zhou-xuexi.md'] | approved/approve
+  sum: 实业家，赴日考察后建议袁世凯办北洋工艺局。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-055 [unit] 袁世凯
+  span L169-L169 ['b0053'] | km=existing_target ['04-knowledge/units/persons/yuan-shikai.md'] | approved/approve
+  sum: 北洋官员，支持创办北洋工艺局与北洋烟草公司。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-071 [unit] 商务印书馆
+  span L110-L128 ['b0051'] | km=existing_target ['04-knowledge/units/institutions/shangwu-yinshuguan.md'] | approved/approve
+  sum: 1897年创办，张元济主持后转为文化出版机构。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-072 [unit] 中华国货维持会
+  span L404-L414 ['b0060'] | km=novel [] | approved/approve
+  sum: 1911年成立，以提倡国货、发展实业、改良工艺、推广贸易为宗旨。
+cand-unit-074 [unit] 北京美术学校
+  span L718-L726 ['b0071'] | km=existing_target ['04-knowledge/units/institutions/beiping-meishu-xuexiao.md'] | approved/approve
+  sum: 1918年创立，中国第一所国立高等艺术院校，首设图案科。
+  kmnote: 既有 KU‘北平美术学校’明确注明‘又称北京美术学校’，属同一机构，本来源补入其图案科与课程细节。
+cand-unit-075 [unit] 两江师范学堂
+  span L301-L301 ['b0058'] | km=existing_target ['04-knowledge/units/institutions/liangjiang-shifan-xuetang.md'] | approved/approve
+  sum: 1906年设图画手工科，开中国高等美术与手工教育先河。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-076 [unit] 湖北工艺学堂
+  span L74-L74 ['b0047'] | km=existing_target ['04-knowledge/units/institutions/hubei-gongyi-xuetang.md'] | approved/approve
+  sum: 1898年张之洞仿西方工艺学校设立，授机器、制造、绘画等。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-077 [unit] 北洋工艺局
+  span L169-L169 ['b0053'] | km=existing_target ['04-knowledge/units/institutions/beiyang-gongyiju.md'] | approved/approve
+  sum: 1904年周学熙建议袁世凯创办，半学校半工场，设意匠图绘科。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-078 [unit] 商部艺徒学堂
+  span L301-L301 ['b0058'] | km=existing_target ['04-knowledge/units/institutions/shangbu-yitu-xuetang.md'] | approved/approve
+  sum: 1906年创办，以改良本国工艺、仿效外洋制造为宗旨。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-080 [unit] 湖南醴陵瓷业学堂
+  span L301-L301 ['b0058'] | km=existing_target ['04-knowledge/units/institutions/liling-ciye-xuetang.md'] | approved/approve
+  sum: 1905年熊希龄创办，聘日本技师，授制瓷各项技能。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-081 [unit] 先施百货公司
+  span L649-L651 ['b0070'] | km=novel [] | approved/approve
+  sum: 1900年马应彪在香港创办，1917年在上海建大楼。
+cand-unit-082 [unit] 永安百货公司
+  span L651-L651 ['b0070'] | km=novel [] | approved/approve
+  sum: 1918年在上海成立，规模超过先施。
+cand-unit-083 [unit] 英美烟草公司
+  span L240-L264 ['b0057'] | km=existing_target ['04-knowledge/units/institutions/yingmei-yancao-gongsi.md'] | approved/approve
+  sum: 在华设厂，引入彩色印刷并起用周慕桥创制月份牌广告画。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-084 [unit] 亚洲石印局
+  span L535-L535 ['b0065'] | km=novel [] | approved/approve
+  sum: 1915年关蕙农创立，从事广告海报与商标设计印刷。
+cand-unit-085 [unit] 上海美华利时钟制造厂
+  span L598-L600 ['b0068'] | km=novel [] | approved/approve
+  sum: 1915年孙廷源、孙梅堂建厂，以机器生产代替手工制钟。
+cand-unit-086 [unit] 宝时造钟厂
+  span L602-L602 ['b0068'] | km=novel [] | approved/approve
+  sum: 1914年开设，国内最早用机器制造时钟的工厂。
+cand-unit-088 [unit] 大生纱厂
+  span L92-L92 ['b0048'] | km=existing_target ['04-knowledge/units/institutions/dasheng-shachang.md'] | approved/approve
+  sum: 1899年张謇在南通设立。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-091 [unit] 上海图画美术院
+  span L462-L462 ['b0062'] | km=existing_target ['04-knowledge/units/institutions/shanghai-tuhua-meishuyuan.md'] | approved/approve
+  sum: 1912年刘海粟创立的美术学校。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-092 [unit] 译书汇编社
+  span L33-L35 ['b0044'] | km=novel [] | approved/approve
+  sum: 1900年戢翼翚在东京创办，出版中国最早的洋装书。
+cand-unit-093 [unit] 作新社
+  span L35-L35 ['b0044'] | km=novel [] | approved/approve
+  sum: 1902年戢翼翚与下田歌子在上海创办，出版洋装书籍。
+cand-unit-094 [unit] 南洋劝业研究会
+  span L157-L157 ['b0052'] | km=novel [] | approved/approve
+  sum: 南洋劝业会后张謇领导发起，研究展品工质优劣与改良。
+cand-unit-097 [unit] 学部
+  span L163-L163 ['b0053'] | km=existing_target ['04-knowledge/units/institutions/xuebu.md'] | approved/approve
+  sum: 1905年清政府成立的中央教育行政机构。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-098 [unit] 京师大学堂
+  span L82-L82 ['b0047'] | km=existing_target ['04-knowledge/units/institutions/jingshi-daxuetang.md'] | approved/approve
+  sum: 1898年成立，1912年改名北京大学。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-101 [unit] 劝学篇
+  span L72-L78 ['b0047'] | km=existing_target ['04-knowledge/units/publications/quxuepian.md'] | approved/approve
+  sum: 张之洞著，主张兴办工艺学堂、发展民生工业。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-103 [unit] 天演论
+  span L82-L82 ['b0047'] | km=novel [] | approved/approve
+  sum: 严复译赫胥黎著作，阐扬物竞天择、适者生存。
+cand-unit-107 [unit] 东方杂志
+  span L198-L208 ['b0055'] | km=existing_target ['04-knowledge/units/publications/dongfang-zazhi.md'] | approved/approve
+  sum: 1904年商务印书馆创刊的大型综合性洋装杂志。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-108 [unit] 新青年
+  span L582-L592 ['b0067'] | km=existing_target ['04-knowledge/units/publications/xin-qingnian.md'] | approved/approve
+  sum: 陈独秀创办，新文化运动核心刊物。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-109 [unit] 礼拜六
+  span L543-L556 ['b0065', 'b0066'] | km=novel [] | approved/approve
+  sum: 鸳鸯蝴蝶派代表刊物，时装美女封面风行。
+cand-unit-110 [unit] 新民丛报
+  span L37-L37 ['b0044'] | km=novel [] | approved/approve
+  sum: 梁启超在日本横滨创办，倡君主立宪。
+cand-unit-111 [unit] 新小说
+  span L37-L37 ['b0044'] | km=novel [] | approved/approve
+  sum: 梁启超创办，中国最早专载小说的期刊。
+cand-unit-112 [unit] 小说月报
+  span L549-L549 ['b0066'] | km=existing_target ['04-knowledge/units/publications/xiaoshuo-yuebao.md'] | approved/approve
+  sum: 1910年创刊的鸳鸯蝴蝶派杂志，后由茅盾改革。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-113 [unit] 国货月报
+  span L497-L497 ['b0064'] | km=novel [] | approved/approve
+  sum: 中华国货维持会1915年创办，宣传劝用国货。
+cand-unit-114 [unit] 图画日报
+  span L306-L306 ['b0058'] | km=novel [] | approved/approve
+  sum: 1909年上海环球社出版的画报。
+cand-unit-117 [unit] 中国工艺沿革史略
+  span L709-L709 ['b0070'] | km=existing_target ['04-knowledge/units/publications/zhongguo-gongyi-yange-shilue.md'] | approved/approve
+  sum: 许衍灼著，中国第一部工艺史著作。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-118 [unit] 图案讲义
+  span L709-L709 ['b0070'] | km=existing_target ['04-knowledge/units/publications/tu-an-jiangyi.md'] | approved/approve
+  sum: 陈之佛1917年编，中国第一部图案教科书。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-121 [unit] 文学改良刍议
+  span L588-L588 ['b0067'] | km=novel [] | approved/approve
+  sum: 胡适1917年发表于《新青年》，倡白话文运动。
+cand-unit-122 [unit] 狂人日记
+  span L588-L588 ['b0067'] | km=novel [] | approved/approve
+  sum: 鲁迅著，中国第一篇现代白话文小说。
+cand-unit-125 [unit] 万有文库
+  span L128-L128 ['b0051'] | km=novel [] | approved/approve
+  sum: 商务印书馆1929年起编辑的普及性丛书。
+cand-unit-126 [unit] 南洋劝业会报告书
+  span L382-L386 ['b0058'] | km=novel [] | approved/approve
+  sum: 记录南洋劝业会展品与陈列方法的报告书。
+cand-unit-127 [unit] 实用新闻学
+  span L468-L472 ['b0063'] | km=novel [] | approved/approve
+  sum: 1913年史青译，介绍撰写广告文案与刊登报章广告。
+cand-unit-129 [unit] 图案
+  span L10-L10 ['b0043'] | km=existing_target ['04-knowledge/units/terms/tu-an.md'] | approved/approve
+  sum: design的汉译之一，指制作物品前设计的图样。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-130 [unit] 意匠
+  span L10-L10 ['b0043'] | km=existing_target ['04-knowledge/units/terms/yijiang.md'] | approved/approve
+  sum: 与图案相关的设计构思概念。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-131 [unit] 意匠图绘科
+  span L11-L11 ['b0043'] | km=existing_target ['04-knowledge/units/terms/yijiang-tuhui-ke.md'] | approved/approve
+  sum: 癸卯学制工业学堂中与设计最接近的科目之一。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-132 [unit] 图稿绘画科
+  span L17-L17 ['b0043'] | km=existing_target ['04-knowledge/units/terms/tugao-huihua-ke.md'] | approved/approve
+  sum: 癸卯学制中与现今设计科最接近的科目。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-133 [unit] 癸卯学制
+  span L11-L11 ['b0043'] | km=existing_target ['04-knowledge/units/terms/guimao-xuezhi.md'] | approved/approve
+  sum: 1903年《奏定学堂章程》，中国近代第一个实施的学制。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-134 [unit] 壬子学制
+  span L454-L454 ['b0062'] | km=novel [] | approved/approve
+  sum: 1912年民国教育部制定的新学制，取消忠君尊孔。
+cand-unit-135 [unit] 中体西用
+  span L11-L11 ['b0043'] | km=existing_target ['04-knowledge/units/terms/zhongti-xiyong.md'] | approved/approve
+  sum: 中学为体、西学为用的教育宗旨。
+  kmnote: 与既有 KU‘中学为体，西学为用’同指。
+cand-unit-137 [unit] 月份牌广告画
+  span L242-L264 ['b0057'] | km=potential_duplicate ['04-knowledge/units/terms/yuefenpai.md'] | deferred/defer
+  sum: 英美烟草等以月份牌为载体的广告画。
+  kmnote: 与既有‘月份牌’KU 近似，本来源强调其广告画形态，待合并或另立。
+  reason: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-unit-138 [unit] 擦笔水彩画
+  span L514-L514 ['b0065'] | km=existing_target ['04-knowledge/units/procedures/cabi-shuicai.md'] | approved/approve
+  sum: 结合照相真实感与中国审美的月份牌绘画新技法。
+  kmnote: 与既有 KU‘擦笔水彩’同指，本来源补入月份牌技法语境。
+cand-unit-141 [unit] 洋装书
+  span L35-L39 ['b0044'] | km=novel [] | approved/approve
+  sum: 采用洋纸双面印刷、洋式钉装的书刊形态。
+cand-unit-145 [unit] 装饰艺术运动
+  span L260-L260 ['b0057'] | km=existing_target ['04-knowledge/units/terms/zhuangshi-yishu-yundong.md'] | approved/approve
+  sum: 20世纪20年代引入中国的西方装饰艺术图案。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-146 [unit] 手工教育
+  span L301-L301 ['b0058'] | km=existing_target ['04-knowledge/units/terms/shougong-jiaoyu.md'] | approved/approve
+  sum: 师范教育中以手工培养素质的教育。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-147 [unit] 工艺教育
+  span L163-L163 ['b0053'] | km=existing_target ['04-knowledge/units/terms/gongyi-jiaoyu.md'] | approved/approve
+  sum: 实业教育中以工艺培养专门人才的教育。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-148 [unit] 劝业会
+  span L338-L338 ['b0058'] | km=potential_duplicate ['04-knowledge/units/events/nanyang-quanyehui.md'] | deferred/defer
+  sum: 清末民初以奖劝农工、振兴实业为目的的博览会。
+  kmnote: 与既有‘南洋劝业会’KU 概念相近，本来源泛指各类劝业会。
+  reason: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-unit-157 [unit] 戊戌变法
+  span L9-L9 ['b0043'] | km=existing_target ['04-knowledge/units/events/wuxu-bianfa.md'] | approved/approve
+  sum: 1898年维新运动，百餘日而败。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-158 [unit] 清末新政
+  span L11-L11 ['b0043'] | km=existing_target ['04-knowledge/units/events/qingmo-xinzheng.md'] | approved/approve
+  sum: 1901年后清廷推行的变法新政。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-159 [unit] 辛亥革命
+  span L406-L406 ['b0060'] | km=existing_target ['04-knowledge/units/events/xinhai-gexing.md'] | approved/approve
+  sum: 1911年推翻清朝、建立民国的革命。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-161 [unit] 新文化运动
+  span L582-L582 ['b0067'] | km=existing_target ['04-knowledge/units/events/xin-wenhua-yundong.md'] | approved/approve
+  sum: 以《新青年》为中心的思想文化运动。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-163 [unit] 八国联军侵华
+  span L9-L9 ['b0043'] | km=existing_target ['04-knowledge/units/events/baguolianjun-qinhua.md'] | approved/approve
+  sum: 1900年八国联军侵华之役。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-164 [unit] 义和团运动
+  span L9-L9 ['b0043'] | km=existing_target ['04-knowledge/units/events/yihetuan-yundong.md'] | approved/approve
+  sum: 清末反帝民众运动。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-165 [unit] 废科举
+  span L163-L163 ['b0053'] | km=existing_target ['04-knowledge/units/events/1905-feikeju.md'] | approved/approve
+  sum: 1905年清政府正式废除科举制度。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-166 [unit] 抵制美货运动
+  span L234-L238 ['b0056'] | km=novel [] | approved/approve
+  sum: 1905年上海商务总会发起的抵制美货运动。
+cand-unit-168 [unit] 南洋劝业会
+  span L336-L342 ['b0058'] | km=existing_target ['04-knowledge/units/events/nanyang-quanyehui.md'] | approved/approve
+  sum: 1910年南京举办的第一次全国性博览会。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-169 [unit] 第一次世界大战
+  span L491-L491 ['b0064'] | km=novel [] | approved/approve
+  sum: 1914—1918年欧洲大战，中国工商界乘机振兴国货。
+cand-unit-173 [unit] 香港
+  span L100-L100 ['b0049'] | km=existing_target ['04-knowledge/units/places/xianggang.md'] | approved/approve
+  sum: 先施、永安等百货公司与月份牌画家的活动地。
+  kmnote: 检索 04-knowledge/units 命中同名既有 KU。
+cand-unit-177 [unit] 南通
+  span L92-L92 ['b0048'] | km=novel [] | approved/approve
+  sum: 张謇办大生纱厂与博物苑之地。
+cand-unit-178 [unit] 醴陵
+  span L301-L301 ['b0058'] | km=novel [] | approved/approve
+  sum: 湖南醴陵瓷业学堂所在地。
+cand-unit-179 [unit] 武昌
+  span L330-L330 ['b0058'] | km=novel [] | approved/approve
+  sum: 武汉劝业奖进会举办地。
+cand-unit-180 [unit] 师徒制
+  span L11-L11 ['b0043'] | km=novel [] | approved/approve
+  sum: 传统以师带徒的技艺传承方式，被视为设计教育要突破的对象。
+cand-claim-016 [claim] 癸卯学制参照日本学制、以‘中体西用’为蓝本，首破师徒制，工业学堂开设‘意匠图绘’‘图稿绘画’。
+  span L9-L17 ['b0043'] | km=novel [] | approved/approve
+  en: The Guimao school system, modeled on Japan and on 'Chinese learning as substance, Western learning for use', first broke with apprenticeship and established 'yijiang tuhui' and 'tugao huihua' courses in industrial schools.
+  scope: historical conf: tentative
+  support: 阶段二开篇述癸卯学制参照日本、突破师徒制并开设意匠图绘与图稿绘画课程。
+cand-claim-017 [claim] 留日学生戢翼翚创办译书汇编社与作新社，出版中国最早的洋装书，推动书刊洋装化。
+  span L27-L39 ['b0044'] | km=novel [] | approved/approve
+  en: The Japan-educated Ji Yihui founded the Translation Compilation Society and Zuoxin Society, publishing China's earliest Western-style bound books and promoting the Westernization of book design.
+  scope: historical conf: tentative
+  support: 阶段二1896条述戢翼翚办译书汇编社、作新社，出版《东语正规》《译书汇编》等洋装书。
+cand-claim-018 [claim] 商务印书馆在张元济主持下由印刷工场转为文化出版机构，并设技工艺徒学堂培养设计人才。
+  span L110-L120 ['b0051'] | km=novel [] | approved/approve
+  en: Under Zhang Yuanji, the Commercial Press shifted from a printing workshop to a cultural publisher and set up a technical-apprentice school to train design talent.
+  scope: interpretation conf: tentative
+  support: 阶段二1902条述张元济入商务、设印刷技工艺徒学堂，并列举伍联德、徐咏青等商务出身者。
+cand-claim-019 [claim] 英美烟草公司引入彩色印刷并起用周慕桥，创造融合中西的月份牌广告画生产与审核系统。
+  span L240-L264 ['b0057'] | km=novel [] | approved/approve
+  en: British American Tobacco introduced colour printing and employed Zhou Muqiao, creating a production and review system for calendar poster advertising that fused Chinese and Western elements.
+  scope: interpretation conf: tentative
+  support: 阶段二1905条述英美烟草引入彩色印刷、起用周慕桥，并设草图审核与投票评估系统。
+cand-claim-020 [claim] 周慕桥被多数学者视为月份牌广告画第一人，其以时装美女图奠定月份牌主题。
+  span L254-L262 ['b0057'] | km=novel [] | approved/approve
+  en: Zhou Muqiao is regarded by many scholars as the first calendar poster advertising painter, establishing the fashion-beauty theme of the genre.
+  scope: interpretation conf: tentative
+  support: 阶段二述学者将周慕桥定为第一人的两个原因：作品被大量复制、首创时装美女图。
+cand-claim-021 [claim] 南洋劝业会是中国第一次全国性博览会，推动国人对博览会与工商业关系的反省。
+  span L336-L342 ['b0058'] | km=novel [] | approved/approve
+  en: The Nanyang Exhibition was China's first national exposition and prompted reflection on the relationship between expositions and industrial development.
+  scope: historical conf: tentative
+  support: 阶段二1910条述南洋劝业会的规模、参展省份与参观人数，并称其推动对博览会与工商业关系的反省。
+cand-claim-022 [claim] 中华国货维持会以‘提倡国货、发展实业、改良工艺、推广贸易’为宗旨，推动服制与国货改良。
+  span L404-L414 ['b0060'] | km=novel [] | approved/approve
+  en: The Chinese National Goods Maintenance Association, with the aim of 'promoting national goods, developing industry, improving crafts and expanding trade', pushed for reform of dress regulations and national goods.
+  scope: interpretation conf: tentative
+  support: 阶段二1911条述中华国货维持会成立、宗旨及其对《服制草案》的请愿。
+cand-claim-023 [claim] 郑曼陀以‘擦笔水彩画’开创月份牌新风格，引入半裸人像、半身人像与摩登女性主题。
+  span L512-L533 ['b0065'] | km=novel [] | approved/approve
+  en: Zheng Mantuo pioneered a new calendar poster style with 'rubbed-pencil watercolour', introducing semi-nude, half-length and modern-woman themes.
+  scope: interpretation conf: tentative
+  support: 阶段二1914条述郑曼陀以擦笔水彩画绘美女图，并引入三款新主题。
+cand-claim-024 [claim] 《新青年》与新文化运动推动白话文与书籍设计西化，令中国平面设计展开新页。
+  span L582-L592 ['b0067'] | km=novel [] | approved/approve
+  en: Xin Qingnian and the New Culture Movement promoted vernacular writing and the Westernization of book design, opening a new chapter in Chinese graphic design.
+  scope: interpretation conf: tentative
+  support: 阶段二1915条述《新青年》汇集新知识分子、倡白话文，并称文学出版物将西方艺术风格应用到书籍设计。
+cand-claim-025 [claim] 先施、永安等华商百货公司引入西方营商与设计手法（广告、橱窗、陈列）提升竞争力。
+  span L647-L663 ['b0070'] | km=novel [] | approved/approve
+  en: Chinese department stores such as Sincere and Wing On introduced Western business and design methods—advertising, window display and merchandising—to enhance competitiveness.
+  scope: interpretation conf: tentative
+  support: 阶段二1917条述先施、永安引入西方会计、市场调查、广告、橱窗与陈列设计。
+cand-claim-026 [claim] 北京美术学校1918年创立并首设图案科，标志中国图案教育正式开端，其课程依日本图案教育制订。
+  span L718-L728 ['b0071'] | km=novel [] | approved/approve
+  en: The Beijing School of Fine Arts, founded in 1918 with the first pattern department, marked the formal beginning of Chinese pattern education, with curricula modelled on Japanese pattern education.
+  scope: historical conf: tentative
+  support: 阶段二1918条述北京美术学校首设图案科、宗旨三点，并称课程依日本图案教育制订。
+cand-claim-027 [claim] 袁熙旸认为民国图案教育只是现代设计过程的前半部，因图案与工业制作程序分开，易脱离生产。
+  span L730-L734 ['b0071'] | km=novel [] | approved/approve
+  en: Yuan Xiyang held that Republican-era pattern education was only the first half of modern design, because pattern was separated from industrial production and thus easily divorced from practice.
+  scope: interpretation conf: tentative
+  support: 阶段二引袁熙旸‘图案这一概念，即是和工业制作程序分开’及其教学弊病。

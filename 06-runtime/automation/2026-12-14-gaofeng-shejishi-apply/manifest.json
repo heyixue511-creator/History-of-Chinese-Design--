@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-gaofeng-shejishi-apply",
+  "goal": "中国设计史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2004-gaofeng-zhongguo-shejishi/candidate-ledger.jsonl",
+      "rows": 182,
+      "sha256": "sha256:414eba1a3d429025d06f6e16896c100a94a0d70eaff7f66a266514ec4872863b"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-gaofeng-shejishi-apply/apply-plan.jsonl",
+      "rows": 148,
+      "create_units": 49,
+      "updated_existing": 75,
+      "claims": 24,
+      "deferred": 34,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-gaofeng-shejishi-apply/candidate-decision-ledger.jsonl",
+      "rows": 330
+    }
+  },
+  "verification": {
+    "kunits_created": 49,
+    "existing_targets_updated": 75,
+    "claims_created": 24,
+    "deferred": 34,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:65b09ec50360c0419226abf01daf83ed65c24464ea7ddbb3417a7e38f5839c0d",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

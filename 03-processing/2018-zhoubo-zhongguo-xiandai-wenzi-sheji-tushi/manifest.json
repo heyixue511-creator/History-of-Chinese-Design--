@@ -1,0 +1,61 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2018-zhoubo-zhongguo-xiandai-wenzi-sheji-tushi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国现代文字设计图史》_导论.md",
+      "sha256": "sha256:610831a5e45e248680b6bf4aab533c0928e89320f899e4c6095329378e3dc1d5",
+      "role": "primary_text_introduction",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代文字设计图史》_上编 迈入现代：1949年之前的文字设计.md",
+      "sha256": "sha256:16615b7b2cf31fa6792021c3a37f2c09cf0ff36674bc5881d73ca7b647bae5f8",
+      "role": "primary_text_upper_part",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:bdaa8e4e0b75a7dc016dcad3a0812f255cdf069bf432a0cacfe87e2f964171bb",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国现代文字设计图史》_导论.md",
+      "md/《中国现代文字设计图史》_上编 迈入现代：1949年之前的文字设计.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 649,
+    "source_blocks_reviewed": 649,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 3884,
+    "scope_lines_reviewed": 3884
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:862bf0237737f2b5dd3e18ee848fb93a1f9cefb8675a84d3b801633b3e7e0f6e",
+    "semantic-units.jsonl": "sha256:eecc3bff66ecb4ed2fc0b2ab948930d698991d989569725d21279221557dd1d3",
+    "candidate-ledger.jsonl": "sha256:36d5fe2c3030e8e23d5738080d6af488d5fb69002b182896061b2d568cd91e72",
+    "summary.md": "sha256:6f47c66bafe84df85a07a2c9330dd937ba1c97431e55e5cf200f12ee4dca9686"
+  },
+  "candidate_counts": {
+    "total": 174,
+    "by_type": {
+      "unit": 140,
+      "claim": 34
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2018-zhoubo-tushi-2026-12-14",
+    "reviewed_at": "2026-12-14T09:30:00+08:00",
+    "source_version": "sha256:bdaa8e4e0b75a7dc016dcad3a0812f255cdf069bf432a0cacfe87e2f964171bb",
+    "omission_count": 17,
+    "acceptance_boundary": "独立复读：649/649 块、3884/3884 行、174 候选（144 approve/30 defer），覆盖与写回成立。已合并 3 组 `*-upper` 重复 KU（丁善之、郑午昌、美术字）并清理标题污染，重生成 summary。残余：17 项语义遗漏（陆费逵、谢培元、徐学成、钱震之、《东方杂志》刊头改篆、达达主义、平野富二、佐久间贞一、王凤甲、仿宋字通名、张光宇/傅德雍/陈之佛评价、‘人人都是字体设计师’；部分覆盖：钱君匋评价、许鸿璋、三分法则）；27 个 existing_target 由 repair_sources 追加来源但 apply-plan 无 update 记录；正文参考文献未同步；30 条 defer 理由模板化；真宋 1936/1927 源内冲突未注；claim-169 五/六项计数不符；67 个 KU 正文仅一句定义。图版/书影未视觉核验。"
+  }
+}

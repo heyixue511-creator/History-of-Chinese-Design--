@@ -1,0 +1,13 @@
+{
+  "targets": [
+    {
+      "unit": "04-knowledge/units/publications/dianshizhai-huabao.md"
+    },
+    {
+      "unit": "04-knowledge/units/publications/shenbao.md"
+    },
+    {
+      "unit": "04-knowledge/units/works/hujing-kaicai-tu-1896.md"
+    }
+  ]
+}

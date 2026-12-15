@@ -1,0 +1,92 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2021-chennan-zhongguo-hanzi-shejishi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国汉字设计史》_第二章（上） 汉字字形设计的演化史.md",
+      "sha256": "sha256:a63c044fe774cb1ad15fd26c08027a5110f8705fde8a69cecaf72acc18e2c214",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国汉字设计史》_第二章（下） 汉字字形设计的演化史.md",
+      "sha256": "sha256:0209b4ce473931d2393a4e3c012a32075637529c2de27a1f3ac4ebf0e5050dfb",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国汉字设计史》_第三章 汉字型的民族文字.md",
+      "sha256": "sha256:f55d718b0d7df413221e4f94cadbc26e81ac267abb3551f56b55548f2f7409d0",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国汉字设计史》_第四章 汉字与科技进步和社会审美变迁的关系.md",
+      "sha256": "sha256:ff268b25b8f65c09f586a406d22d6807694f1beb888a7478f52310465231b2ff",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国汉字设计史》_第五章 汉字设计的思维与方法论.md",
+      "sha256": "sha256:a1a6e6f73d3437ea43e9a2a2abee790d66baca74ebbf4a0ab7b098bf6a56010f",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:76be2f922a3642e6e570b711bddf40c53440ef884ecb064eb4b4532943a9af83",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国汉字设计史》_第二章（上） 汉字字形设计的演化史.md",
+      "md/《中国汉字设计史》_第二章（下） 汉字字形设计的演化史.md",
+      "md/《中国汉字设计史》_第三章 汉字型的民族文字.md",
+      "md/《中国汉字设计史》_第四章 汉字与科技进步和社会审美变迁的关系.md",
+      "md/《中国汉字设计史》_第五章 汉字设计的思维与方法论.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 125,
+    "source_blocks_reviewed": 125,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 5,
+    "scope_assets_reviewed": 5,
+    "scope_lines_total": 5230,
+    "scope_lines_reviewed": 5230
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "candidate_counts": {
+    "total": 233,
+    "by_type": {
+      "claim": 61,
+      "unit": 172
+    },
+    "by_review_intent": {
+      "approve": 202,
+      "defer": 31
+    },
+    "by_knowledge_match": {
+      "existing_target": 15,
+      "novel": 214,
+      "potential_duplicate": 4
+    }
+  },
+  "note": "本包原由 2018-zhoubo 包改挂并完成第二章（上/下）写回；2026-12-14 增量追加第三、四、五章，仅到 candidates_ready，未写回 04-knowledge。",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ab48f121303e9dcdda3961de12dd61ed5cb6ce9fe60182d372f8f1352161e738",
+    "semantic-units.jsonl": "sha256:434f0eb63a9099ed7192930f527a82ae4d47c5016710a893575c991f25cf317d",
+    "candidate-ledger.jsonl": "sha256:b68b6a28e5850c69380bb871c81be3279ef0d78c7eb685cdf31b7512117e9b13",
+    "summary.md": "sha256:d224980fd40b5c7fd96aaedc8268fb9745c8a658652cc3f3601f64aedc5e663e"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2021-chennan-2026-12-14",
+    "reviewed_at": "2026-12-14T11:00:00+08:00",
+    "source_version": "sha256:76be2f922a3642e6e570b711bddf40c53440ef884ecb064eb4b4532943a9af83",
+    "omission_count": 49,
+    "acceptance_boundary": "独立复读：125/125 块、5230/5230 行（5 资产）、233 候选（202 approve/31 defer），15 个 existing_target 追加来源，43 条 claim 写入 registry。残余：49 项中等以上遗漏（第二章 24、第三–五章 25），其中 15 个实质段落块零候选（金文三分类、篆书四特点、今草错位、鸟虫书、合文、织物汉字、建筑汉字、神智体、汉字装饰、纸币票据、符箓、清末民初美术字、创意字体五方法等），其 no_candidate_reason 与内容不符；第三章 3.2 东亚汉字文化圈影响缺正文且未声明；11 处 span/block 错位（商务印书馆、人民日报、于右任、标准草书、殷墟 2006、女书转换器、字体结构等），部分已进入 KU citation；claim-004/011 跨块 span 过宽；31 条 defer 理由模板化；cand-unit-041‘图案文字’无源；金属活字 PD 判定偏松。summary/status 已刷新；图版未视觉核验。"
+  }
+}

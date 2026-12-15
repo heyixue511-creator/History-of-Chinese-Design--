@@ -1,0 +1,392 @@
+cand-c2b-claim-001 | C | approved | km= novel | tgt= 
+    CL: 一八七〇年土山湾天主教会通过收购获得中文、外文活字及近现代活版印刷设备；一八七四年引入石版印刷技术，一八七五年又引入珂罗版印刷技术。
+    EN: 
+    span 284 - 285 ['c2b-b001'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-002 | C | approved | km= novel | tgt= 
+    CL: 土山湾工艺工场的学生是中国最早接受西方绘画、造型技法教育的艺术家；徐悲鸿称土山湾为“中国西洋画之摇篮”。
+    EN: 
+    span 314 - 315 ['c2b-b011'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-003 | C | approved | km= novel | tgt= 
+    CL: 外国商业资本经营印刷出版企业的目的是攫取利润，是纯粹的商业行为；它们积极引进先进技术设备，逐步超越宗教机构，占据市场主导地位。
+    EN: 
+    span 326 - 327 ['c2b-b017'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-004 | C | approved | km= novel | tgt= 
+    CL: 点石斋印书局一八八二年石印《康熙字典》，据《上海闲话》有十万册印数，数月内售罄。
+    EN: 
+    span 344 - 345 ['c2b-b024'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-005 | C | approved | km= novel | tgt= 
+    CL: 图书集成局开发的三号扁体活字是已知唯一由外国资本印刷企业开发的汉字金属活字；其开发、制造时间约在一八八四年至一八八八年之间，设计者、雕刻者与制作方法不明。
+    EN: 
+    span 348 - 349 ['c2b-b026'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-006 | C | approved | km= novel | tgt= 
+    CL: 一八八九年美查将申报馆、图书集成局等资产改组为股份公司并返英；一九〇七年席子佩出资七万五千元收购点石斋、图书集成局等，改组为集成图书公司，后更名中国图书公司，一九一四年因与商务印书馆竞争失利破产。
+    EN: 
+    span 398 - 398 ['c2b-b036'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-007 | C | approved | km= novel | tgt= 
+    CL: 科举制度的存在是晚清石版印刷繁荣的决定性因素；一九〇五年清政府废除科举后，石版印刷企业纷纷破产，近现代活版印刷技术取而代之开始普及。
+    EN: 
+    span 432 - 440 ['c2b-b053', 'c2b-b057'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-008 | C | approved | km= novel | tgt= 
+    CL: 一九〇四年《奏定学堂章程》在中小学设图画手工科，教授图案、器具制作、素描及意匠、用器画，日语中的图案、意匠、图画、手工等设计美术概念由此传入中国并逐渐普及。
+    EN: 
+    span 424 - 424 ['c2b-b049'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-009 | C | approved | km= novel | tgt= 
+    CL: 维新运动推动中国资本报刊兴盛：至一八九五年中国资本刊行的报纸不到总数一半，一八九七年至一八九八年完全超过外国资本，占总数百分之八十以上，并推动近现代活版印刷技术普及。
+    EN: 
+    span 446 - 446 ['c2b-b060'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-010 | C | approved | km= novel | tgt= 
+    CL: 一九一二年中华民国成立后，商务印书馆成为中国规模最大的印刷出版企业，中华书局亦于当年创办，中国资本完全超过外国资本占据印刷出版市场主导地位，近现代活版印刷技术终于在中国资本主导下普及。
+    EN: 
+    span 468 - 468 ['c2b-b070'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-011 | C | approved | km= novel | tgt= 
+    CL: 《点石斋画报》是中国最早的大型石版印刷画报，从创刊至停刊约十五年间共刊行五百二十八期，以插画写实记录社会，并发展中西方技法折中的表现样式，给美术界、广告界带来新风气。
+    EN: 
+    span 346 - 347 ['c2b-b025'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-012 | C | approved | km= novel | tgt= 
+    CL: 近现代印刷技术的引入和普及带来汉字金属活字制造技术的确立、宋体字的普及、中西方折中表现样式的出现与装帧设计形式的改变，奠定此后中国人开发金属活字、探索广告设计表现方式、发展装帧设计的最基本技术环境和行业基础。
+    EN: 
+    span 509 - 509 ['c2b-b088'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-claim-013 | C | approved | km= novel | tgt= 
+    CL: 二十世纪初期是“装帧”概念在日本普及的时期，大量留日学生归国后推动两面印刷、封面使用插图、区分正文和标题用字、内容分栏、使用页码等新式装帧设计在中国普及。
+    EN: 
+    span 458 - 458 ['c2b-b066'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-001 | U | approved | km= existing_target | tgt= tushanwan-gueruyuan.md,tushanwan-gongyiyuan.md
+    institution | tushanwan-tianzhujiaohui-gongyi-gongchang | 土山湾天主教会工艺工场
+    SUM: 土山湾天主教会工艺工场附设印刷工场，1870年购得中外活字与活版设备，1874年引入石版印刷、1875年引入珂罗版印刷；刊行《道源精粹》《古史像解》等宗教书籍，并制作图案画与玻璃、木、金属工艺品，是西方绘画、造型技法在中国早期传播的重要机构。
+    span 284 - 315 ['c2b-b001', 'c2b-b010', 'c2b-b011'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-002 | U | approved | km= existing_target | tgt= tushanwan-yinshuguan.md
+    institution | tushanwan-yinshuguan | 土山湾印书馆（Tushanwan Yinshuguan）
+    SUM: 1930年代土山湾工艺工场印刷部门改组设立的印书馆，与土山湾工艺局各自独立经营，1956年改组为国营企业。
+    span 320 - 321 ['c2b-b014'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-003 | U | deferred | km= potential_duplicate | tgt= tushanwan-gongyiyuan.md
+    institution | tushanwan-gongyiju | 土山湾工艺局
+    SUM: 1930年代后由土山湾天主教会工艺工场改设，印刷部门另行改组为土山湾印书馆，1956年两处均改组为国营企业。
+    span 320 - 321 ['c2b-b014'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-004 | U | approved | km= novel | tgt= 
+    person | xu-ziang | 徐子昂
+    SUM: 上海早期石版印刷技师。1874年前后上海能操作石版印刷技术的仅土山湾法国技师与徐子昂两人；后被点石斋印书局招聘为技师，参与石印业务。
+    span 284 - 285 ['c2b-b001', 'c2b-b024'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-005 | U | approved | km= existing_target | tgt= xu-yongqing.md
+    person | xu-yongqing | 徐咏青
+    SUM: 土山湾工艺工场出身，将水彩画技法应用于月份牌绘制而广为人知，是上海商业美术与月份牌设计的重要人物。
+    span 314 - 315 ['c2b-b011'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-006 | U | approved | km= existing_target | tgt= zhou-xiang.md
+    person | zhou-xiang | 周湘
+    SUM: 土山湾工艺工场出身，创办中国最初的西方绘画教育机构，其学生多成为中国美术界重要人物。
+    span 314 - 315 ['c2b-b011'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-007 | U | deferred | km= novel | tgt= 
+    person | liu-dezhai | 刘德斋
+    SUM: 土山湾天主教会工艺工场绘画教师，其绘画影响海派代表画家任伯年；图2-39为其绘画作品。
+    span 310 - 315 ['c2b-b010', 'c2b-b011'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-008 | U | deferred | km= novel | tgt= 
+    person | ren-bonian | 任伯年
+    SUM: 海派风格代表画家，受土山湾工艺工场刘德斋影响。
+    span 314 - 315 ['c2b-b011'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-009 | U | deferred | km= novel | tgt= 
+    person | xu-beihong | 徐悲鸿
+    SUM: 引用徐悲鸿对土山湾的评价：“土山湾亦有习画之所，盖中国西洋画之摇篮也。”
+    span 314 - 315 ['c2b-b011'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-010 | U | approved | km= existing_target | tgt= xu-weinan.md
+    person | xu-weinan | 徐蔚南
+    SUM: 《中国美术工艺》作者，书中高度评价土山湾天主教会工艺工场的印刷、装订与工艺品生产。
+    span 316 - 319 ['c2b-b012', 'c2b-b013'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-011 | U | approved | km= existing_target | tgt= mei-cha.md
+    person | mei-cha | 美查（Mei Cha）
+    SUM: 英人美查，1841年生于伦敦，1861年来华，1872年设申报馆刊《申报》《瀛寰琐记》，1878年创点石斋印书局，1884年创图书集成局，是外国商业资本在华印刷出版的代表人物。
+    span 326 - 349 ['c2b-b017', 'c2b-b018', 'c2b-b023'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-012 | U | deferred | km= potential_duplicate | tgt= shenbao.md
+    institution | shenbaoguan | 申报馆
+    SUM: 美查1872年设立的报馆，刊行中文报纸《申报》与杂志《瀛寰琐记》，初期活版单面印刷，1906年购入英国机器开始两面印刷。
+    span 328 - 332 ['c2b-b018', 'c2b-b019'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-013 | U | approved | km= novel | tgt= 
+    institution | shenchang-shuju | 申昌书局
+    SUM: 美查设立的出版销售机构，是中国最早以邮递销售为业务的企业，除上海两处分公司外，与全国书店签约销售申报馆及关联企业出版物。
+    span 328 - 329 ['c2b-b018'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-014 | U | approved | km= existing_target | tgt= dian-shizhai-yinshuju.md
+    institution | dian-shizhai-yinshuju | 点石斋印书局（Dian Shizhai Yinshuju）
+    SUM: 美查1878年购入手动石版印刷机创立，招聘土山湾技师徐子昂，以石印复制典籍与绘画；1882年石印《康熙字典》，并开展中国最早彩色石印，1884年创刊《点石斋画报》。
+    span 336 - 347 ['c2b-b021', 'c2b-b023', 'c2b-b024'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-015 | U | approved | km= existing_target | tgt= tushu-jicheng-yinshuju.md
+    institution | tushu-jicheng-yinshuju | 图书集成局（Tushu Jicheng Yinshuju）
+    SUM: 美查1884年创立，以活版印刷为业务，开发三号扁体宋体金属活字，刊行《二十四史》（1888）、《古今图书集成》（1889）。
+    span 348 - 349 ['c2b-b026'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-016 | U | deferred | km= potential_duplicate | tgt= zhongguo-tushu-gongsi.md
+    institution | jicheng-tushu-gongsi | 集成图书公司
+    SUM: 1907年席子佩收购点石斋印书局、图书集成局等后改组设立，其后更名中国图书公司，1914年因与商务印书馆竞争失利破产。
+    span 398 - 398 ['c2b-b036'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-017 | U | approved | km= existing_target | tgt= zhongguo-tushu-gongsi.md
+    institution | zhongguo-tushu-gongsi | 中国图书公司（Zhongguo Tushu Gongsi）
+    SUM: 集成图书公司更名后的出版企业，进一步扩大经营规模，1914年因与商务印书馆竞争失利陷入破产。
+    span 398 - 398 ['c2b-b036'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-018 | U | deferred | km= novel | tgt= 
+    person | xi-zipei | 席子佩
+    SUM: 1907年出资七万五千元收购点石斋印书局、图书集成局等，改组为集成图书公司，后更名中国图书公司。
+    span 398 - 398 ['c2b-b036'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-019 | U | approved | km= existing_target | tgt= wu-youru.md
+    person | wu-youru | 吴友如
+    SUM: 1884年受美查招聘，参与《点石斋画报》的绘画工作，是该画报的主要画师之一。
+    span 346 - 347 ['c2b-b025'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-020 | U | approved | km= existing_target | tgt= dianshizhai-huabao.md
+    publication | dianshizhai-huabao | 《点石斋画报》（Dianshizhai Huabao）
+    SUM: 1884年美查招聘吴友如等画师刊行，中国最早的大型石版印刷画报，约十五年间共刊528期，以插画写实记录社会，并发展中西方技法折中的表现样式。
+    span 346 - 347 ['c2b-b025'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-021 | U | approved | km= existing_target | tgt= shenbao.md
+    publication | shenbao | 《申报》（Shenbao）
+    SUM: 美查1872年创办的中文报纸，中国刊行时间最长的报纸，初期活版单面印刷，1906年起两面印刷。
+    span 328 - 329 ['c2b-b018'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-022 | U | deferred | km= novel | tgt= 
+    publication | yinghuan-suoji | 《瀛寰琐记》
+    SUM: 申报馆刊行的杂志，因积极使用图版而被称为中国最早的近代画报，初期为活版单面印刷。
+    span 328 - 329 ['c2b-b018'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-023 | U | approved | km= existing_target | tgt= kangxi-zidian.md
+    publication | kangxi-zidian | 《康熙字典》（Kangxi Zidian）
+    SUM: 点石斋1882年以石版印刷销售武英殿版《康熙字典》，用照相制版缩为原版一半，据《上海闲话》有十万册印数、数月售罄，成为科举考生必备书。
+    span 344 - 345 ['c2b-b024'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-024 | U | approved | km= existing_target | tgt= guijin-tushu-jicheng.md
+    publication | guijin-tushu-jicheng | 《古今图书集成》（Guijin Tushu Jicheng）
+    SUM: 图书集成局1889年以三号扁体活字刊行的类书，图2-44、2-45为其书影。
+    span 348 - 349 ['c2b-b026'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-025 | U | deferred | km= novel | tgt= 
+    publication | ershisishi | 《二十四史》
+    SUM: 图书集成局1888年以活版印刷刊行的史书。
+    span 348 - 349 ['c2b-b026'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-026 | U | approved | km= existing_target | tgt= zhongguo-meishu-gongyi.md
+    publication | zhongguo-meishu-gongyi | 《中国美术工艺》（Zhongguo Meishu Gongyi）
+    SUM: 徐蔚南所著，书中记述并高度评价土山湾天主教会工艺工场的印刷、装订、绘图、照相及各类工艺品生产。
+    span 316 - 317 ['c2b-b012'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-027 | U | approved | km= existing_target | tgt= haiguo-tuzhi.md
+    publication | haiguo-tuzhi | 《海国图志》（Haiguo Tuzhi）
+    SUM: 魏源所著，其“原序”主张师夷长技以制夷，将印刷刊行书籍视为学习先进技术、抵抗列强的手段。
+    span 410 - 410 ['c2b-b042'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-028 | U | approved | km= existing_target | tgt= zouding-xuetang-zhangcheng.md
+    publication | zouding-xuetang-zhangcheng | 《奏定学堂章程》（Zouding Xuetang Zhangcheng）
+    SUM: 1904年清政府颁布的学制文件，规定中小学设图画手工科，教授图案、器具制作、素描、意匠、用器画，奠定地图制作、机械制图及实业基础。
+    span 424 - 424 ['c2b-b049'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-029 | U | approved | km= existing_target | tgt= shanghai-xinbao.md
+    publication | shanghai-xinbao | 《上海新报》（Shanghai Xinbao）
+    SUM: 1861年上海的外国资本报刊，已使用近现代活版印刷技术、两面印刷，并区分正文与标题用字。
+    span 456 - 456 ['c2b-b065'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-030 | U | approved | km= existing_target | tgt= fei-ying-ge-huabao.md
+    publication | fei-ying-ge-huabao | 《飞影阁画报》
+    SUM: 1890年刊行的石印画报，以《点石斋画报》为蓝本，推动中西方技法折中表现样式的普及。
+    span 436 - 436 ['c2b-b055'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-031 | U | approved | km= novel | tgt= 
+    publication | qingyibao | 《清议报》
+    SUM: 梁启超1898年在横滨刊行的报刊，仍用传统线装方式，但正文为两面印刷，是近现代活版印刷技术下装帧变化的例证（图2-47）。
+    span 456 - 456 ['c2b-b065', 'c2b-b067'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-032 | U | approved | km= novel | tgt= 
+    publication | zhongguo-ribao | 《中国日报》
+    SUM: 革命党最早刊行的报纸，1900年在香港创刊，完全采用新的设计形式：版面划分、区分正文与标题用字、依据内容分栏、使用广告插图（图2-48）。
+    span 456 - 456 ['c2b-b065', 'c2b-b068'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-033 | U | deferred | km= novel | tgt= 
+    publication | kaizhilu | 《开智录》
+    SUM: 最早使用洋装本装帧形式的中文杂志。
+    span 456 - 456 ['c2b-b065'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-034 | U | deferred | km= novel | tgt= 
+    publication | wanguo-gongbao | 《万国公报》
+    SUM: 维新派1895年刊行的报刊，早期使用木活字，后期采用近现代活版印刷技术。
+    span 446 - 446 ['c2b-b060'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-035 | U | deferred | km= novel | tgt= 
+    publication | zhongwai-xinbao | 《中外新报》
+    SUM: 1858年香港中文报刊，使用近现代活版印刷技术，是民间资本最早进入香港报刊业的例证。
+    span 444 - 444 ['c2b-b059'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-036 | U | deferred | km= novel | tgt= 
+    publication | huazi-ribao | 《华字日报》
+    SUM: 1864年香港中文报刊，使用近现代活版印刷技术。
+    span 444 - 444 ['c2b-b059'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-037 | U | deferred | km= novel | tgt= 
+    publication | zhejiangchao | 《浙江潮》
+    SUM: 1903年东京刊行的留日学生杂志，使用近现代装帧方式（图2-50）。
+    span 456 - 456 ['c2b-b065', 'c2b-b072'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-038 | U | deferred | km= novel | tgt= 
+    publication | hubei-xueshengjie | 《湖北学生界》
+    SUM: 1903年东京刊行的留日学生杂志，使用近现代装帧方式（图2-51）。
+    span 456 - 456 ['c2b-b065', 'c2b-b073'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-039 | U | deferred | km= novel | tgt= 
+    publication | jiangsu-zazhi | 《江苏》
+    SUM: 1903年东京刊行的留日学生杂志，使用近现代装帧方式（图2-49）。
+    span 456 - 456 ['c2b-b065', 'c2b-b071'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-040 | U | deferred | km= novel | tgt= 
+    publication | guominbao | 《国民报》
+    SUM: 1901年东京刊行的报刊，属于1902年后大量出现的新式装帧报刊之一。
+    span 456 - 456 ['c2b-b065'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-041 | U | deferred | km= novel | tgt= 
+    publication | xunmeng-huabao | 《训蒙画报》
+    SUM: 1886年刊行的石印画报，以《点石斋画报》为蓝本，与《孩提画报》《成童画报》等同推动折中中西表现样式的普及。
+    span 436 - 436 ['c2b-b055'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-042 | U | deferred | km= novel | tgt= 
+    publication | bali-chahuanv-yishi | 《巴黎茶花女遗事》
+    SUM: 近代译本小说，图2-53为其封面，属新式装帧设计的例证。
+    span 482 - 483 ['c2b-b075'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-043 | U | deferred | km= novel | tgt= 
+    publication | guxinglei | 《孤星泪》
+    SUM: 图2-52为其封面，属新式装帧设计的例证。
+    span 479 - 480 ['c2b-b074'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-044 | U | deferred | km= novel | tgt= 
+    publication | daoyuan-jingcui | 《道源精粹》
+    SUM: 土山湾天主教会1890年刊行的宗教书籍，有三百多页插图。
+    span 284 - 285 ['c2b-b001'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-045 | U | deferred | km= novel | tgt= 
+    publication | gushi-xiangjie | 《古史像解》
+    SUM: 土山湾天主教会1892年刊行的宗教书籍，有大量图版。
+    span 284 - 285 ['c2b-b001'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-046 | U | deferred | km= potential_duplicate | tgt= tushu-jicheng-yinshuju.md,mei-cha-zi.md
+    term | sanhao-biantic-huazi | 三号扁体活字
+    SUM: 图书集成局开发的三号大小扁体宋体金属活字，宽约16点（约5.62毫米）、高约10.5点（约3.67毫米），是已知唯一由外国资本印刷企业开发的汉字金属活字。
+    span 348 - 349 ['c2b-b026'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-047 | U | approved | km= existing_target | tgt= shiyin-shu.md
+    procedure | shiyin-shu | 石印术（Shiyin Shu）
+    SUM: 近现代石版印刷技术，土山湾1874年引入，点石斋用于商业印刷并发展出三色石印。
+    span 284 - 285 ['c2b-b001', 'c2b-b023'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-048 | U | approved | km= existing_target | tgt= keluo-ban.md
+    procedure | keluo-ban | 珂罗版印刷（Keluo Ban）
+    SUM: 土山湾天主教会工艺工场1875年引入的画像复制印刷技术。
+    span 284 - 285 ['c2b-b001'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-049 | U | deferred | km= potential_duplicate | tgt= shiyin-shu.md
+    procedure | sanse-shiyin | 三色石版印刷
+    SUM: 点石斋印书局引进的三色石版印刷技术，用于开展中国最早的彩色印刷。
+    span 344 - 345 ['c2b-b024'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-050 | U | approved | km= existing_target | tgt= zhongti-xiyong.md
+    term | zhongti-xiyong | 中学为体，西学为用
+    SUM: 洋务运动的指导思想，在维护清政府政治、经济体制前提下学习西方军事与民用技术。
+    span 410 - 410 ['c2b-b042'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-051 | U | approved | km= existing_target | tgt= tu-an.md
+    term | tu-an | 图案（Tu An）
+    SUM: 1904年《奏定学堂章程》图画手工科所授概念之一，与意匠、用器画等日语设计概念一同传入中国。
+    span 424 - 424 ['c2b-b049'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-052 | U | approved | km= existing_target | tgt= yijiang.md
+    term | yijiang | 意匠（Yijiang）
+    SUM: 源自日语的 design 概念，1904年《奏定学堂章程》将其列入图画手工科教学要领并传入中国。
+    span 424 - 424 ['c2b-b049'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-053 | U | approved | km= existing_target | tgt= yangzhuangshu.md
+    term | yangzhuangshu | 洋装书（Yangzhuangshu）
+    SUM: 近现代活版印刷与装帧方式下的书籍形态，两面印刷、封面插图、正文标题分字、内容分栏、页码等新形式随留日学生归国而普及。
+    span 456 - 458 ['c2b-b065', 'c2b-b066'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-054 | U | approved | km= existing_target | tgt= zhuangzhen-sheji.md
+    term | zhuangzhen-sheji | 装帧设计（Zhuangzhen Sheji）
+    SUM: 二十世纪初在日本普及的“装帧”概念，经留日学生传入中国，推动封面、版面、分栏、页码等新式设计形式。
+    span 458 - 458 ['c2b-b066'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-055 | U | approved | km= existing_target | tgt= diandu-zhongwen-zimo.md
+    procedure | diandu-zhongwen-zimo | 木刻种字蜡型电镀法
+    SUM: 姜别利引入的中文金属活字字模制造技术，确立中文金属活字的字模制造方法。
+    span 497 - 497 ['c2b-b082'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-056 | U | approved | km= existing_target | tgt= yangwu-yundong.md
+    event | yangwu-yundong | 洋务运动
+    SUM: 十九世纪六十年代起，曾国藩、李鸿章、张之洞等以“中学为体、西学为用”为指导思想，在维护清政府体制前提下建设近现代军事与民用产业的改良运动。
+    span 408 - 410 ['c2b-b041', 'c2b-b042'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-057 | U | approved | km= existing_target | tgt= wuxu-bianfa.md
+    event | wuxu-bianfa | 维新运动（戊戌变法）
+    SUM: 1895年清政府以日本明治维新为蓝本发起的政治制度改革运动，1898年慈禧发动戊戌政变而失败。
+    span 420 - 420 ['c2b-b047'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-058 | U | approved | km= existing_target | tgt= 1905-feikeju.md
+    event | 1905-feikeju | 1905年废除科举制度
+    SUM: 清政府1905年废除科举考试、以日本为蓝本开办新式教育，导致石印典籍业务衰退、近现代活版印刷与洋装教科书迅速普及。
+    span 440 - 441 ['c2b-b057'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-059 | U | deferred | km= novel | tgt= 
+    event | shuji-baozhi-mianshuiyu | 《书籍报纸免税谕》
+    SUM: 1898年光绪皇帝颁布，免除书籍、报纸税金以促进刊行。
+    span 420 - 420 ['c2b-b047'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-060 | U | approved | km= novel | tgt= 
+    institution | tongwen-shuju | 同文书局
+    SUM: 徐润1882年在上海创立的石版印刷企业，为当时中国民间资本规模最大者，至1898年停业十六年间刊行大量典籍，打破外国资本垄断。
+    span 434 - 434 ['c2b-b054'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-061 | U | approved | km= novel | tgt= 
+    person | xu-run | 徐润
+    SUM: 1882年在上海创立同文书局，是晚清民间资本石版印刷业的重要投资人。
+    span 434 - 434 ['c2b-b054'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-062 | U | deferred | km= novel | tgt= 
+    institution | shanghai-jixie-zaozhichang | 上海机械造纸厂
+    SUM: 1882年曹子撝创立，生产印刷用纸，但产量无法满足日益增长的市场需求。
+    span 414 - 414 ['c2b-b044'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-063 | U | approved | km= existing_target | tgt= lunzhang-zaozhiju.md
+    institution | lunzhang-zaozhiju | 伦章造纸厂
+    SUM: 1891年李鸿章在上海创立的造纸企业，生产印刷用纸。
+    span 414 - 414 ['c2b-b044'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-064 | U | deferred | km= novel | tgt= 
+    institution | longchang-jixie-zaozhi | 龙昌机械造纸公司
+    SUM: 1904年上海出现的政府与民间资本合办造纸企业，生产印刷用纸。
+    span 414 - 414 ['c2b-b044'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-065 | U | approved | km= existing_target | tgt= jingshi-tongwenguan.md
+    institution | jingshi-tongwenguan | 京师同文馆
+    SUM: 1862年清政府在北京设立的翻译出版机构，与江南制造局翻译馆、京师同文馆印书馆等共同构成清政府早期印刷出版体系。
+    span 412 - 412 ['c2b-b043'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-066 | U | deferred | km= potential_duplicate | tgt= jiangnan-zhizao-zongju.md
+    institution | jiangnan-zhizaoju-fanyiguan | 江南制造局翻译馆译书处
+    SUM: 1868年设于上海，属江南制造局，翻译、印刷科学技术书籍。
+    span 412 - 412 ['c2b-b043'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-067 | U | deferred | km= novel | tgt= 
+    institution | jingshi-lujun-cehui-xuetang | 京师陆军测绘学堂
+    SUM: 1904年创立，为培养地形测定与地图制作人才设印刷班，开设雕刻、摄影、印刷等课程，是中国最早实施印刷教育的机构之一。
+    span 426 - 426 ['c2b-b050'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-068 | U | deferred | km= novel | tgt= 
+    institution | yunnan-liangji-shifan-xuetang | 云南两级师范学堂
+    SUM: 1906年其工艺科设印刷室，并刊行印刷课程讲义与教材，是中国最早实施印刷教育的机构之一。
+    span 426 - 426 ['c2b-b050'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-069 | U | approved | km= existing_target | tgt= zhonghua-shuju.md
+    institution | zhonghua-shuju | 中华书局（Zhonghua Shuju）
+    SUM: 1912年创办，以教科书为主要业务，与商务印书馆同为中国资本大型印刷出版企业；1912年后中国资本完全超过外国资本。
+    span 468 - 468 ['c2b-b070'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-070 | U | approved | km= existing_target | tgt= shangwu-yinshuguan.md
+    institution | shangwu-yinshuguan | 商务印书馆（Shangwu Yinshuguan）
+    SUM: 1912年中华民国成立时成为中国规模最大的印刷出版企业，以教科书为主要业务。
+    span 466 - 468 ['c2b-b069', 'c2b-b070'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-071 | U | approved | km= existing_target | tgt= mei-hua-shuguan.md
+    institution | mei-hua-shuguan | 美华书馆（Mei Hua Shuguan）
+    SUM: 姜别利在此引入木刻种字蜡型电镀法，确立中文金属活字的字模制造技术。
+    span 497 - 497 ['c2b-b082'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-072 | U | approved | km= existing_target | tgt= jiang-bieli.md
+    person | jiang-bieli | 姜别利（Jiang Bieli）
+    SUM: 在美华书馆引入木刻种字蜡型电镀法，确立中文金属活字的字模制造技术。
+    span 497 - 497 ['c2b-b082'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-073 | U | approved | km= existing_target | tgt= wei-yuan.md
+    person | wei-yuan | 魏源
+    SUM: 《海国图志》作者，主张师夷长技以制夷，将印刷刊行书籍视为学习先进技术、抵抗列强的手段。
+    span 410 - 410 ['c2b-b042'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-074 | U | approved | km= existing_target | tgt= li-hongzhang.md
+    person | li-hongzhang | 李鸿章
+    SUM: 洋务运动核心人物之一，主张学习外国利器、培养技术人才；1891年在上海创伦章造纸厂。
+    span 408 - 414 ['c2b-b041', 'c2b-b042', 'c2b-b044'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-075 | U | approved | km= existing_target | tgt= zeng-guofan.md
+    person | zeng-guofan | 曾国藩
+    SUM: 洋务运动核心人物之一，与李鸿章、张之洞等推动清政府介入近现代印刷出版。
+    span 408 - 408 ['c2b-b041'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-076 | U | approved | km= existing_target | tgt= zhang-zhidong.md
+    person | zhang-zhidong | 张之洞
+    SUM: 洋务运动核心人物之一，与曾国藩、李鸿章等推动清政府介入近现代印刷出版。
+    span 408 - 408 ['c2b-b041'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-077 | U | approved | km= existing_target | tgt= kang-youwei.md
+    person | kang-youwei | 康有为
+    SUM: 维新运动领导者之一，将刊行报纸视为宣传变法的重要手段。
+    span 446 - 446 ['c2b-b060'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-078 | U | approved | km= existing_target | tgt= liang-qichao.md
+    person | liang-qichao | 梁启超
+    SUM: 维新运动领导者之一，1898年在横滨刊行《清议报》，推动报刊与装帧设计变化。
+    span 446 - 456 ['c2b-b060', 'c2b-b065'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-079 | U | deferred | km= novel | tgt= 
+    person | tan-sitong | 谭嗣同
+    SUM: 维新运动领导者之一，将刊行报纸视为宣传变法的重要手段。
+    span 446 - 446 ['c2b-b060'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-080 | U | deferred | km= novel | tgt= 
+    person | sun-wen | 孙文（孙中山）
+    SUM: 1900年起与黄兴等革命党人积极创办报刊、宣传革命思想；因清政府查禁，其报刊只能在日本、香港印刷。
+    span 454 - 454 ['c2b-b064'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-081 | U | deferred | km= novel | tgt= 
+    person | huang-xing | 黄兴
+    SUM: 1900年起与孙文等革命党人积极创办报刊、宣传革命思想。
+    span 454 - 454 ['c2b-b064'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-082 | U | approved | km= existing_target | tgt= shanghai.md
+    place | shanghai | 上海（Shanghai）
+    SUM: 近现代印刷技术的核心城市：土山湾、点石斋、图书集成局、同文书局、申报馆、商务印书馆、中华书局等均设于此，石印与活版印刷业高度集中。
+    span 284 - 285 ['c2b-b001'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-083 | U | approved | km= novel | tgt= 
+    place | tushanwan | 土山湾（Tushanwan）
+    SUM: 上海徐家汇附近地名，因土山湾天主教会孤儿院与工艺工场而得名；工场附设印刷、绘画、玻璃、木工等工场，是中国早期西方美术教育与石印技术传播的据点。
+    span 284 - 315 ['c2b-b001', 'c2b-b011'] | dec: 来源直述可立目；已检索工作区现有 KU。
+cand-c2b-unit-084 | U | deferred | km= novel | tgt= 
+    place | xujiahui | 徐家汇（Xujiahui）
+    SUM: 上海地名，徐悲鸿评价中称徐家汇为天主教入中国后的根据地之一，中西文化沟通曾在此有珍贵贡献。
+    span 314 - 315 ['c2b-b011'] | dec: 仅姓名/单一背景/图注提及，证据不足以独立立目；保留候选待后续批次。
+cand-c2b-unit-085 | U | approved | km= existing_target | tgt= xianggang.md
+    place | xianggang | 香港（Hong Kong）
+    SUM: 晚清民间资本与革命党报刊的重要印刷出版地；《中外新报》《华字日报》《中国日报》等均在此以近现代活版印刷技术刊行。
+    span 444 - 456 ['c2b-b059', 'c2b-b064'] | dec: 来源直述可立目；已检索工作区现有 KU。

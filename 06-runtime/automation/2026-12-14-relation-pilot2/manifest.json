@@ -1,0 +1,14 @@
+{
+  "work_package": "2026-12-14-relation-pilot2",
+  "goal": "从 KU 描述首段召回第二批 explicit relation 候选。",
+  "date": "2026-12-14",
+  "candidates": 51,
+  "by_type": {
+    "occurred_at": 2,
+    "created_by": 28,
+    "located_at": 5,
+    "authored_by": 14,
+    "influenced_by": 2
+  },
+  "boundary": "仅召回，不写回；需逐条复核后 apply。"
+}

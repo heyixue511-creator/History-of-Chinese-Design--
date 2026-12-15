@@ -1,0 +1,34 @@
+{
+  "targets": [
+    {
+      "unit": "04-knowledge/units/persons/zhang-zhidong.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/li-hongzhang.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/cai-yuanpei.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/lin-zexu.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/wei-yuan.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/shen-shou.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/shangwu-yinshuguan.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/dian-shizhai-yinshuju.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/fujian-chuanzheng-xuetang.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/liangjiang-shifan-xuetang.md"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-shenyu-guanyan-apply",
+  "goal": "观念的演进：中国现代设计史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2021-shenyu-guannian-de-yanjin/candidate-ledger.jsonl",
+      "rows": 207,
+      "sha256": "sha256:104df4ce471b161ff6d0116810f033ce8e678c2e169068df172b82b4ac414b73"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-shenyu-guanyan-apply/apply-plan.jsonl",
+      "rows": 73,
+      "create_units": 60,
+      "updated_existing": 0,
+      "claims": 13,
+      "deferred": 134,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-shenyu-guanyan-apply/candidate-decision-ledger.jsonl",
+      "rows": 280
+    }
+  },
+  "verification": {
+    "kunits_created": 60,
+    "existing_targets_updated": 0,
+    "claims_created": 13,
+    "deferred": 134,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:fcc56c2866f46ebf12b72963f4d4260b486460d51b6cbb0340a997dd5dc3c14c",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

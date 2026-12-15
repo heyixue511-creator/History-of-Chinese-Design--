@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-ziti-modern-apply",
+  "goal": "字体摩登：字体书与中国现代文字设计的再发现（1919—1955） 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2017-zhoubo-wufan-liuchang-ziti-modern/candidate-ledger.jsonl",
+      "rows": 147,
+      "sha256": "sha256:95357d63cf31714f4ed28b23fd90a21441a1fc08fa20f4242f2e19b7b86f47cd"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-ziti-modern-apply/apply-plan.jsonl",
+      "rows": 126,
+      "create_units": 111,
+      "updated_existing": 0,
+      "claims": 15,
+      "deferred": 21,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-ziti-modern-apply/candidate-decision-ledger.jsonl",
+      "rows": 273
+    }
+  },
+  "verification": {
+    "kunits_created": 111,
+    "existing_targets_updated": 0,
+    "claims_created": 15,
+    "deferred": 21,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:ebfadc1454a4f593db63d75b48304147d8e6499623042669233c50cd0180c9f0",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

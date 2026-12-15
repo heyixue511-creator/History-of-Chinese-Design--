@@ -1,0 +1,64 @@
+{
+  "targets": [
+    {
+      "unit": "04-knowledge/units/events/yangwu-yundong.md"
+    },
+    {
+      "unit": "04-knowledge/units/events/jiawu-zhanzheng.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/guimao-xuezhi.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/zhongti-xiyong.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/zhang-zhidong.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/li-hongzhang.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/cai-yuanpei.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/lin-zexu.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/wei-yuan.md"
+    },
+    {
+      "unit": "04-knowledge/units/persons/shen-shou.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/shangwu-yinshuguan.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/dian-shizhai-yinshuju.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/fujian-chuanzheng-xuetang.md"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/liangjiang-shifan-xuetang.md"
+    },
+    {
+      "unit": "04-knowledge/units/publications/dianshizhai-huabao.md"
+    },
+    {
+      "unit": "04-knowledge/units/publications/shenbao.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/yuefenpai.md"
+    },
+    {
+      "unit": "04-knowledge/units/terms/tu-an.md"
+    },
+    {
+      "unit": "04-knowledge/units/works/hujing-kaicai-tu-1896.md"
+    },
+    {
+      "unit": "04-knowledge/units/places/jingdezhen.md"
+    }
+  ]
+}

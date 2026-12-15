@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-chenruilin-yishu-apply",
+  "goal": "中国现代艺术设计史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2002-chenruilin-zhongguo-xiandai-yishu-shejishi/candidate-ledger.jsonl",
+      "rows": 200,
+      "sha256": "sha256:d1fe54ce203d2d980a398cd7727903962bf341ffb4aadb8411c7df3953077789"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-chenruilin-yishu-apply/apply-plan.jsonl",
+      "rows": 99,
+      "create_units": 69,
+      "updated_existing": 11,
+      "claims": 19,
+      "deferred": 101,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-chenruilin-yishu-apply/candidate-decision-ledger.jsonl",
+      "rows": 299
+    }
+  },
+  "verification": {
+    "kunits_created": 69,
+    "existing_targets_updated": 11,
+    "claims_created": 19,
+    "deferred": 101,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:c1e304eea52a33584d8780331d0d9a6c293833ab077333db7f661c71f7658bdc",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

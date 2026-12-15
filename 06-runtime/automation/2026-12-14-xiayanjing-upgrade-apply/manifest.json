@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-xiayanjing-upgrade-apply",
+  "goal": "中国艺术设计史（升级版） 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2016-xiayanjing-zhongguo-yishu-shejishi-upgrade/candidate-ledger.jsonl",
+      "rows": 234,
+      "sha256": "sha256:127e813be4feb8602eef5e3fa0bfadbad4092860372dac45645d1aa8fe31d6c5"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-xiayanjing-upgrade-apply/apply-plan.jsonl",
+      "rows": 209,
+      "create_units": 94,
+      "updated_existing": 97,
+      "claims": 18,
+      "deferred": 25,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-xiayanjing-upgrade-apply/candidate-decision-ledger.jsonl",
+      "rows": 443
+    }
+  },
+  "verification": {
+    "kunits_created": 94,
+    "existing_targets_updated": 97,
+    "claims_created": 18,
+    "deferred": 25,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:6afee80ae6590c3cbcf5cc3427fad9d4da3f62dc60c43c0aeb6f7a4d0ee6120f",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

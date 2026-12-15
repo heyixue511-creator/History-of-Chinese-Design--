@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-meishu-jiaoyu-apply",
+  "goal": "20世纪中国美术教育历史研究 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2006-chenruilin-20shiji-zhongguo-meishu-jiaoyu/candidate-ledger.jsonl",
+      "rows": 126,
+      "sha256": "sha256:8ff600afd2e38c44f42463d7c29bfcb04ae16dd17eb1e039ccd739e15c250bd8"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-meishu-jiaoyu-apply/apply-plan.jsonl",
+      "rows": 123,
+      "create_units": 70,
+      "updated_existing": 34,
+      "claims": 19,
+      "deferred": 2,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-meishu-jiaoyu-apply/candidate-decision-ledger.jsonl",
+      "rows": 250
+    }
+  },
+  "verification": {
+    "kunits_created": 70,
+    "existing_targets_updated": 34,
+    "claims_created": 19,
+    "deferred": 2,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:c48559250abff0bb73140763251d02de48b157e2e35316cd03eb335291d54b6d",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

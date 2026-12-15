@@ -1,0 +1,95 @@
+﻿# 输出登记；覆盖 05-outputs 下现行显示与索引工件。
+records:
+  - output_id: knowledge-graph-static
+    output_type: visualization
+    used_units:
+      - 04-knowledge/units
+    used_claims:
+      - 04-knowledge/quality/claim-registry.yml
+    used_relations: []
+    source_refs:
+      - 04-knowledge/units
+    uncertain_points:
+      - 关系图当前 0 links；图版未视觉核验
+    file_back_status: not_reviewed
+    candidate_refs: []
+    artifact_patterns:
+      - 05-outputs/knowledge-graph*
+      - 05-outputs/vendor/*
+  - output_id: output-navigation
+    output_type: index
+    used_units:
+      - 04-knowledge/units
+    used_claims: []
+    used_relations: []
+    source_refs:
+      - 04-knowledge/units
+    uncertain_points:
+      - 索引由 KU frontmatter 机械生成，未做逐条语义复核
+    file_back_status: not_reviewed
+    candidate_refs: []
+    artifact_patterns:
+      - 05-outputs/index/index.md
+      - 05-outputs/index/persons.md
+      - 05-outputs/index/places.md
+      - 05-outputs/index/publications.md
+      - 05-outputs/index/works.md
+  - output_id: output-assets
+    output_type: static_asset
+    used_units: []
+    used_claims: []
+    used_relations: []
+    source_refs: []
+    uncertain_points:
+      - 封面与标识为模板静态资源，未按新领域替换
+    file_back_status: not_reviewed
+    candidate_refs: []
+    artifact_patterns:
+      - 05-outputs/assets/*
+      - 05-outputs/exports/.gitkeep
+      - 05-outputs/index/.gitkeep
+
+
+  - output_id: design-history-atlas-20261214
+    output_type: index
+    used_units:
+      - 04-knowledge/units
+    used_claims:
+      - 04-knowledge/quality/claim-registry.yml
+    used_relations:
+      - 04-knowledge/units
+    source_refs:
+      - 02-sources
+      - 03-processing
+      - md
+    uncertain_points:
+      - 仅供分类导航，未裁定年代与设计关联。原库论述存在重号，引用行号须对照原版。
+      - 孙明远第二章第283行原流程标为排除。图版未复核。
+    file_back_status: not_reviewed
+    candidate_refs: []
+    artifact_patterns:
+      - 05-outputs/exports/design-history-atlas.html
+      - 05-outputs/exports/design-history-catalog.md
+      - 05-outputs/exports/design-history-18.docx
+      - 05-outputs/exports/design-history-level3.docx
+      - 05-outputs/exports/design-history-18.pdf
+
+  - output_id: qing-design-1851-1911-20261214
+    output_type: index
+    used_units:
+      - 04-knowledge/units
+    used_claims:
+      - 04-knowledge/quality/claim-registry.yml
+    used_relations: []
+    source_refs:
+      - 05-outputs/exports/design-history-catalog.md
+      - md
+    uncertain_points:
+      - 仅筛选现有1668条对象和543条论述。378条待核未进入正文，未复核全部原书图版及文献原页。
+      - 同一史实可分见多条。年份异说和署名等依据原著保留分歧，未改写知识库。
+    file_back_status: not_reviewed
+    candidate_refs: []
+    artifact_patterns:
+      - 05-outputs/exports/qing-design-1851-1911.docx
+      - 05-outputs/exports/qing-design-1851-1911.pdf
+      - 05-outputs/exports/qing-design-1851-1911.csv

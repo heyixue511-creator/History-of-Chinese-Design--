@@ -1,0 +1,86 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2008-linjiazhi-minguo-shangye-meishushi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《民国商业美术史（插图本）》_第三章 新图像时代的来临.md",
+      "sha256": "sha256:f9314d0517d2e1768927dac565c952602b692eda1ee3e8f2259b98d9c64d50e9",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《民国商业美术史（插图本）》_第四章 主流的形成.md",
+      "sha256": "sha256:a772a79e41b60b818a2556e15a962a78ba9b0d28c3493845696e608f6037a858",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《民国商业美术史（插图本）》_第六章 商业美术的生命线：印刷术的更新.md",
+      "sha256": "sha256:61cbb60c4c7cdf2c38b041c7a2cd5a9a945b93dff9f9a0bbebdce0ee8c639e2e",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《民国商业美术史（插图本）》_第九章 商标设计：风格之战.md",
+      "sha256": "sha256:62f25aa2601ab01719948186d6c234d559183b464aba8f6d5e52c9158d15005a",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《民国商业美术史（插图本）》_第十一章 19世纪末至1914年：商业美术的萌生.md",
+      "sha256": "sha256:7f3257ad1afff0a9f4f7310b51554757e21a845d6d61a131cdd8b24d03bc50be",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:f724007759f078d183208d3e21da88727fc684ed1e7f6cc61dbc4081244e9a94",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《民国商业美术史（插图本）》_第三章 新图像时代的来临.md",
+      "md/《民国商业美术史（插图本）》_第四章 主流的形成.md",
+      "md/《民国商业美术史（插图本）》_第六章 商业美术的生命线：印刷术的更新.md",
+      "md/《民国商业美术史（插图本）》_第九章 商标设计：风格之战.md",
+      "md/《民国商业美术史（插图本）》_第十一章 19世纪末至1914年：商业美术的萌生.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 192,
+    "source_blocks_reviewed": 192,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 5,
+    "scope_assets_reviewed": 5,
+    "scope_lines_total": 461,
+    "scope_lines_reviewed": 461
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:41cc8be5e5d745825e526e9a2f5c078a9f557cd33a1d0aa73ccfd48b1b21ad56",
+    "semantic-units.jsonl": "sha256:6e2565ec2bc3c6273e6a953a38ef2a1999b214f9c1a05a7a871b7fd332791268",
+    "candidate-ledger.jsonl": "sha256:3431ffabe1a486092d0bd5044b54fd2cfe7cc3169b0e34f8206fce22b4a1e299",
+    "summary.md": "sha256:9c11c00bd2db6e207847f47e5cf4e6e51cc63730a3f89b20f4b735c65b0dce0c"
+  },
+  "candidate_counts": {
+    "total": 154,
+    "by_type": {
+      "unit": 113,
+      "claim": 41
+    },
+    "by_review_intent": {
+      "approve": 111,
+      "defer": 43
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2008-linjiazhi-minguo-shangye-meishushi-2026-12-14",
+    "reviewed_at": "2026-12-14T05:00:00+08:00",
+    "source_version": "sha256:f724007759f078d183208d3e21da88727fc684ed1e7f6cc61dbc4081244e9a94",
+    "omission_count": 0,
+    "acceptance_boundary": "独立复读发现 3 个 blocking（点石斋画报重复 KU、4 个 KU 丢失本包多文件证据、summary 与 ledger 矛盾）及若干 major/minor。已合并点石斋画报为单一 KU，运行全局来源修复补回本包及并发批次丢失的 35 个 KU 来源，重生成 summary。残余 findings：claim_text_en 含少量外部通行英文名（Ernest Major、British American Tobacco 等）；claim-020 分期宜为 interpretation；cand-unit-113 标题把 1915 巴拿马写成定论；19 世纪 60 年代胶印存在时代错置未加注；4 处文本错简未在 loss_notes 逐条记录；部分 span 偏宽、43 条 defer 理由模板化；“最早/第一”断言未逐条立 claim。源内召回通过，重要遗漏 0。图版未视觉核验。"
+  }
+}

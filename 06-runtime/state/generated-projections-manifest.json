@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "manifest_kind": "generated_projection_provenance",
+  "ku_state": {
+    "units": 1668,
+    "digest": "sha256:18cfe10a37fd906e45fa15169cbbcc664be6613133041d86d42f55d9cb0b7767"
+  },
+  "projections": [
+    {
+      "name": "relation_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_relation_index.py",
+      "generator_hash": "sha256:e815e8d6f6646d126fd1aa84fc9e9ac05ac7a6b27aef956282848f093b007a62",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/claim-registry.yml",
+          ".agents/skills/01-intake/ingest/references/relation-types.yml"
+        ],
+        "files": 1746,
+        "digest": "sha256:9ea060bfbde493b260250b7adeb364a3c69717f8a2480f8e55f12c9d8d8c44a8"
+      },
+      "outputs": {
+        "04-knowledge/quality/relation-index.yml": "sha256:d58935f9a81416a95d931baea5c59f11bd592132bbbd3a798abd17f2657155e2"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "relation_candidates",
+      "status": "rebuildable",
+      "generator": "scripts/plan_relation_candidates.py",
+      "generator_hash": "sha256:f35ab7ef3887debad23733b112d67cd8afb88ce553eacb121b69843ec86365c2",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/claim-registry.yml",
+          "04-knowledge/quality/relation-index.yml"
+        ],
+        "files": 1746,
+        "digest": "sha256:d4918607ba91e26b725abf00b8ec97fb5068b02dcd7126a71562c841a42364d4"
+      },
+      "outputs": {
+        "04-knowledge/quality/relation-candidates.yml": "sha256:9045ec018571f3d4ec5d26715ff47e651d00265038b44aa71f7243ee442d09b8"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "translation",
+      "status": "rebuildable",
+      "generator": "scripts/build_translation_index.py",
+      "generator_hash": "sha256:bd71338eac82d3fae2bae7de02e062c31a780c3f7b55520834ec89479cf7d755",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "01-domain/naming-conventions.md"
+        ],
+        "files": 1669,
+        "digest": "sha256:10a0c2654b51d70e307194276e4e238162f1ee681c85fdce43ff18e26b690d66"
+      },
+      "outputs": {
+        "04-knowledge/quality/translation-index.yml": "sha256:b479534de4991d96bb9df16db18aebe92104a508c05ca2089a0d786e1808725b"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "knowledge_graph",
+      "status": "rebuildable",
+      "generator": "scripts/build_knowledge_graph_data.py",
+      "generator_hash": "sha256:3c93de383402897637df8be84d9f189087b0cf3f92665b562fa0d0372e0861df",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/relation-index.yml"
+        ],
+        "files": 1745,
+        "digest": "sha256:f06306ce7e024eb3046a2b3e8ad57b66b5c6519f3988b017a309b62bcecfcaf1"
+      },
+      "outputs": {
+        "05-outputs/knowledge-graph-data.json": "sha256:035707a39f4d2ac90f5b6b0258986a9ef870333236e97b7b4cf1da444145566f",
+        "05-outputs/knowledge-graph-data.js": "sha256:7e27ef89a85627f1e802dabc3ecb595dbd1e215fb92f169c341f7f54bc814f7c"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "discovery_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_discovery_index.py",
+      "generator_hash": "sha256:c2813786b32d1680730f6a656e723ac44de836556f0dcabf9bed2bd1185f27fc",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/quality/relation-candidates.yml",
+          "03-processing/**/candidate-ledger.jsonl",
+          "06-runtime/automation/**/candidate-ledger.jsonl"
+        ],
+        "files": 22,
+        "digest": "sha256:9734fd207c960a7e3b718a59ae623989109735ceb0b8629cb6271c9db2cc9e0b"
+      },
+      "outputs": {
+        "06-runtime/state/candidate-index.jsonl": "sha256:bb83f60884f57b25c82342ba92b54d7f9e03c54208a369bfe0a12d35c23afbbb",
+        "06-runtime/state/discovery-manifest.json": "sha256:00b32fc3a22f1a2ef33ec6ae58e80a95a5f5b9f6cb1d210ec7e1053fbd37656b"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "output_gallery",
+      "status": "rebuildable",
+      "generator": "scripts/build_output_gallery.py",
+      "generator_hash": "sha256:37874150b44b8a2fe74cff68e58511fa965c1c5393c54e02d740e13381eb5ef1",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "05-outputs/**/*"
+        ],
+        "files": 35,
+        "digest": "sha256:b4aec9ddcf556349fe21a25753d626cdc2aee357b46c262758eb7591d8702a90"
+      },
+      "outputs": {
+        "05-outputs/index/output-gallery.md": "sha256:df874e615bf71dada3de3dbd72f42388c977e85f7748db3e60b2e08635e463c8"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "output_navigation",
+      "status": "rebuildable",
+      "generator": "scripts/build_output_gallery.py",
+      "generator_hash": "sha256:37874150b44b8a2fe74cff68e58511fa965c1c5393c54e02d740e13381eb5ef1",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "06-runtime/state/current-health.json"
+        ],
+        "files": 1,
+        "digest": "sha256:e1f65250550abfdd2544b412504b694462a84139f7dc3fb7d562d2dfd9b872d6"
+      },
+      "outputs": {
+        "05-outputs/index/index.md": "sha256:9dbb916c5bf02d2becccdb99635ae3005f6199544fde2412cd053870279ba870"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "runtime_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_runtime_index.py",
+      "generator_hash": "sha256:1fb9771172083b7ffa7fad048233f5f05a095b480219ca5785838cbd15a11f30",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "06-runtime/automation/**/*"
+        ],
+        "files": 165,
+        "digest": "sha256:164f3123335117e999bc331fd7f242da4cfb150edf0182fd01ca0eb17c01b1df"
+      },
+      "outputs": {
+        "06-runtime/automation/index.md": "sha256:63d634cc15057ad7b9547ca8de43fe6887a18f5e6b5dfa433b0890ad55752f99"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "skill_registry",
+      "status": "rebuildable",
+      "generator": "scripts/skill_registry.py",
+      "generator_hash": "sha256:7bde7173ca295657bb1fd09d3fb64c6b26cfd2ff07f3cd685831767880549b0d",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          ".agents/skills/**/SKILL.md",
+          ".agents/skills/**/references/*.md"
+        ],
+        "files": 43,
+        "digest": "sha256:0b5b11cb6c2414ca16702e6fa142f8d8ec51f2558414f230dd9bdd14deb8c3ac"
+      },
+      "outputs": {
+        "06-runtime/state/skill-registry.json": "sha256:a5b683d07512a6fd217711161b026a9b4b0722df7a3fb0ce680db68f30b90c40"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "health_and_backlog",
+      "status": "rebuildable",
+      "generator": "scripts/write_current_health.py",
+      "generator_hash": "sha256:7e13dbc325e55e8b80a2157f801cd2f561ee2e19d409ed335216e45e3b0103ba",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "03-processing/**/*",
+          "04-knowledge/quality/**/*"
+        ],
+        "files": 1765,
+        "digest": "sha256:85a5dfecab986ac5548a0a713a8e38b3e81934b99cc4dc0846c006755c6a8a76"
+      },
+      "outputs": {
+        "06-runtime/state/current-health.json": "sha256:acdbe2ffb38b5894fbf699f257de6936ebf6cc656ce5adff5accd1156b38aaea",
+        "06-runtime/governance/governance-backlog.md": "sha256:7052607aa523b58b123c13ea7c1303b89eb398a0559c8153f89e1c9fd7e551d6"
+      },
+      "missing_outputs": []
+    }
+  ]
+}

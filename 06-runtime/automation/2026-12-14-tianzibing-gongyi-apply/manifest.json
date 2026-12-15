@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-tianzibing-gongyi-apply",
+  "goal": "中国工艺美术史（修订本） 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2010-tianzibing-zhongguo-gongyi-meishushi/candidate-ledger.jsonl",
+      "rows": 184,
+      "sha256": "sha256:17dcbaa5fc8c02bb28c13ca09c607cf1379be285ffd399febbf81d1dd5246f26"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-tianzibing-gongyi-apply/apply-plan.jsonl",
+      "rows": 94,
+      "create_units": 69,
+      "updated_existing": 2,
+      "claims": 23,
+      "deferred": 90,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-tianzibing-gongyi-apply/candidate-decision-ledger.jsonl",
+      "rows": 278
+    }
+  },
+  "verification": {
+    "kunits_created": 69,
+    "existing_targets_updated": 2,
+    "claims_created": 23,
+    "deferred": 90,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:a1546f2814cf35d076c9a96d617bb4b86d88961d05a63b87ebd388b2c29f293a",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

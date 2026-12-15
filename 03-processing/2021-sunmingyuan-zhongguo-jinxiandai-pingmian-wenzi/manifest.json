@@ -1,0 +1,76 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2021-sunmingyuan-zhongguo-jinxiandai-pingmian-wenzi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第三章 一九一二年至一九三七年：广告设计和装帧设计的发展.md",
+      "sha256": "sha256:e9992564f7335c07ea6c1f5229e27a927801b715c2939c326871791e41010aa1",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第四章 印刷出版的发展.md",
+      "sha256": "sha256:e54e1eab57e0dbca7d16e0ec5a969fcb42e71adb422a762c4e207c852c686c6d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第五章 一九〇九年至一九三七年：活字字体的开发.md",
+      "sha256": "sha256:2c817eaf99c2113313517a10f16c06313df9331a28c5620756adc28c6d3c8a01",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+      "sha256": "sha256:2e3510f562bcf8f0c0f7d9a30302210e839ab619385058700168c58974a18da0",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:702c9415b98a6bb9964b425e11be588a84e0f9e95a26640e8ed0bd527822ce4a",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国近现代平面设计和文字设计发展历程研究》_第三章 一九一二年至一九三七年：广告设计和装帧设计的发展.md",
+      "md/《中国近现代平面设计和文字设计发展历程研究》_第四章 印刷出版的发展.md",
+      "md/《中国近现代平面设计和文字设计发展历程研究》_第五章 一九〇九年至一九三七年：活字字体的开发.md",
+      "md/《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 233,
+    "source_blocks_reviewed": 233,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 4,
+    "scope_assets_reviewed": 4,
+    "scope_lines_total": 2281,
+    "scope_lines_reviewed": 2281
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "candidate_counts": {
+    "total": 339,
+    "by_type": {
+      "unit": 262,
+      "claim": 77
+    }
+  },
+  "note": "第二章 508/509 行已通过分块补齐；第 283 行 provider 阻断，作为 excluded_with_reason 记录。",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:85c396d4ba5eb6a34a331eea002c42702fccf4c43a21b2f58d00786045048590",
+    "semantic-units.jsonl": "sha256:99d28e6f8ad090d880f9aa85bf5cfb28ceea5f04355faf331685bfd9975baa51",
+    "candidate-ledger.jsonl": "sha256:607b6728bbea509df378694b908e8084a7c484385b15f368c8fdd971166fc68f",
+    "summary.md": "sha256:4fd5ec0ed8dd0a3926971e22d874c7dcf5bb160a736c31613d84ca4b9b0b5bf2"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-sunmingyuan-ch2-A-and-B-2026-12-14",
+    "reviewed_at": "2026-12-14T13:30:00+08:00",
+    "source_version": "sha256:702c9415b98a6bb9964b425e11be588a84e0f9e95a26640e8ed0bd527822ce4a",
+    "omission_count": 30,
+    "acceptance_boundary": "第三–五章既有独立复读记录 11 项遗漏仍在（见早期报告，未因第二章补审而闭合）；第二章补审：L1–L282（A 段 91 块/282 行）与 L284–L509（B 段 88 块/226 行）已读；第 283 行为 109 字正文，因 provider HTTP 400 Content Exists Risk 未读，作为 c2-blocked-283/excluded_with_reason 记录，未伪造。A 段复读 8 项实质遗漏 + 12 类次要；B 段 11 项（5 实质 +6 次要）。已修：徐子昂 L344–345 证据、江南制造局翻译馆匹配到专条、土山湾工艺院 L284–315、合并拼合活字/拼合字、马礼逊英文名别名、Samuel Dyer 别名、华美字/美华字、明朝体 L247–248，清理标题重复后缀。残余：A 段《三十五年来中国之印刷术》等 8 项遗漏；B 段近现代印刷内在要求等 5 项；claim-006/013/020 英文转述与 unit-020/042/028 摘要精度；部分 span 过宽；conflicts 目录未落盘。图版/OCR 未视觉核验。"
+  }
+}

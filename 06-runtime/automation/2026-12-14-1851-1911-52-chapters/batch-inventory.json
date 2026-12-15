@@ -1,0 +1,641 @@
+{
+  "batch": "2026-12-14-1851-1911-52-chapters",
+  "generated_by": "register_sources.py",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "books": [
+    {
+      "title": "中国现代设计的诞生",
+      "doc_id": "2008-guoenci-sujue-zhongguo-xiandai-sheji-de-dansheng",
+      "author": "郭恩慈、苏珏",
+      "year": "2008",
+      "publisher": "东方出版中心",
+      "language": "zh-Hans",
+      "chapter_count": 7,
+      "chapters": [
+        {
+          "chapter": "第一部分 第一阶段 1842—1895.md",
+          "file": "《中国现代设计的诞生》_第一部分 第一阶段 1842—1895.md",
+          "path": "md/《中国现代设计的诞生》_第一部分 第一阶段 1842—1895.md",
+          "lines": 753,
+          "bytes": 101747,
+          "sha256": "sha256:5397358b93d62de27d1dce832c0d1ddd3e08d90fe3dd3560727916791df78bfb"
+        },
+        {
+          "chapter": "第一部分 第二阶段 1896—1918.md",
+          "file": "《中国现代设计的诞生》_第一部分 第二阶段 1896—1918.md",
+          "path": "md/《中国现代设计的诞生》_第一部分 第二阶段 1896—1918.md",
+          "lines": 748,
+          "bytes": 72459,
+          "sha256": "sha256:46042c21a34357f08734a0844e84ab4bdc9a33639bfa9d4dc72584b23d3d4e24"
+        },
+        {
+          "chapter": "第二部分 第一篇 国难当前：《点石斋画报》图示之晚清的前现代世界观.md",
+          "file": "《中国现代设计的诞生》_第二部分 第一篇 国难当前：《点石斋画报》图示之晚清的前现代世界观.md",
+          "path": "md/《中国现代设计的诞生》_第二部分 第一篇 国难当前：《点石斋画报》图示之晚清的前现代世界观.md",
+          "lines": 843,
+          "bytes": 91590,
+          "sha256": "sha256:e607b673d9670323597c0ef9647455aa953a39a9067a9c601e622917ea342091"
+        },
+        {
+          "chapter": "第二部分 第三篇 中国近现代报刊广告设计表现形式.md",
+          "file": "《中国现代设计的诞生》_第二部分 第三篇 中国近现代报刊广告设计表现形式.md",
+          "path": "md/《中国现代设计的诞生》_第二部分 第三篇 中国近现代报刊广告设计表现形式.md",
+          "lines": 404,
+          "bytes": 59168,
+          "sha256": "sha256:a6f4601d4581430ca53a1fa4464995f0da9344a48fe0298cfac62cb1a7836220"
+        },
+        {
+          "chapter": "第二部分 第二篇 从书籍设计看中国现代化的过程.md",
+          "file": "《中国现代设计的诞生》_第二部分 第二篇 从书籍设计看中国现代化的过程.md",
+          "path": "md/《中国现代设计的诞生》_第二部分 第二篇 从书籍设计看中国现代化的过程.md",
+          "lines": 675,
+          "bytes": 76502,
+          "sha256": "sha256:a66bf6636985da96153015dbd776fbbfda0a36e3f20fd3962bf0d432f83a4a8b"
+        },
+        {
+          "chapter": "第二部分 第五篇 中国进入现代化生活之路（1851—1929）.md",
+          "file": "《中国现代设计的诞生》_第二部分 第五篇 中国进入现代化生活之路（1851—1929）.md",
+          "path": "md/《中国现代设计的诞生》_第二部分 第五篇 中国进入现代化生活之路（1851—1929）.md",
+          "lines": 350,
+          "bytes": 49669,
+          "sha256": "sha256:8b161abef3295a930d5f8a32ed86c9f79918a8909ba89987e7b4504f9101bf08"
+        },
+        {
+          "chapter": "第二部分 第四篇 从家庭电器产品看中国现代工业设计.md",
+          "file": "《中国现代设计的诞生》_第二部分 第四篇 从家庭电器产品看中国现代工业设计.md",
+          "path": "md/《中国现代设计的诞生》_第二部分 第四篇 从家庭电器产品看中国现代工业设计.md",
+          "lines": 182,
+          "bytes": 30969,
+          "sha256": "sha256:05b8be29cc4e57ae99f71b4cb7b65a98971f98cbe0e750a87aade5b68974db01"
+        }
+      ],
+      "input_fingerprint": "sha256:213731c3fe9fefb494ede64cda2495d102d1b2a721c23004efec1cd07139ecb5"
+    },
+    {
+      "title": "中国现代艺术设计史",
+      "doc_id": "2002-chenruilin-zhongguo-xiandai-yishu-shejishi",
+      "author": "陈瑞林",
+      "year": "2002",
+      "publisher": "湖南科学技术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 3,
+      "chapters": [
+        {
+          "chapter": "第一章 16～19世纪西方文化艺术对中国传统工艺的影响.md",
+          "file": "《中国现代艺术设计史》_第一章 16～19世纪西方文化艺术对中国传统工艺的影响.md",
+          "path": "md/《中国现代艺术设计史》_第一章 16～19世纪西方文化艺术对中国传统工艺的影响.md",
+          "lines": 222,
+          "bytes": 63748,
+          "sha256": "sha256:74fc19c7b35e9084c039513584f6dc3bffca61234cbd7506245cfe74179b5e08"
+        },
+        {
+          "chapter": "第二章 20世纪前期中国的艺术设计.md",
+          "file": "《中国现代艺术设计史》_第二章 20世纪前期中国的艺术设计.md",
+          "path": "md/《中国现代艺术设计史》_第二章 20世纪前期中国的艺术设计.md",
+          "lines": 638,
+          "bytes": 209423,
+          "sha256": "sha256:b694bfeac8ade456d5a78e065fedc67db1ebc69e753a70241bef8fa917c8b776"
+        },
+        {
+          "chapter": "第六章 20世纪中国的现代艺术设计教育.md",
+          "file": "《中国现代艺术设计史》_第六章 20世纪中国的现代艺术设计教育.md",
+          "path": "md/《中国现代艺术设计史》_第六章 20世纪中国的现代艺术设计教育.md",
+          "lines": 190,
+          "bytes": 68110,
+          "sha256": "sha256:54a046fc5f6426700a463a94659bef5b475a9b55ad162be8604525ceea5dc12d"
+        }
+      ],
+      "input_fingerprint": "sha256:fb592e1a62d98dab3153e1b9dbf535ab09e7656bc6aca52ecf2405338968196c"
+    },
+    {
+      "title": "观念的演进：中国现代设计史",
+      "doc_id": "2021-shenyu-guannian-de-yanjin",
+      "author": "沈榆",
+      "year": "2021",
+      "publisher": "上海人民美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "第三章 国际现代主义设计观念在中国的释放.md",
+          "file": "《观念的演进：中国现代设计史》_第三章 国际现代主义设计观念在中国的释放.md",
+          "path": "md/《观念的演进：中国现代设计史》_第三章 国际现代主义设计观念在中国的释放.md",
+          "lines": 130,
+          "bytes": 22316,
+          "sha256": "sha256:b11cf85cbc8cd00d73e489e8119a25b0979a7f3d0178e0f4b8a5a21dd409d6e9"
+        },
+        {
+          "chapter": "第二章 早期中国现代设计观念的源流.md",
+          "file": "《观念的演进：中国现代设计史》_第二章 早期中国现代设计观念的源流.md",
+          "path": "md/《观念的演进：中国现代设计史》_第二章 早期中国现代设计观念的源流.md",
+          "lines": 161,
+          "bytes": 39141,
+          "sha256": "sha256:bdeb48893b232486ccb558671cfb0ed6413b6d6fa4d8f7c41a09d894a06c0cf7"
+        }
+      ],
+      "input_fingerprint": "sha256:58f312a7bcb66a33df8a08ff70333e148a94d7d7b98f565db6fa29c145acf85b"
+    },
+    {
+      "title": "中国现代设计教育发展历程研究",
+      "doc_id": "2014-yuanxuyang-zhongguo-xiandai-sheji-jiaoyu",
+      "author": "袁熙旸",
+      "year": "2014",
+      "publisher": "东南大学出版社",
+      "language": "zh-Hans",
+      "chapter_count": 1,
+      "chapters": [
+        {
+          "chapter": "第一章 中国艺术设计教育的滥觞期——晚清的工艺教育.md",
+          "file": "《中国现代设计教育发展历程研究》_第一章 中国艺术设计教育的滥觞期——晚清的工艺教育.md",
+          "path": "md/《中国现代设计教育发展历程研究》_第一章 中国艺术设计教育的滥觞期——晚清的工艺教育.md",
+          "lines": 183,
+          "bytes": 60751,
+          "sha256": "sha256:827cab5fa59636bdb5be67005c1307c2c39b00457241fe96ddbcd8b5e0c82af4"
+        }
+      ],
+      "input_fingerprint": "sha256:c351e4e8c1012de5378d8e059d55d1d9ab5d7a156cf3291935fb5757a975a6b5"
+    },
+    {
+      "title": "中国汉字设计史",
+      "doc_id": "2021-chennan-zhongguo-hanzi-shejishi",
+      "author": "陈楠",
+      "year": "2021",
+      "publisher": "湖北美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 5,
+      "chapters": [
+        {
+          "chapter": "第三章 汉字型的民族文字.md",
+          "file": "《中国汉字设计史》_第三章 汉字型的民族文字.md",
+          "path": "md/《中国汉字设计史》_第三章 汉字型的民族文字.md",
+          "lines": 568,
+          "bytes": 43907,
+          "sha256": "sha256:f55d718b0d7df413221e4f94cadbc26e81ac267abb3551f56b55548f2f7409d0"
+        },
+        {
+          "chapter": "第二章（上） 汉字字形设计的演化史.md",
+          "file": "《中国汉字设计史》_第二章（上） 汉字字形设计的演化史.md",
+          "path": "md/《中国汉字设计史》_第二章（上） 汉字字形设计的演化史.md",
+          "lines": 1913,
+          "bytes": 174658,
+          "sha256": "sha256:a63c044fe774cb1ad15fd26c08027a5110f8705fde8a69cecaf72acc18e2c214"
+        },
+        {
+          "chapter": "第二章（下） 汉字字形设计的演化史.md",
+          "file": "《中国汉字设计史》_第二章（下） 汉字字形设计的演化史.md",
+          "path": "md/《中国汉字设计史》_第二章（下） 汉字字形设计的演化史.md",
+          "lines": 2361,
+          "bytes": 180466,
+          "sha256": "sha256:0209b4ce473931d2393a4e3c012a32075637529c2de27a1f3ac4ebf0e5050dfb"
+        },
+        {
+          "chapter": "第五章 汉字设计的思维与方法论.md",
+          "file": "《中国汉字设计史》_第五章 汉字设计的思维与方法论.md",
+          "path": "md/《中国汉字设计史》_第五章 汉字设计的思维与方法论.md",
+          "lines": 206,
+          "bytes": 18032,
+          "sha256": "sha256:a1a6e6f73d3437ea43e9a2a2abee790d66baca74ebbf4a0ab7b098bf6a56010f"
+        },
+        {
+          "chapter": "第四章 汉字与科技进步和社会审美变迁的关系.md",
+          "file": "《中国汉字设计史》_第四章 汉字与科技进步和社会审美变迁的关系.md",
+          "path": "md/《中国汉字设计史》_第四章 汉字与科技进步和社会审美变迁的关系.md",
+          "lines": 182,
+          "bytes": 14943,
+          "sha256": "sha256:ff268b25b8f65c09f586a406d22d6807694f1beb888a7478f52310465231b2ff"
+        }
+      ],
+      "input_fingerprint": "sha256:76be2f922a3642e6e570b711bddf40c53440ef884ecb064eb4b4532943a9af83"
+    },
+    {
+      "title": "中国现代文字设计图史",
+      "doc_id": "2018-zhoubo-zhongguo-xiandai-wenzi-sheji-tushi",
+      "author": "周博",
+      "year": "2018",
+      "publisher": "北京大学出版社",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "上编 迈入现代：1949年之前的文字设计.md",
+          "file": "《中国现代文字设计图史》_上编 迈入现代：1949年之前的文字设计.md",
+          "path": "md/《中国现代文字设计图史》_上编 迈入现代：1949年之前的文字设计.md",
+          "lines": 2397,
+          "bytes": 213844,
+          "sha256": "sha256:16615b7b2cf31fa6792021c3a37f2c09cf0ff36674bc5881d73ca7b647bae5f8"
+        },
+        {
+          "chapter": "导论.md",
+          "file": "《中国现代文字设计图史》_导论.md",
+          "path": "md/《中国现代文字设计图史》_导论.md",
+          "lines": 1487,
+          "bytes": 186311,
+          "sha256": "sha256:610831a5e45e248680b6bf4aab533c0928e89320f899e4c6095329378e3dc1d5"
+        }
+      ],
+      "input_fingerprint": "sha256:bdaa8e4e0b75a7dc016dcad3a0812f255cdf069bf432a0cacfe87e2f964171bb"
+    },
+    {
+      "title": "字体摩登：字体书与中国现代文字设计的再发现（1919—1955）",
+      "doc_id": "2017-zhoubo-wufan-liuchang-ziti-modern",
+      "author": "周博、吴帆、刘畅",
+      "year": "2017",
+      "publisher": "中信出版集团",
+      "language": "zh-Hans",
+      "chapter_count": 1,
+      "chapters": [
+        {
+          "chapter": "第一部分.md",
+          "file": "《字体摩登：字体书与中国现代文字设计的再发现（1919—1955）》_第一部分.md",
+          "path": "md/《字体摩登：字体书与中国现代文字设计的再发现（1919—1955）》_第一部分.md",
+          "lines": 1197,
+          "bytes": 99801,
+          "sha256": "sha256:e12be029e5bad60f14c53a7238b99cbdfdd88ec700ca2754f8d9e1d69369e1a4"
+        }
+      ],
+      "input_fingerprint": "sha256:938f2432bf457512c5ad805e8baac6dbee3fd0d19f89f179d2d12f9d3dc3ca76"
+    },
+    {
+      "title": "中国近现代平面设计和文字设计发展历程研究",
+      "doc_id": "2021-sunmingyuan-zhongguo-jinxiandai-pingmian-wenzi",
+      "author": "孙明远",
+      "year": "2021",
+      "publisher": "厦门大学出版社",
+      "language": "zh-Hans",
+      "chapter_count": 4,
+      "chapters": [
+        {
+          "chapter": "第三章 一九一二年至一九三七年：广告设计和装帧设计的发展.md",
+          "file": "《中国近现代平面设计和文字设计发展历程研究》_第三章 一九一二年至一九三七年：广告设计和装帧设计的发展.md",
+          "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第三章 一九一二年至一九三七年：广告设计和装帧设计的发展.md",
+          "lines": 530,
+          "bytes": 80017,
+          "sha256": "sha256:e9992564f7335c07ea6c1f5229e27a927801b715c2939c326871791e41010aa1"
+        },
+        {
+          "chapter": "第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+          "file": "《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+          "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第二章 一八〇五年至一九一二年：近现代印刷技术的引入与普及.md",
+          "lines": 509,
+          "bytes": 68788,
+          "sha256": "sha256:2e3510f562bcf8f0c0f7d9a30302210e839ab619385058700168c58974a18da0"
+        },
+        {
+          "chapter": "第五章 一九〇九年至一九三七年：活字字体的开发.md",
+          "file": "《中国近现代平面设计和文字设计发展历程研究》_第五章 一九〇九年至一九三七年：活字字体的开发.md",
+          "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第五章 一九〇九年至一九三七年：活字字体的开发.md",
+          "lines": 1031,
+          "bytes": 130785,
+          "sha256": "sha256:2c817eaf99c2113313517a10f16c06313df9331a28c5620756adc28c6d3c8a01"
+        },
+        {
+          "chapter": "第四章 印刷出版的发展.md",
+          "file": "《中国近现代平面设计和文字设计发展历程研究》_第四章 印刷出版的发展.md",
+          "path": "md/《中国近现代平面设计和文字设计发展历程研究》_第四章 印刷出版的发展.md",
+          "lines": 211,
+          "bytes": 32497,
+          "sha256": "sha256:e54e1eab57e0dbca7d16e0ec5a969fcb42e71adb422a762c4e207c852c686c6d"
+        }
+      ],
+      "input_fingerprint": "sha256:702c9415b98a6bb9964b425e11be588a84e0f9e95a26640e8ed0bd527822ce4a"
+    },
+    {
+      "title": "民国商业美术史（插图本）",
+      "doc_id": "2008-linjiazhi-minguo-shangye-meishushi",
+      "author": "林家治",
+      "year": "2008",
+      "publisher": "上海人民美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 5,
+      "chapters": [
+        {
+          "chapter": "第三章 新图像时代的来临.md",
+          "file": "《民国商业美术史（插图本）》_第三章 新图像时代的来临.md",
+          "path": "md/《民国商业美术史（插图本）》_第三章 新图像时代的来临.md",
+          "lines": 83,
+          "bytes": 13054,
+          "sha256": "sha256:f9314d0517d2e1768927dac565c952602b692eda1ee3e8f2259b98d9c64d50e9"
+        },
+        {
+          "chapter": "第九章 商标设计：风格之战.md",
+          "file": "《民国商业美术史（插图本）》_第九章 商标设计：风格之战.md",
+          "path": "md/《民国商业美术史（插图本）》_第九章 商标设计：风格之战.md",
+          "lines": 112,
+          "bytes": 11073,
+          "sha256": "sha256:62f25aa2601ab01719948186d6c234d559183b464aba8f6d5e52c9158d15005a"
+        },
+        {
+          "chapter": "第六章 商业美术的生命线：印刷术的更新.md",
+          "file": "《民国商业美术史（插图本）》_第六章 商业美术的生命线：印刷术的更新.md",
+          "path": "md/《民国商业美术史（插图本）》_第六章 商业美术的生命线：印刷术的更新.md",
+          "lines": 80,
+          "bytes": 12746,
+          "sha256": "sha256:61cbb60c4c7cdf2c38b041c7a2cd5a9a945b93dff9f9a0bbebdce0ee8c639e2e"
+        },
+        {
+          "chapter": "第十一章 19世纪末至1914年：商业美术的萌生.md",
+          "file": "《民国商业美术史（插图本）》_第十一章 19世纪末至1914年：商业美术的萌生.md",
+          "path": "md/《民国商业美术史（插图本）》_第十一章 19世纪末至1914年：商业美术的萌生.md",
+          "lines": 88,
+          "bytes": 13190,
+          "sha256": "sha256:7f3257ad1afff0a9f4f7310b51554757e21a845d6d61a131cdd8b24d03bc50be"
+        },
+        {
+          "chapter": "第四章 主流的形成.md",
+          "file": "《民国商业美术史（插图本）》_第四章 主流的形成.md",
+          "path": "md/《民国商业美术史（插图本）》_第四章 主流的形成.md",
+          "lines": 98,
+          "bytes": 12751,
+          "sha256": "sha256:a772a79e41b60b818a2556e15a962a78ba9b0d28c3493845696e608f6037a858"
+        }
+      ],
+      "input_fingerprint": "sha256:f724007759f078d183208d3e21da88727fc684ed1e7f6cc61dbc4081244e9a94"
+    },
+    {
+      "title": "圖像與商業文化：分析中國近代廣告",
+      "doc_id": "2014-wuyongmei-lipeide-tuxiang-yu-shangye-wenhua",
+      "author": "吳詠梅、李培德",
+      "year": "2014",
+      "publisher": "香港大學出版社",
+      "language": "zh-Hant",
+      "chapter_count": 4,
+      "chapters": [
+        {
+          "chapter": "第七章 戰前上海印刷界的日中交流.md",
+          "file": "《圖像與商業文化：分析中國近代廣告》_第七章 戰前上海印刷界的日中交流.md",
+          "path": "md/《圖像與商業文化：分析中國近代廣告》_第七章 戰前上海印刷界的日中交流.md",
+          "lines": 93,
+          "bytes": 41627,
+          "sha256": "sha256:6c54aeb8c38b19a2d6a3fa3d5e39d85e7c68047b22e49667817ffe0fecb5177d"
+        },
+        {
+          "chapter": "第二章 二十世紀初期英美煙公司在中國的廣告活動.md",
+          "file": "《圖像與商業文化：分析中國近代廣告》_第二章 二十世紀初期英美煙公司在中國的廣告活動.md",
+          "path": "md/《圖像與商業文化：分析中國近代廣告》_第二章 二十世紀初期英美煙公司在中國的廣告活動.md",
+          "lines": 146,
+          "bytes": 37015,
+          "sha256": "sha256:c424568589c59faf2ebaaa29528ea3bffb3c3d66b86020e9571298b9a6ef550c"
+        },
+        {
+          "chapter": "第八章 銷售衛生及美的現代性.md",
+          "file": "《圖像與商業文化：分析中國近代廣告》_第八章 銷售衛生及美的現代性.md",
+          "path": "md/《圖像與商業文化：分析中國近代廣告》_第八章 銷售衛生及美的現代性.md",
+          "lines": 140,
+          "bytes": 34979,
+          "sha256": "sha256:c6527a2c0c27c1d253151ba6b5a838884d74c118b850eafab2f5c68363a745b6"
+        },
+        {
+          "chapter": "第六章 戰前上海日商廣告的調適與本地化.md",
+          "file": "《圖像與商業文化：分析中國近代廣告》_第六章 戰前上海日商廣告的調適與本地化.md",
+          "path": "md/《圖像與商業文化：分析中國近代廣告》_第六章 戰前上海日商廣告的調適與本地化.md",
+          "lines": 234,
+          "bytes": 36729,
+          "sha256": "sha256:57f6fec3f8cff1fbf39369c65f5e912ffb0806f1d8a42699f35b6338f26c04ed"
+        }
+      ],
+      "input_fingerprint": "sha256:9894d426c56690c7fe2b81790d60659c4d3aa5186b1a29fe9b9fe2debdf8f825"
+    },
+    {
+      "title": "20世纪中国美术教育历史研究",
+      "doc_id": "2006-chenruilin-20shiji-zhongguo-meishu-jiaoyu",
+      "author": "陈瑞林",
+      "year": "2006",
+      "publisher": "清华大学出版社",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "第一章 中国美术教育的新声.md",
+          "file": "《20世纪中国美术教育历史研究》_第一章 中国美术教育的新声.md",
+          "path": "md/《20世纪中国美术教育历史研究》_第一章 中国美术教育的新声.md",
+          "lines": 71,
+          "bytes": 37243,
+          "sha256": "sha256:c4f60dde858002b4485d8d0ba746e8d28c1360eebcb0c32cb58bdb602f4ea97d"
+        },
+        {
+          "chapter": "第二章 20世纪初年的中国美术教育.md",
+          "file": "《20世纪中国美术教育历史研究》_第二章 20世纪初年的中国美术教育.md",
+          "path": "md/《20世纪中国美术教育历史研究》_第二章 20世纪初年的中国美术教育.md",
+          "lines": 29,
+          "bytes": 18238,
+          "sha256": "sha256:8a9d32fb4855e6926def346144b9721a4b64c697941d19ccfb82d9ada1779a74"
+        }
+      ],
+      "input_fingerprint": "sha256:b874547918f8e371bbd930053b2c074681a9a1d80a6c93836648762b3e99c653"
+    },
+    {
+      "title": "中国近现代美术史（1911—1949）",
+      "doc_id": "2005-ruanchunchun-huguanghua-zhongguo-jinxiandai-meishushi",
+      "author": "阮荣春、胡光华",
+      "year": "2005",
+      "publisher": "天津人民美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 4,
+      "chapters": [
+        {
+          "chapter": "第一编 第七章 建筑形式的更变与摄影的崛起.md",
+          "file": "《中国近现代美术史（1911—1949）》_第一编 第七章 建筑形式的更变与摄影的崛起.md",
+          "path": "md/《中国近现代美术史（1911—1949）》_第一编 第七章 建筑形式的更变与摄影的崛起.md",
+          "lines": 136,
+          "bytes": 20765,
+          "sha256": "sha256:92a64fa94ff80fad98134b71c1210d38241c18c3860d23fd76a5d018518584e9"
+        },
+        {
+          "chapter": "第一编 第六章 工艺美术的变迁.md",
+          "file": "《中国近现代美术史（1911—1949）》_第一编 第六章 工艺美术的变迁.md",
+          "path": "md/《中国近现代美术史（1911—1949）》_第一编 第六章 工艺美术的变迁.md",
+          "lines": 199,
+          "bytes": 42598,
+          "sha256": "sha256:947ff9630e5eb5fc5fca1d2eec50ed345d6b75d9ef5a067cb0bc5063b9ae7b83"
+        },
+        {
+          "chapter": "第一编 第四章 风行一时的通俗美术.md",
+          "file": "《中国近现代美术史（1911—1949）》_第一编 第四章 风行一时的通俗美术.md",
+          "path": "md/《中国近现代美术史（1911—1949）》_第一编 第四章 风行一时的通俗美术.md",
+          "lines": 100,
+          "bytes": 19004,
+          "sha256": "sha256:01424e80de791d505eeac4c9c5fa01e2a0a7eaabf832593cfc4bfb8b99a9531d"
+        },
+        {
+          "chapter": "第二编 第八章 民国工艺美术的中兴.md",
+          "file": "《中国近现代美术史（1911—1949）》_第二编 第八章 民国工艺美术的中兴.md",
+          "path": "md/《中国近现代美术史（1911—1949）》_第二编 第八章 民国工艺美术的中兴.md",
+          "lines": 141,
+          "bytes": 28099,
+          "sha256": "sha256:5d6fdaadc6d8f9845ee851641a2510410faa23eb875e920c83e78cfea24987a1"
+        }
+      ],
+      "input_fingerprint": "sha256:9fbd6433d98edc5c57aa7671176d9e4c65edf0bc10428d1bd2271adf4f741805"
+    },
+    {
+      "title": "中国近代机械简史",
+      "doc_id": "1992-zhangbaichun-zhongguo-jindai-jixie-jianshi",
+      "author": "张柏春",
+      "year": "1992",
+      "publisher": "北京理工大学出版社",
+      "language": "zh-Hans",
+      "chapter_count": 4,
+      "chapters": [
+        {
+          "chapter": "第一篇 第一章 创办军事工业.md",
+          "file": "《中国近代机械简史》_第一篇 第一章 创办军事工业.md",
+          "path": "md/《中国近代机械简史》_第一篇 第一章 创办军事工业.md",
+          "lines": 80,
+          "bytes": 19298,
+          "sha256": "sha256:6884ff05466ba40e4fe0f34fd5892206cdf5afa6e776e5b19c46a496decfec91"
+        },
+        {
+          "chapter": "第一篇 第三章 近代机械的仿制.md",
+          "file": "《中国近代机械简史》_第一篇 第三章 近代机械的仿制.md",
+          "path": "md/《中国近代机械简史》_第一篇 第三章 近代机械的仿制.md",
+          "lines": 63,
+          "bytes": 21269,
+          "sha256": "sha256:87c05e540d652194489ef14285490830d1a3e9ac81fecb061f900ad5efee1006"
+        },
+        {
+          "chapter": "第一篇 第二章 民用机械的输入与民营机械工业.md",
+          "file": "《中国近代机械简史》_第一篇 第二章 民用机械的输入与民营机械工业.md",
+          "path": "md/《中国近代机械简史》_第一篇 第二章 民用机械的输入与民营机械工业.md",
+          "lines": 59,
+          "bytes": 25796,
+          "sha256": "sha256:f56e39dce98872e1920a5927b3d1914f32237700c0129f89d717a128a8a81b2c"
+        },
+        {
+          "chapter": "第一篇 第四章 机械工程教育的肇始.md",
+          "file": "《中国近代机械简史》_第一篇 第四章 机械工程教育的肇始.md",
+          "path": "md/《中国近代机械简史》_第一篇 第四章 机械工程教育的肇始.md",
+          "lines": 79,
+          "bytes": 13204,
+          "sha256": "sha256:48f2b6735530682dd2ebf43cd3d467f1a04318db4f13d12802a9626fe69fd491"
+        }
+      ],
+      "input_fingerprint": "sha256:9c5acaa34dbc1493563a379ed6dd4a49b24749c81f24bd3a5752276c10e417e0"
+    },
+    {
+      "title": "中国设计史",
+      "doc_id": "2004-gaofeng-zhongguo-shejishi",
+      "author": "高丰",
+      "year": "2004",
+      "publisher": "广西美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 1,
+      "chapters": [
+        {
+          "chapter": "第九章 步履维艰的近代设计.md",
+          "file": "《中国设计史》_第九章 步履维艰的近代设计.md",
+          "path": "md/《中国设计史》_第九章 步履维艰的近代设计.md",
+          "lines": 378,
+          "bytes": 64681,
+          "sha256": "sha256:2f9aad562a86271ad79df5de8ae9df3d2d20983f02ab11f6f76d4bd5e7eb1359"
+        }
+      ],
+      "input_fingerprint": "sha256:c3eea68534160ca82a0173a036a6fc8f689d6426e30eea33530b8b091349ac9e"
+    },
+    {
+      "title": "中国艺术设计史",
+      "doc_id": "2009-zhaonong-zhongguo-yishu-shejishi",
+      "author": "赵农",
+      "year": "2009",
+      "publisher": "高等教育出版社",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "第九章 专制的文化——明清时期的设计.md",
+          "file": "《中国艺术设计史》_第九章 专制的文化——明清时期的设计.md",
+          "path": "md/《中国艺术设计史》_第九章 专制的文化——明清时期的设计.md",
+          "lines": 1080,
+          "bytes": 114195,
+          "sha256": "sha256:b7b013878144e96a306bd0a57ec156f7609c1216bb97b99a2238c197b85e4b91"
+        },
+        {
+          "chapter": "第十章 艰难的变革——现代时期的设计.md",
+          "file": "《中国艺术设计史》_第十章 艰难的变革——现代时期的设计.md",
+          "path": "md/《中国艺术设计史》_第十章 艰难的变革——现代时期的设计.md",
+          "lines": 803,
+          "bytes": 83637,
+          "sha256": "sha256:423763ed0c7dfc8ce9a60d887956765db667470b0184c38eff01f49c2671e57b"
+        }
+      ],
+      "input_fingerprint": "sha256:7a6748ab1ffaa2a4fa63b924b50ea26579a71cfbee5a79d977ff6066b5a2459c"
+    },
+    {
+      "title": "中国艺术设计史（升级版）",
+      "doc_id": "2016-xiayanjing-zhongguo-yishu-shejishi-upgrade",
+      "author": "夏燕靖",
+      "year": "2016",
+      "publisher": "上海人民美术出版社",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "第九章 明清时期的设计渐变.md",
+          "file": "《中国艺术设计史（升级版）》_第九章 明清时期的设计渐变.md",
+          "path": "md/《中国艺术设计史（升级版）》_第九章 明清时期的设计渐变.md",
+          "lines": 605,
+          "bytes": 97239,
+          "sha256": "sha256:95d201c0c02471ae7211aec91f78321e8581b1d8494249b9c67fcabd9bccc696"
+        },
+        {
+          "chapter": "第十章 近现代史上的设计更新.md",
+          "file": "《中国艺术设计史（升级版）》_第十章 近现代史上的设计更新.md",
+          "path": "md/《中国艺术设计史（升级版）》_第十章 近现代史上的设计更新.md",
+          "lines": 410,
+          "bytes": 61581,
+          "sha256": "sha256:ba26ad3cd1f3028d7338f214f23a24c7c29b7b286f766c33d893d8ee05f02c58"
+        }
+      ],
+      "input_fingerprint": "sha256:fce8d1cf2b6a532c553699b8668f1782ad7bf504ac7721ed8c3b02d05a34a201"
+    },
+    {
+      "title": "中国设计艺术史论",
+      "doc_id": "2011-lilixin-zhongguo-sheji-yishu-shilun",
+      "author": "李立新",
+      "year": "2011",
+      "publisher": "人民出版社",
+      "language": "zh-Hans",
+      "chapter_count": 1,
+      "chapters": [
+        {
+          "chapter": "第三章 延续更新与近代困境.md",
+          "file": "《中国设计艺术史论》_第三章 延续更新与近代困境.md",
+          "path": "md/《中国设计艺术史论》_第三章 延续更新与近代困境.md",
+          "lines": 180,
+          "bytes": 53987,
+          "sha256": "sha256:5529a99e3d25de0f9329b0df8b52c199a41eefc5599469ffa273621264b1dafc"
+        }
+      ],
+      "input_fingerprint": "sha256:1c9f64b41fd835f3d02aed59b2639af6c0b27696d040947c60e2523b4cb1252a"
+    },
+    {
+      "title": "中国工艺美术史（修订本）",
+      "doc_id": "2010-tianzibing-zhongguo-gongyi-meishushi",
+      "author": "田自秉",
+      "year": "2010",
+      "publisher": "东方出版中心",
+      "language": "zh-Hans",
+      "chapter_count": 2,
+      "chapters": [
+        {
+          "chapter": "第十一章 清代的工艺美术.md",
+          "file": "《中国工艺美术史（修订本）》_第十一章 清代的工艺美术.md",
+          "path": "md/《中国工艺美术史（修订本）》_第十一章 清代的工艺美术.md",
+          "lines": 282,
+          "bytes": 45151,
+          "sha256": "sha256:4a2295d5a56ba7c0b1311a02484437f46560d9e633749ef83c7399bb7ffa836d"
+        },
+        {
+          "chapter": "第十二章 近代的工艺美术.md",
+          "file": "《中国工艺美术史（修订本）》_第十二章 近代的工艺美术.md",
+          "path": "md/《中国工艺美术史（修订本）》_第十二章 近代的工艺美术.md",
+          "lines": 38,
+          "bytes": 7591,
+          "sha256": "sha256:f677a5eb724817c8fa1c6f0c40a5867b840c99cf009026b91369557f71589905"
+        }
+      ],
+      "input_fingerprint": "sha256:5ffbfb0cc488896612af18d55aa1dc2cc952071b904f94fa87f1c3b56befa7d2"
+    }
+  ],
+  "book_count": 18,
+  "chapter_count": 52
+}

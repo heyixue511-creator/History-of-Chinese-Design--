@@ -1,0 +1,103 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2008-guoenci-sujue-zhongguo-xiandai-sheji-de-dansheng",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国现代设计的诞生》_导论.md",
+      "sha256": "sha256:07549f5bc97bcb1ac623ccb57250545c02e941388b5569ab03ad4ec290d8141a",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第一部分 第一阶段 1842—1895.md",
+      "sha256": "sha256:5397358b93d62de27d1dce832c0d1ddd3e08d90fe3dd3560727916791df78bfb",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第一部分 第二阶段 1896—1918.md",
+      "sha256": "sha256:46042c21a34357f08734a0844e84ab4bdc9a33639bfa9d4dc72584b23d3d4e24",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第二部分 第一篇 国难当前：《点石斋画报》图示之晚清的前现代世界观.md",
+      "sha256": "sha256:e607b673d9670323597c0ef9647455aa953a39a9067a9c601e622917ea342091",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第二部分 第二篇 从书籍设计看中国现代化的过程.md",
+      "sha256": "sha256:a66bf6636985da96153015dbd776fbbfda0a36e3f20fd3962bf0d432f83a4a8b",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第二部分 第三篇 中国近现代报刊广告设计表现形式.md",
+      "sha256": "sha256:a6f4601d4581430ca53a1fa4464995f0da9344a48fe0298cfac62cb1a7836220",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第二部分 第四篇 从家庭电器产品看中国现代工业设计.md",
+      "sha256": "sha256:05b8be29cc4e57ae99f71b4cb7b65a98971f98cbe0e750a87aade5b68974db01",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代设计的诞生》_第二部分 第五篇 中国进入现代化生活之路（1851—1929）.md",
+      "sha256": "sha256:8b161abef3295a930d5f8a32ed86c9f79918a8909ba89987e7b4504f9101bf08",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:2cbcf086579dc789d1bbe418103f7bc484641e306bb6d803f60e2c8eaeea3460",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国现代设计的诞生》_导论.md",
+      "md/《中国现代设计的诞生》_第一部分 第一阶段 1842—1895.md",
+      "md/《中国现代设计的诞生》_第一部分 第二阶段 1896—1918.md",
+      "md/《中国现代设计的诞生》_第二部分 第一篇 国难当前：《点石斋画报》图示之晚清的前现代世界观.md",
+      "md/《中国现代设计的诞生》_第二部分 第二篇 从书籍设计看中国现代化的过程.md",
+      "md/《中国现代设计的诞生》_第二部分 第三篇 中国近现代报刊广告设计表现形式.md",
+      "md/《中国现代设计的诞生》_第二部分 第四篇 从家庭电器产品看中国现代工业设计.md",
+      "md/《中国现代设计的诞生》_第二部分 第五篇 中国进入现代化生活之路（1851—1929）.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 172,
+    "source_blocks_reviewed": 172,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 8,
+    "scope_assets_reviewed": 8,
+    "scope_lines_total": 4295,
+    "scope_lines_reviewed": 4295
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:3963f29eba631548e651bd9be16db7fef4e466f95adbcbe25199148ddae3c669",
+    "semantic-units.jsonl": "sha256:9bc5d2d2c46932fcdb1e27a40ea26b640261fb27d76ef1c6c9dfad1e5510d36e",
+    "candidate-ledger.jsonl": "sha256:7b306c2512c25b7dc31a27633622f64dc4deed9713b2f576c55714c1ad47926d",
+    "summary.md": "sha256:ec10435cd89576925bb9bb1a0e199f1cff95d8d47315a821083ba0bebbed7146"
+  },
+  "candidate_counts": {
+    "total": 329,
+    "by_type": {
+      "unit": 276,
+      "claim": 53
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-guoenci-A-and-B-2026-12-14",
+    "reviewed_at": "2026-12-14T11:30:00+08:00",
+    "source_version": "sha256:2cbcf086579dc789d1bbe418103f7bc484641e306bb6d803f60e2c8eaeea3460",
+    "omission_count": 37,
+    "acceptance_boundary": "独立复读分 A（导论+第一部分）与 B（第二部分）两次。A 初判 FAIL：2 个无源实体（余觉、农工商部工艺局）与 12 条 span 错配已写入 KU；已移除错误来源并按正确资产/行号重挂（魏源、沈葆桢、沈寿、詹天佑、雪宦绣谱、上海新报、月份牌、景德镇、商战、工艺），余觉/农工商部两处整条撤回。B 判 partial_pass：20 个核心遗漏（已有 KU 未追加第二部分 span）+12 个次要遗漏；已合并木刻版画/新兴木刻、线装书/线装两组真重复，重建 172 块候选引用。残余：A 范围 5 项遗漏（戏鸿堂笺扇庄、公家花园、卫省轩/舞龙牌、上海电气公司、衡隆洋行申报广告）；B 范围 20+12 项遗漏；claim-002 等 historical/interpretation 边界；b0016/b0017/b0026/b0034 的 no_candidate_reason 措辞失真；cand-unit-022/038 等 span 仍偏；部分 publication sub_type 泛化。导论为绪论逐字节副本并已追加来源登记。图版未视觉核验。"
+  }
+}

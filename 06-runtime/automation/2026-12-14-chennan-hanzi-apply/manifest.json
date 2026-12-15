@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-chennan-hanzi-apply",
+  "goal": "中国汉字设计史 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2021-chennan-zhongguo-hanzi-shejishi/candidate-ledger.jsonl",
+      "rows": 233,
+      "sha256": "sha256:b68b6a28e5850c69380bb871c81be3279ef0d78c7eb685cdf31b7512117e9b13"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-chennan-hanzi-apply/apply-plan.jsonl",
+      "rows": 98,
+      "create_units": 52,
+      "updated_existing": 3,
+      "claims": 43,
+      "deferred": 31,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-chennan-hanzi-apply/candidate-decision-ledger.jsonl",
+      "rows": 435
+    }
+  },
+  "verification": {
+    "kunits_created": 52,
+    "existing_targets_updated": 3,
+    "claims_created": 43,
+    "deferred": 31,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:b02b22892bc150b28891f0cf11209a3e1050cb8cd12ad45dc91bf3735daf33ce",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

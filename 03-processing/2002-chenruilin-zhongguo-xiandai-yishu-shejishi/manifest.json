@@ -1,0 +1,68 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2002-chenruilin-zhongguo-xiandai-yishu-shejishi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《中国现代艺术设计史》_第一章 16～19世纪西方文化艺术对中国传统工艺的影响.md",
+      "sha256": "sha256:74fc19c7b35e9084c039513584f6dc3bffca61234cbd7506245cfe74179b5e08",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代艺术设计史》_第二章 20世纪前期中国的艺术设计.md",
+      "sha256": "sha256:b694bfeac8ade456d5a78e065fedc67db1ebc69e753a70241bef8fa917c8b776",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《中国现代艺术设计史》_第六章 20世纪中国的现代艺术设计教育.md",
+      "sha256": "sha256:54a046fc5f6426700a463a94659bef5b475a9b55ad162be8604525ceea5dc12d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:fb592e1a62d98dab3153e1b9dbf535ab09e7656bc6aca52ecf2405338968196c",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《中国现代艺术设计史》_第一章 16～19世纪西方文化艺术对中国传统工艺的影响.md",
+      "md/《中国现代艺术设计史》_第二章 20世纪前期中国的艺术设计.md",
+      "md/《中国现代艺术设计史》_第六章 20世纪中国的现代艺术设计教育.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 597,
+    "source_blocks_reviewed": 597,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 3,
+    "scope_assets_reviewed": 3,
+    "scope_lines_total": 1050,
+    "scope_lines_reviewed": 1050
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f09e2efe0c25405f6e8e2f5af32ef7b4b987c12d0b5c03ed5f0002a43ea15fff",
+    "semantic-units.jsonl": "sha256:17822778917eb7cd51bd3783cbc51e1ebce72a4c5238b7626c4f5240a882d2f2",
+    "candidate-ledger.jsonl": "sha256:88ed81b52962ad0a8590e8c89d2c8915dca56232dbaac311f9de8e878fa48d98",
+    "summary.md": "sha256:b16ba2523e0ec619913d8e19459173585427038f92f0c014a31157931460126f"
+  },
+  "candidate_counts": {
+    "total": 200,
+    "by_type": {
+      "unit": 165,
+      "claim": 35
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2002-chenruilin-2026-12-14",
+    "reviewed_at": "2026-12-14T10:30:00+08:00",
+    "source_version": "sha256:fb592e1a62d98dab3153e1b9dbf535ab09e7656bc6aca52ecf2405338968196c",
+    "omission_count": 5,
+    "acceptance_boundary": "独立复读 accepted_with_findings：597/597 块、1050/1050 行、200 候选（99 approve/101 defer），81 个 existing_target 追加来源，161 个 KU 含 2002 citation。已将 12 条被误判为重复的 claim 补入 registry（claim-005/006/007/008/016/018/019/021/026/027/030/032）。残余：5 个已有 KU 未获 2002 citation（李叔同、直隶高等工业学堂、商部艺徒学堂、袁世凯、吴劳）；3 个 potential_duplicate 目标未追加（王徵、土山湾工艺院、江南制造局工艺学堂）；cand-unit-163 南京艺术学院 span 应到 L100–L105、cand-unit-140《奏定学堂章程》应含 L21、cand-claim-034 应含 L168；cand-unit-155 清华美院摘要‘2001 并入’与 KU 的 1999 矛盾；11 个 novel 写回时合并进既有 KU 但 ledger 未回写；101 条 defer 理由模板化；summary/status 生命周期已刷新；源内 OCR/年代错误保留原样。图版未视觉核验。"
+  }
+}

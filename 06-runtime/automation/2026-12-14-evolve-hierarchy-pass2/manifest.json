@@ -1,0 +1,8 @@
+{
+  "work_package": "2026-12-14-evolve-hierarchy-pass2",
+  "goal": "扩展 Topic 同义词，处理上一轮未挂载 KU。",
+  "date": "2026-12-14",
+  "newly_mounted": 261,
+  "total_mounted": 1333,
+  "hierarchy_version": "v0.4"
+}

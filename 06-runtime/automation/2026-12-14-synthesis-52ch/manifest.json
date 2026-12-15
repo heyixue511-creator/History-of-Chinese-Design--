@@ -1,0 +1,21 @@
+{
+  "work_package": "2026-12-14-synthesis-52ch",
+  "profile": "synthesis-v1",
+  "goal": "首次全库综合：从 1635 KU / 512 claims 生成受证据约束的 Theme/Topic 候选，不写 structure。",
+  "inputs": {
+    "generated": "2026-12-14",
+    "units": 1635,
+    "claims": 512,
+    "unit_digest": "06e5f8cd73ee2ba408265313b1edd29fd98d81eeef7ebd5881e8c03fc0ef389b",
+    "claim_digest": "6118a52e028c146837e6c6f2ecbc79bd1a9c9e9c1b671ea6cc6f31c01f521b40"
+  },
+  "outputs": {
+    "candidate_ledger": "06-runtime/automation/2026-12-14-synthesis-52ch/candidate-ledger.jsonl",
+    "candidates": 60,
+    "themes": 14,
+    "topics": 46,
+    "ready_for_review": 57,
+    "needs_evidence": 3
+  },
+  "boundary": "Cluster/Theme/Topic 只是发现候选；未修改 structure，未改 KU 字段，未建关系。"
+}

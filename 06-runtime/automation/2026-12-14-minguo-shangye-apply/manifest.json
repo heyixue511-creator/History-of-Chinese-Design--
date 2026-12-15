@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-minguo-shangye-apply",
+  "goal": "民国商业美术史（插图本） 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2008-linjiazhi-minguo-shangye-meishushi/candidate-ledger.jsonl",
+      "rows": 154,
+      "sha256": "sha256:3431ffabe1a486092d0bd5044b54fd2cfe7cc3169b0e34f8206fce22b4a1e299"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-minguo-shangye-apply/apply-plan.jsonl",
+      "rows": 111,
+      "create_units": 70,
+      "updated_existing": 0,
+      "claims": 41,
+      "deferred": 43,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-minguo-shangye-apply/candidate-decision-ledger.jsonl",
+      "rows": 265
+    }
+  },
+  "verification": {
+    "kunits_created": 70,
+    "existing_targets_updated": 0,
+    "claims_created": 41,
+    "deferred": 43,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:edc7d7e3dfdbfc286044fb2d89f0a2f9c4bca403f12b1cb7e47a838ff42a6cbc",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

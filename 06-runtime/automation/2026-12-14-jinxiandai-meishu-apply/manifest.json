@@ -1,0 +1,38 @@
+{
+  "work_package": "2026-12-14-jinxiandai-meishu-apply",
+  "goal": "中国近现代美术史（1911—1949） 第 5 步：裁决并写回。",
+  "status": "applied",
+  "date": "2026-12-14",
+  "inputs": {
+    "candidate_ledger": {
+      "path": "03-processing/2005-ruanchunchun-huguanghua-zhongguo-jinxiandai-meishushi/candidate-ledger.jsonl",
+      "rows": 139,
+      "sha256": "sha256:838a6fee9835406c696a94262e862e93ccc8613b0065d1c583828ad4374a53b9"
+    }
+  },
+  "outputs": {
+    "apply_plan": {
+      "path": "06-runtime/automation/2026-12-14-jinxiandai-meishu-apply/apply-plan.jsonl",
+      "rows": 136,
+      "create_units": 97,
+      "updated_existing": 13,
+      "claims": 26,
+      "deferred": 3,
+      "rejected": 0
+    },
+    "decision_ledger": {
+      "path": "06-runtime/automation/2026-12-14-jinxiandai-meishu-apply/candidate-decision-ledger.jsonl",
+      "rows": 275
+    }
+  },
+  "verification": {
+    "kunits_created": 97,
+    "existing_targets_updated": 13,
+    "claims_created": 26,
+    "deferred": 3,
+    "rejected": 0,
+    "claim_registry_sha256": "sha256:fbe5e83c9ac66c4d0b45039c24d4056b51a2b53d91156a5aac834e304f68fe3e",
+    "errors": 0
+  },
+  "boundary": "只写本工作区 04-knowledge；不改来源；不声明外部核实；图版未视觉核验。"
+}

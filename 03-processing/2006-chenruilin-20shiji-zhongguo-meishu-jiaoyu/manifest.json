@@ -1,0 +1,72 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2006-chenruilin-20shiji-zhongguo-meishu-jiaoyu",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "md/《20世纪中国美术教育历史研究》_第一章 中国美术教育的新声.md",
+      "sha256": "sha256:c4f60dde858002b4485d8d0ba746e8d28c1360eebcb0c32cb58bdb602f4ea97d",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "md/《20世纪中国美术教育历史研究》_第二章 20世纪初年的中国美术教育.md",
+      "sha256": "sha256:8a9d32fb4855e6926def346144b9721a4b64c697941d19ccfb82d9ada1779a74",
+      "role": "primary_text_chapter",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:b874547918f8e371bbd930053b2c074681a9a1d80a6c93836648762b3e99c653",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "md/《20世纪中国美术教育历史研究》_第一章 中国美术教育的新声.md",
+      "md/《20世纪中国美术教育历史研究》_第二章 20世纪初年的中国美术教育.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 39,
+    "source_blocks_reviewed": 39,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 2,
+    "scope_assets_reviewed": 2,
+    "scope_lines_total": 100,
+    "scope_lines_reviewed": 100
+  },
+  "status": "completed",
+  "stage": "writeback_applied",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b5561d918cd448de8d1879e6901ebbe23d87853b253db1470afa51dd96c51efb",
+    "semantic-units.jsonl": "sha256:2244af7eb3f654fcaaf387b19fabb94fef2adb63ce011402efbfbaf588c953ac",
+    "candidate-ledger.jsonl": "sha256:8ff600afd2e38c44f42463d7c29bfcb04ae16dd17eb1e039ccd739e15c250bd8",
+    "summary.md": "sha256:e9a026c4fa5c29825ed0b2e2df2989f94af87a23a9e3afada08867389261ad04"
+  },
+  "candidate_counts": {
+    "total": 126,
+    "by_type": {
+      "unit": 106,
+      "claim": 20
+    },
+    "by_knowledge_match": {
+      "novel": 86,
+      "existing_target": 36,
+      "potential_duplicate": 3,
+      "potential_conflict": 1
+    }
+  },
+  "boundary_notes": [
+    "美术教育为相邻领域，桥接设计教育/设计制度仅在 payload.design_bridge 与 summary.md 中说明，不作等同。",
+    "图版未视觉核验，仅据图注/正文。",
+    "第二章资产自第二节起，第一节不在本文件内，未补写。"
+  ],
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "independent-review-2006-chenruilin-20shiji-zhongguo-meishu-jiaoyu-2026-12-14",
+    "reviewed_at": "2026-12-14T06:00:00+08:00",
+    "source_version": "sha256:b874547918f8e371bbd930053b2c074681a9a1d80a6c93836648762b3e99c653",
+    "omission_count": 6,
+    "acceptance_boundary": "独立复读 PASS_WITH_FINDINGS：39/39 块、100/100 行、126 候选；第二章自第二节起，未补第一节。已修全局 source_count（重算 109 个 KU）、claim 英文 YAML 与 summary。残余：6 项候选级遗漏（萧俊贤、盐见竞、北京女子高等师范、广东优级师范、徐咏清、毕方济《画答》）；cand-unit-058 把 1902 邮传部工艺局与农工商部工艺局合并新建，potential_duplicate 被 approve，需后续裁决；7 个候选摘要超出声明 span；3 个 KU 正文证据范围窄于摘要；publication sub_type 泛化；20 条 claim 全标 interpretation。学制冲突、姜丹书‘1985—1962’、土山湾 1852/1864 均保留来源原样并注记，未单方面改写。图版未视觉核验。"
+  }
+}
